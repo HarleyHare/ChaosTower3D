@@ -26,8 +26,14 @@ namespace ChaosTower.Level.EditorTools
             var builder = (LevelBuilder)target;
 
             EditorGUILayout.Space();
-            if (GUILayout.Button("Générer le niveau", GUILayout.Height(32))) Generate(builder);
-            if (GUILayout.Button("Effacer le niveau généré")) Clear(builder);
+            // pendant le Play, les changements seraient perdus à l'arrêt : on bloque les boutons
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                EditorGUILayout.HelpBox("Arrête le mode Play pour générer ou effacer le niveau.", MessageType.Warning);
+            using (new EditorGUI.DisabledScope(EditorApplication.isPlayingOrWillChangePlaymode))
+            {
+                if (GUILayout.Button("Générer le niveau", GUILayout.Height(32))) Generate(builder);
+                if (GUILayout.Button("Effacer le niveau généré")) Clear(builder);
+            }
 
             if (!string.IsNullOrEmpty(builder.lastReport))
                 EditorGUILayout.HelpBox(builder.lastReport, MessageType.Info);
@@ -76,6 +82,7 @@ namespace ChaosTower.Level.EditorTools
             Transform decor = Child(root, "Decor");
 
             float s = b.cellSize, H = b.wallHeight;
+            _cell = s;
             Vector3 Pos(int x, int y, float height) => new Vector3((x + 0.5f) * s, height, (y + 0.5f) * s);
             bool IsWall(int x, int y) => x < 0 || y < 0 || x >= w || y >= h || kind[x, y] == CellKind.Wall || kind[x, y] == CellKind.SecretWall;
 
@@ -451,6 +458,8 @@ namespace ChaosTower.Level.EditorTools
         }
 
         /// <summary>Crée un décor ou objet en sprite : racine au sol (avec la collision), enfant qui affiche le sprite face au joueur.</summary>
+        private static float _cell = 2f;   // taille d'une case pendant la génération
+
         private static GameObject SpriteObject(PaletteEntry e, Transform parent, string name, Vector3 pos)
         {
             var root = new GameObject(name);
@@ -479,8 +488,9 @@ namespace ChaosTower.Level.EditorTools
             else if (e.kind == CellKind.Pickup || e.kind == CellKind.Key)
             {
                 var box = root.AddComponent<BoxCollider>();      // zone de ramassage
-                box.center = new Vector3(0f, 0.5f, 0f);
-                box.size = new Vector3(1f, 1f, 1f);
+                // comme dans Wolfenstein : on ramasse l'objet en entrant dans sa case, pas besoin de marcher pile dessus
+                box.center = new Vector3(0f, 1f, 0f);
+                box.size = new Vector3(_cell * 0.8f, 2f, _cell * 0.8f);
                 box.isTrigger = true;
             }
             return root;
