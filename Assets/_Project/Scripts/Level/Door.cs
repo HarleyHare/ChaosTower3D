@@ -1,6 +1,7 @@
 // ------------------------------------------------------------
 // Fichier : Door.cs
 // Autrice : SS — créé le 11/11/2026
+// Modifs  : 28/11/2026 SS — son de fermeture séparé (SFX_EP1_Door_Close)
 // Rôle    : porte façon Wolfenstein. Le joueur appuie sur E, la porte
 //           glisse sur le côté dans le mur, reste ouverte quelques
 //           secondes, puis se referme si personne n'est dans le passage.
@@ -28,6 +29,8 @@ namespace ChaosTower.Level
 
         [Header("Sons (facultatif)")]
         public AudioClip openSound;
+        [Tooltip("Joué quand la porte se referme (vide = même son qu'à l'ouverture).")]
+        public AudioClip closeSound;
         public AudioClip lockedSound;
 
         private enum DoorState { Closed, Opening, Open, Closing }
@@ -90,7 +93,7 @@ namespace ChaosTower.Level
             while (SomethingInDoorway()) yield return new WaitForSeconds(0.5f);
 
             _state = DoorState.Closing;
-            Play(openSound);
+            Play(closeSound != null ? closeSound : openSound);
             yield return Slide(_openPos, _closedPos);
             _state = DoorState.Closed;
         }

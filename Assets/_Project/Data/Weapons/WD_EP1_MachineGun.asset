@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f2ccffd5757564c8da16f47abb35bd, type: 3}
   m_Name: WD_EP1_MachineGun
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.WeaponData
-  displayName: Mitraillette
+  displayName: SMG
   baseDamage: 10
   damageAtMaxRange: 0.5
   damageVariance: 0.1

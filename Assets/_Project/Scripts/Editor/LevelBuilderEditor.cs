@@ -129,7 +129,9 @@ namespace ChaosTower.Level.EditorTools
                     // pas « static » : le mur doit pouvoir bouger en jeu
                     var go = Place(entry[x, y], walls, "MurSecret", Pos(x, y, H / 2f), new Vector3(s, H, s), new Color32(255, 242, 0, 255), PrimitiveType.Cube, 0f, false, x * 73856093 ^ y * 19349663);
                     go.name = $"MurSecret_{x}_{y}";
-                    if (go.GetComponentInChildren<SecretWall>() == null) go.AddComponent<SecretWall>();
+                    var secret = go.GetComponentInChildren<SecretWall>();
+                    if (secret == null) secret = go.AddComponent<SecretWall>();
+                    secret.pushSound = b.secretWallSound;
                     // le NavMesh passe sous le mur ; l'obstacle bloque les ennemis tant qu'il n'a pas glissé
                     var modifierType = System.Type.GetType("Unity.AI.Navigation.NavMeshModifier, Unity.AI.Navigation");
                     if (modifierType != null)
@@ -210,6 +212,9 @@ namespace ChaosTower.Level.EditorTools
                         var door = go.GetComponentInChildren<Door>();
                         if (door == null) door = go.AddComponent<Door>();
                         door.locked = kind[x, y] == CellKind.LockedDoor;
+                        door.openSound = b.doorOpenSound;
+                        door.closeSound = b.doorCloseSound;
+                        door.lockedSound = b.doorLockedSound;
 
                         // cadre en métal : une plaque sur la seule face de chaque mur voisin qui regarde la porte
                         if (b.doorFrameMaterial != null)
@@ -241,6 +246,13 @@ namespace ChaosTower.Level.EditorTools
                         SetTrigger(go);
                         if (kind[x, y] == CellKind.Key && go.GetComponentInChildren<KeyPickup>() == null)
                             go.AddComponent<KeyPickup>();   // couleur argent par défaut, modifiable dans le prefab
+                        // trésors, soins, munitions, arme, 1-UP : réglés d'après leur couleur
+                        if (kind[x, y] == CellKind.Pickup && go.GetComponentInChildren<ItemPickup>() == null)
+                        {
+                            var pickup = go.AddComponent<ItemPickup>();
+                            if (!pickup.ConfigureFromColor(e.color))
+                                Debug.LogWarning($"[LevelBuilder] {label} ({x}, {y}) : couleur absente de la légende des objets, ItemPickup à régler à la main.");
+                        }
                         Count(label);
                         break;
                     }
