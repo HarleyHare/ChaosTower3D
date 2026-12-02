@@ -1,2 +1,19 @@
 fileFormatVersion: 2
 guid: 5c1a8c74a8ead9c43b7296c94c620d5f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - map: {instanceID: 0}
+  - palette: {instanceID: 0}
+  - ceilingMaterial: {instanceID: 0}
+  - doorFrameMaterial: {instanceID: 0}
+  - doorOpenSound: {fileID: 8300000, guid: 51fcf5044f094fd5bf0b41d04df099e9, type: 3}
+  - doorCloseSound: {fileID: 8300000, guid: 969c83d35e124a88ad9493402be6e722, type: 3}
+  - doorLockedSound: {instanceID: 0}
+  - secretWallSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
