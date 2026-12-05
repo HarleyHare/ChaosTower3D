@@ -2,6 +2,8 @@
 // Fichier : HUDController.cs
 // Autrice : SS — créé le 28/11/2026
 // Modifs  : 01/12/2026 SS — barre de vie, cases d'arme 1-2-3
+//           02/12/2026 SS — icône du pouvoir lue dans PowerData
+//           05/12/2026 SS — jauge du pouvoir en cases (une par charge)
 // Rôle    : partie technique du HUD façon Wolfenstein (barre du bas) :
 //           LEVEL · SCORE · LIVES · HEALTH · AMMO · KEY · WEAPON · POWER.
 //           Récupère les valeurs sur le joueur et met les textes à jour
@@ -46,6 +48,14 @@ namespace ChaosTower.UI
         [SerializeField] private Sprite[] weaponIcons = new Sprite[3];
         [Tooltip("Barre verte de la jauge de pouvoir : Image en Image Type = Filled")]
         [SerializeField] private Image powerBar;
+        [Tooltip("Jauge en cases (une Image par charge, en Image Type = Filled, Fill Method = Horizontal). La case qui se recharge se remplit petit à petit.")]
+        [SerializeField] private Image[] powerSegments = new Image[0];
+        [Tooltip("Objet qui contient toute la jauge (fonds compris) : caché quand l'étage n'a pas de pouvoir.")]
+        [SerializeField] private GameObject powerGaugeRoot;
+        [SerializeField] private Color segmentFullColor = new Color(0.25f, 0.82f, 0.36f);
+        [SerializeField] private Color segmentChargingColor = new Color(0.25f, 0.82f, 0.36f, 0.45f);
+        [Tooltip("Icône du pouvoir : prend l'icône du PowerData de l'étage (cachée s'il n'y a pas de pouvoir)")]
+        [SerializeField] private Image powerIcon;
         [Tooltip("Barre de vie sous le % : Image en Image Type = Filled, Fill Method = Horizontal")]
         [SerializeField] private Image healthBar;
         [Tooltip("Les 3 petites cases 1 · 2 · 3 sous l'arme : celle de l'arme en main prend la couleur active")]
@@ -115,6 +125,7 @@ namespace ChaosTower.UI
             // la recharge du pouvoir avance en continu : seule la barre est mise à jour à chaque image
             if (powerBar != null && _powers != null && _powers.MaxCharges > 0)
                 powerBar.fillAmount = Mathf.Clamp01((_powers.Charges + (_powers.Charges < _powers.MaxCharges ? _powers.RechargeProgress : 0f)) / _powers.MaxCharges);
+            UpdateSegments();
         }
 
         // ---------------------------------------------------------------- affichage
@@ -155,10 +166,36 @@ namespace ChaosTower.UI
             }
         }
 
+        /// <summary>Une case par charge : pleine = vert, celle qui se recharge se remplit, les autres sont vides.</summary>
+        private void UpdateSegments()
+        {
+            bool has = _powers != null && _powers.ActivePower != null && _powers.MaxCharges > 0;
+            if (powerGaugeRoot != null && powerGaugeRoot.activeSelf != has) powerGaugeRoot.SetActive(has);
+            if (powerSegments == null || powerSegments.Length == 0) return;
+            int charges = has ? _powers.Charges : 0, max = has ? _powers.MaxCharges : 0;
+            for (int i = 0; i < powerSegments.Length; i++)
+            {
+                Image seg = powerSegments[i];
+                if (seg == null) continue;
+                seg.enabled = has && i < max;                          // pas plus de cases que de charges
+                if (!seg.enabled) continue;
+                if (i < charges) { seg.fillAmount = 1f; seg.color = segmentFullColor; }
+                else if (i == charges) { seg.fillAmount = _powers.RechargeProgress; seg.color = segmentChargingColor; }
+                else { seg.fillAmount = 0f; seg.color = segmentChargingColor; }
+            }
+        }
+
         private void ShowPower(int charges, int max)
         {
             bool has = _powers != null && _powers.ActivePower != null && _powers.ActivePower.Data != null;
             SetText(powerText, has ? _powers.ActivePower.Data.DisplayName.ToUpperInvariant() : "-");
+            if (powerIcon != null)
+            {
+                Sprite icon = has ? _powers.ActivePower.Data.Icon : null;
+                powerIcon.enabled = icon != null;
+                powerIcon.sprite = icon;
+            }
+            UpdateSegments();
             if (powerBar != null)
             {
                 powerBar.enabled = has;

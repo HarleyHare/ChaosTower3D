@@ -12,20 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 350284cb6ebd3a54caba0b89259be015, type: 3}
   m_Name: PD_EP2_Potion
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Powers.PowerData
-  displayName: Potion explosive
-  icon: {fileID: 0}
+  displayName: Potion
+  icon: {fileID: 21300000, guid: ce49d5617c792084bad08221e76cba45, type: 3}
   maxCharges: 5
   rechargeTime: 60
   range: 10
   radius: 4
   damage: 60
-  launchAngle: 45
+  launchAngle: 20
   hitMask:
     serializedVersion: 2
     m_Bits: 4294967295
   damagesPlayer: 0
   noiseRadius: 20
-  projectilePrefab: {fileID: 0}
+  projectilePrefab: {fileID: 6498834852673267274, guid: 99c93a9455a99a841b3c2c4502510b18, type: 3}
+  explosionPrefab: {fileID: 1199401507226813439, guid: 9b5358711b7f50f419079aeada1f12d3, type: 3}
   placeholderColor: {r: 0.6, g: 0.2, b: 0.9, a: 1}
   castSound: {fileID: 0}
   impactSound: {fileID: 0}
