@@ -118,8 +118,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 131
+        x: 0
+        y: 132
         width: 65
         height: 65
       alignment: 7
@@ -140,8 +140,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_1
       rect:
         serializedVersion: 2
-        x: 66
-        y: 131
+        x: 65
+        y: 132
         width: 65
         height: 65
       alignment: 7
@@ -162,8 +162,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_2
       rect:
         serializedVersion: 2
-        x: 131
-        y: 131
+        x: 130
+        y: 132
         width: 65
         height: 65
       alignment: 7
@@ -184,8 +184,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_3
       rect:
         serializedVersion: 2
-        x: 196
-        y: 131
+        x: 195
+        y: 132
         width: 65
         height: 65
       alignment: 7
@@ -206,8 +206,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_4
       rect:
         serializedVersion: 2
-        x: 261
-        y: 131
+        x: 260
+        y: 132
         width: 65
         height: 65
       alignment: 7
@@ -228,7 +228,7 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_5
       rect:
         serializedVersion: 2
-        x: 1
+        x: 0
         y: 66
         width: 65
         height: 65
@@ -250,7 +250,7 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_6
       rect:
         serializedVersion: 2
-        x: 66
+        x: 65
         y: 66
         width: 65
         height: 65
@@ -272,7 +272,7 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_7
       rect:
         serializedVersion: 2
-        x: 131
+        x: 130
         y: 66
         width: 65
         height: 65
@@ -294,7 +294,7 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_8
       rect:
         serializedVersion: 2
-        x: 196
+        x: 195
         y: 66
         width: 65
         height: 65
@@ -316,7 +316,7 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_9
       rect:
         serializedVersion: 2
-        x: 261
+        x: 260
         y: 66
         width: 65
         height: 65
@@ -338,8 +338,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_10
       rect:
         serializedVersion: 2
-        x: 1
-        y: 1
+        x: 0
+        y: 0
         width: 65
         height: 65
       alignment: 7
@@ -360,8 +360,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_11
       rect:
         serializedVersion: 2
-        x: 66
-        y: 1
+        x: 65
+        y: 0
         width: 65
         height: 65
       alignment: 7
@@ -382,8 +382,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_12
       rect:
         serializedVersion: 2
-        x: 131
-        y: 1
+        x: 130
+        y: 0
         width: 65
         height: 65
       alignment: 7
@@ -404,8 +404,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_13
       rect:
         serializedVersion: 2
-        x: 196
-        y: 1
+        x: 195
+        y: 0
         width: 65
         height: 65
       alignment: 7
@@ -426,8 +426,8 @@ TextureImporter:
       name: Wolfenstein_Player_Weapons_14
       rect:
         serializedVersion: 2
-        x: 261
-        y: 1
+        x: 260
+        y: 0
         width: 65
         height: 65
       alignment: 7
@@ -458,7 +458,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":65.0,"y":65.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":true,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":65.0,"y":65.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":1.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Wolfenstein_Player_Weapons_0: 6315100181400370658
       Wolfenstein_Player_Weapons_1: -944014540
