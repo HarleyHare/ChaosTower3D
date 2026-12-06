@@ -80,7 +80,6 @@ namespace ChaosTower.Level
             ("Clé", "94A3B8", CellKind.Key),
             ("Mur secret", "FFF200", CellKind.SecretWall),
             ("Départ", "5C2A14", CellKind.PlayerStart),
-          
             ("Sortie optionnelle", "E87543", CellKind.OptionalExit),
             ("Animal (rapide)", "FFB561", CellKind.Enemy),
             ("Ennemi de base", "FF9A2E", CellKind.Enemy),

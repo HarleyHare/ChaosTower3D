@@ -24,4 +24,8 @@ MonoBehaviour:
   fireSound: {fileID: 8300000, guid: 3b8de14786d44e04b56589be7c341eed, type: 3}
   emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
   impactSounds: []
-  viewSprites: []
+  viewSprites:
+  - {fileID: -1838181735, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 1907740687, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 469305225, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 279152490, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
