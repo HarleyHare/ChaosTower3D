@@ -5,6 +5,7 @@
 //           02/12/2026 SS — icône du pouvoir lue dans PowerData
 //           05/12/2026 SS — jauge du pouvoir en cases (une par charge)
 //           07/12/2026 SS — icône d'arme lue dans WeaponData si renseignée
+//           07/12/2026 SS — case d'arme grisée tant que l'arme n'est pas ramassée
 // Rôle    : partie technique du HUD façon Wolfenstein (barre du bas) :
 //           LEVEL · SCORE · LIVES · HEALTH · AMMO · KEY · WEAPON · POWER.
 //           Récupère les valeurs sur le joueur et met les textes à jour
@@ -63,13 +64,16 @@ namespace ChaosTower.UI
         [SerializeField] private Graphic[] weaponSlots = new Graphic[3];
         [SerializeField] private Color slotActiveColor = Color.white;
         [SerializeField] private Color slotInactiveColor = new Color(0.56f, 0.56f, 0.97f, 0.6f);
+        [Tooltip("Case d'une arme pas encore ramassée (ex. la SMG au début de l'étage)")]
+        [SerializeField] private Color slotLockedColor = new Color(0.35f, 0.35f, 0.35f, 0.35f);
 
         [Header("Réglages")]
         [Tooltip("Numéro affiché dans LEVEL. 0 = lu dans le nom de la scène (EP_01 → 1).")]
         [SerializeField] private int levelNumber = 0;
         [Tooltip("Couleur des PV quand la santé est critique")]
         [SerializeField] private Color criticalColor = Color.red;
-
+        [Tooltip("Les chiffres 1 · 2 · 3, dans le même ordre que Weapon Slots")]
+        [SerializeField] private Graphic[] weaponSlotNumbers = new Graphic[3];
         private PlayerInventory _inventory;
         private PlayerHealth _health;
         private PlayerScore _score;
@@ -158,7 +162,13 @@ namespace ChaosTower.UI
             string name = weapon != null && weapon.Data != null ? weapon.Data.DisplayName : "-";
             SetText(weaponText, name.ToUpperInvariant());
             for (int i = 0; i < weaponSlots.Length; i++)
-                if (weaponSlots[i] != null) weaponSlots[i].color = i == slot ? slotActiveColor : slotInactiveColor;
+            {
+                Color c = i == slot ? slotActiveColor
+                        : _weapons != null && !_weapons.IsUnlocked(i) ? slotLockedColor
+                        : slotInactiveColor;
+                if (weaponSlots[i] != null) weaponSlots[i].color = c;
+                if (i < weaponSlotNumbers.Length && weaponSlotNumbers[i] != null) weaponSlotNumbers[i].color = c;
+            }
             if (weaponIcon != null)
             {
                 // l'icône de la fiche de l'arme d'abord (armes différentes à chaque étage), sinon celle du HUD

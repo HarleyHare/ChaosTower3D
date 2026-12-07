@@ -4,6 +4,8 @@
 // Rôle    : bouton « Générer le niveau » du LevelBuilder. Lit la carte PNG
 //           pixel par pixel et construit l'étage dans la scène (grey-box
 //           tant que les prefabs ne sont pas renseignés dans la palette).
+// Modifs  : 07/12/2026 SS — mur secret : garde son propre matériau s'il en a un
+//           dans la palette (mur décoré, plus facile à repérer)
 // ------------------------------------------------------------
 using System.Collections.Generic;
 using System.IO;
@@ -12,7 +14,6 @@ using System.Text;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
-using ChaosTower.Player;
 
 namespace ChaosTower.Level.EditorTools
 {
@@ -128,8 +129,11 @@ namespace ChaosTower.Level.EditorTools
                 if (kind[x, y] == CellKind.SecretWall)
                 {
                     // pas « static » : le mur doit pouvoir bouger en jeu
-                    // le mur secret prend l'apparence des murs qui l'entourent, pour être invisible dans chaque salle
-                    var look = NeighborWallEntry(kind, entry, x, y, w, h) ?? entry[x, y];
+                    // le mur secret garde son propre matériau s'il en a un dans la palette (mur décoré, à repérer) ;
+                    // sinon il prend l'apparence des murs qui l'entourent
+                    var own = entry[x, y];
+                    bool custom = own != null && own.materials != null && own.materials.Length > 0 && own.materials[0] != null;
+                    var look = custom ? own : NeighborWallEntry(kind, entry, x, y, w, h) ?? own;
                     var go = Place(look, walls, "MurSecret", Pos(x, y, H / 2f), new Vector3(s, H, s), new Color32(255, 242, 0, 255), PrimitiveType.Cube, 0f, false, x * 73856093 ^ y * 19349663);
                     go.name = $"MurSecret_{x}_{y}";
                     var secret = go.GetComponentInChildren<SecretWall>();
@@ -212,7 +216,6 @@ namespace ChaosTower.Level.EditorTools
                         var door = go.GetComponentInChildren<Door>();
                         if (door == null) door = go.AddComponent<Door>();
                         door.locked = kind[x, y] == CellKind.LockedDoor;
-                        door.requiredKey = e != null ? e.keyColor : KeyColor.Silver;
                         door.openSound = b.doorOpenSound;
                         door.closeSound = b.doorCloseSound;
                         door.lockedSound = b.doorLockedSound;
@@ -246,12 +249,8 @@ namespace ChaosTower.Level.EditorTools
                             kind[x, y] == CellKind.Key ? PrimitiveType.Cube : PrimitiveType.Sphere, 0f, false);
                         go.name = $"{label}_{x}_{y}";
                         SetTrigger(go);
-                        if (kind[x, y] == CellKind.Key)
-                        {
-                            var key = go.GetComponentInChildren<KeyPickup>();
-                            if (key == null) key = go.AddComponent<KeyPickup>();
-                            key.color = e != null ? e.keyColor : KeyColor.Silver;
-                        }
+                        if (kind[x, y] == CellKind.Key && go.GetComponentInChildren<KeyPickup>() == null)
+                            go.AddComponent<KeyPickup>();   // couleur argent par défaut, modifiable dans le prefab
                         // trésors, soins, munitions, arme, 1-UP : réglés d'après leur couleur
                         if (kind[x, y] == CellKind.Pickup && go.GetComponentInChildren<ItemPickup>() == null)
                         {

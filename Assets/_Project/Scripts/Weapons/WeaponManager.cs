@@ -3,7 +3,7 @@
 // Autrice : SD — créé le 03/11/2026
 // Rôle : emplacements d'armes du joueur (corps à corps, arme de
 //        poing, arme rafale), changement d'arme et tir
-// Modifs :
+// Modifs : 07/12/2026 SS — IsUnlocked() pour griser les cases du HUD
 // ------------------------------------------------------------
 using System;
 using UnityEngine;
@@ -40,6 +40,9 @@ namespace ChaosTower.Weapons
 
         public Weapon CurrentWeapon => _current >= 0 ? slots[_current] : null;
         public int CurrentSlot => _current;
+
+        /// <summary>Le joueur possède-t-il l'arme de cet emplacement ? (le HUD grise les autres)</summary>
+        public bool IsUnlocked(int slot) => _unlocked != null && slot >= 0 && slot < _unlocked.Length && _unlocked[slot];
 
         private void Awake()
         {
