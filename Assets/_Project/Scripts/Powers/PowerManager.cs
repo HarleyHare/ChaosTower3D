@@ -3,7 +3,7 @@
 // Autrice : SD — créé le 16/11/2026
 // Rôle : jauge de pouvoir du joueur : 5 charges, une charge
 //        regagnée toutes les 60 s, touche Pouvoir (clic droit / Y)
-// Modifs :
+// Modifs : 07/12/2026 SD — charge les contrôles tout seul si le champ est vide
 // ------------------------------------------------------------
 using System;
 using ChaosTower.Player;
@@ -41,6 +41,7 @@ namespace ChaosTower.Powers
 
         private void Awake()
         {
+            controls = ControlsLocator.Resolve(controls, this); // secours si le champ Controls est vide
             _powerAction = controls.FindActionMap("Player", throwIfNotFound: true).FindAction("Power", true);
             _health = GetComponent<PlayerHealth>();
             _charges = MaxCharges; // jauge pleine en début d'étage

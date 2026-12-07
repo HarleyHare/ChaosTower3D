@@ -22,7 +22,7 @@ namespace ChaosTower.EditorTools
     public static class SandboxSceneBuilder
     {
         private const string ScenePath = "Assets/_Project/Scenes/Sandbox/Sandbox_Sonja.unity";
-        private const string ControlsPath = "Assets/_Project/Data/ChaosTowerControls.inputactions";
+        private const string ControlsPath = "Assets/_Project/Data/Resources/ChaosTowerControls.inputactions";
         private const string WeaponDataFolder = "Assets/_Project/Data/Weapons";
         private const string PowerDataFolder = "Assets/_Project/Data/Powers";
         private const string SfxFolder = "Assets/_Project/Audio/SFX";
