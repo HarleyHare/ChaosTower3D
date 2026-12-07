@@ -25,6 +25,12 @@ namespace ChaosTower.Level
         public Material ceilingMaterial;
         public Material doorFrameMaterial;
 
+        [Header("Sons (posés sur les portes et murs secrets générés)")]
+        [Tooltip("SFX_EP1_Door_Open")] public AudioClip doorOpenSound;
+        [Tooltip("SFX_EP1_Door_Close")] public AudioClip doorCloseSound;
+        [Tooltip("Porte verrouillée sans la clé (facultatif)")] public AudioClip doorLockedSound;
+        [Tooltip("SFX_EP1_SecretWall")] public AudioClip secretWallSound;
+
         [Header("Afficher (décocher pour ne voir que la carte)")]
         public bool showDoors = true;
         public bool showEnemies = true;

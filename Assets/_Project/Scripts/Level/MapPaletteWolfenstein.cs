@@ -6,6 +6,7 @@
 // ------------------------------------------------------------
 using System.Collections.Generic;
 using UnityEngine;
+using ChaosTower.Player;
 
 namespace ChaosTower.Level
 {
@@ -41,6 +42,9 @@ namespace ChaosTower.Level
         
         //Hauteur du sprite au-dessus du sol, en mètres (ex. 2,3 pour un lustre accroché au plafond)
         public float spriteHeight = 0f;
+
+        //Portes verrouillées et clés : couleur de la clé (argent par défaut)
+        public KeyColor keyColor = KeyColor.Silver;
     }
 
     [CreateAssetMenu(menuName = "ChaosTower/Map Palette", fileName = "MapPaletteWolfenstein")]
@@ -76,7 +80,6 @@ namespace ChaosTower.Level
             ("Clé", "94A3B8", CellKind.Key),
             ("Mur secret", "FFF200", CellKind.SecretWall),
             ("Départ", "5C2A14", CellKind.PlayerStart),
-          
             ("Sortie optionnelle", "E87543", CellKind.OptionalExit),
             ("Animal (rapide)", "FFB561", CellKind.Enemy),
             ("Ennemi de base", "FF9A2E", CellKind.Enemy),

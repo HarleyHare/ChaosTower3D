@@ -6,8 +6,11 @@
 //        pour tester le déplacement et le tir sans attendre les maps.
 // Modifs : 03/11/2026 SD — sol en bloc épais, joueur posé à 0,1 m
 //          16/11/2026 SD — ajoute PlayerHealth et ses touches de test
+//          16/11/2026 SD — ajoute la potion (+ menu pour une scène existante)
+//          18/11/2026 SD — menu pour brancher les sons de test
 // ------------------------------------------------------------
 using ChaosTower.Player;
+using ChaosTower.Powers;
 using ChaosTower.Weapons;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -21,6 +24,8 @@ namespace ChaosTower.EditorTools
         private const string ScenePath = "Assets/_Project/Scenes/Sandbox/Sandbox_Sonja.unity";
         private const string ControlsPath = "Assets/_Project/Data/ChaosTowerControls.inputactions";
         private const string WeaponDataFolder = "Assets/_Project/Data/Weapons";
+        private const string PowerDataFolder = "Assets/_Project/Data/Powers";
+        private const string SfxFolder = "Assets/_Project/Audio/SFX";
         private const string MaterialFolder = "Assets/_Project/Art/Materials";
         private const float Cell = 2f;      // une case = 2 m (TDD)
         private const float WallHeight = 3f;
@@ -64,6 +69,7 @@ namespace ChaosTower.EditorTools
             Material floorMat = GetOrCreateMaterial("MAT_Sandbox_Floor", new Color(0.3f, 0.3f, 0.3f));
             Vector3 spawn = BuildLevel(wallMat, floorMat);
             CreatePlayer(spawn, controls);
+            WireTestSounds();
 
             EditorSceneManager.SaveScene(scene, ScenePath);
             Debug.Log($"[Sandbox] Scène créée : {ScenePath}. Appuie sur Play pour tester.");
@@ -96,6 +102,7 @@ namespace ChaosTower.EditorTools
             Material floorMat = GetOrCreateMaterial("MAT_Sandbox_Floor", new Color(0.3f, 0.3f, 0.3f));
             Vector3 spawn = BuildLevel(wallMat, floorMat);
             CreatePlayer(spawn, controls);
+            WireTestSounds();
 
             EditorSceneManager.MarkSceneDirty(UnityEngine.SceneManagement.SceneManager.GetActiveScene());
             Debug.Log("[Sandbox] Terrain de test ajouté. Appuie sur Play pour tester.");
@@ -245,10 +252,116 @@ namespace ChaosTower.EditorTools
             player.AddComponent<PlayerHealth>();
             player.AddComponent<PlayerHealthDebug>();
 
+            // Pouvoir : la potion de l'étage 2, pour pouvoir la tester
+            AddPotion(player);
+
             // Affichage de test
             var hud = player.AddComponent<DebugHUD>();
             Set(hud, "inventory", inventory);
             Set(hud, "weapons", manager);
+        }
+
+        [MenuItem("ChaosTower/Brancher les sons de test (armes, joueur, cibles)")]
+        public static void WireTestSounds()
+        {
+            AudioClip Clip(string name) => AssetDatabase.LoadAssetAtPath<AudioClip>($"{SfxFolder}/{name}.wav");
+            AudioClip[] Clips(string prefix, int count)
+            {
+                var list = new AudioClip[count];
+                for (int i = 0; i < count; i++) list[i] = Clip($"{prefix}{i + 1}");
+                return list;
+            }
+            void SetClip(Object target, string field, AudioClip clip)
+            {
+                var so = new SerializedObject(target);
+                so.FindProperty(field).objectReferenceValue = clip;
+                so.ApplyModifiedPropertiesWithoutUndo();
+            }
+            void SetClips(Object target, string field, AudioClip[] clips)
+            {
+                var so = new SerializedObject(target);
+                var prop = so.FindProperty(field);
+                prop.arraySize = clips.Length;
+                for (int i = 0; i < clips.Length; i++) prop.GetArrayElementAtIndex(i).objectReferenceValue = clips[i];
+                so.ApplyModifiedPropertiesWithoutUndo();
+            }
+
+            // Réglages des armes (fichiers .asset partagés par toutes les scènes)
+            var pistol = AssetDatabase.LoadAssetAtPath<WeaponData>($"{WeaponDataFolder}/WD_EP1_Pistol.asset");
+            var machineGun = AssetDatabase.LoadAssetAtPath<WeaponData>($"{WeaponDataFolder}/WD_EP1_MachineGun.asset");
+            var knife = AssetDatabase.LoadAssetAtPath<WeaponData>($"{WeaponDataFolder}/WD_EP1_Knife.asset");
+            if (pistol != null) { SetClip(pistol, "fireSound", Clip("SFX_Pistol_Shot")); SetClip(pistol, "emptySound", Clip("SFX_Weapon_Empty")); EditorUtility.SetDirty(pistol); }
+            if (machineGun != null) { SetClip(machineGun, "fireSound", Clip("SFX_MachineGun_Shot")); SetClip(machineGun, "emptySound", Clip("SFX_Weapon_Empty")); EditorUtility.SetDirty(machineGun); }
+            if (knife != null) { SetClip(knife, "fireSound", Clip("SFX_Knife_Swing")); SetClips(knife, "impactSounds", Clips("SFX_Knife_Hit_", 3)); EditorUtility.SetDirty(knife); }
+            AssetDatabase.SaveAssets();
+
+            // Joueur et cibles de la scène ouverte
+            int players = 0, targets = 0;
+            foreach (var health in Object.FindObjectsByType<PlayerHealth>(FindObjectsSortMode.None))
+            {
+                SetClip(health, "hurtSound", Clip("SFX_Player_Hurt"));
+                players++;
+            }
+            foreach (var dummy in Object.FindObjectsByType<DummyTarget>(FindObjectsSortMode.None))
+            {
+                SetClips(dummy, "hurtSounds", new[] { Clip("SFX_EP1_Guard_Hurt") });
+                SetClips(dummy, "deathSounds", Clips("SFX_EP1_Guard_Death_", 8));
+                targets++;
+            }
+            EditorSceneManager.MarkSceneDirty(UnityEngine.SceneManagement.SceneManager.GetActiveScene());
+            Debug.Log($"[Sandbox] Sons branchés : 3 armes, {players} joueur(s), {targets} cible(s). Enregistre la scène (Ctrl + S).");
+        }
+
+        [MenuItem("ChaosTower/Ajouter la potion au joueur de la scène ouverte")]
+        public static void AddPotionToOpenScene()
+        {
+            var player = GameObject.FindWithTag("Player");
+            if (player == null)
+            {
+                EditorUtility.DisplayDialog("Joueur introuvable", "Aucun objet avec le tag « Player » dans la scène ouverte.", "OK");
+                return;
+            }
+            if (player.GetComponent<PowerManager>() != null)
+            {
+                EditorUtility.DisplayDialog("Déjà présent", "Le joueur a déjà un PowerManager.", "OK");
+                return;
+            }
+
+            AddPotion(player);
+            EditorSceneManager.MarkSceneDirty(player.scene);
+            Debug.Log("[Sandbox] Potion ajoutée au joueur. Enregistre la scène (Ctrl + S) puis Play : clic droit pour lancer.");
+        }
+
+        private static void AddPotion(GameObject player)
+        {
+            var controls = AssetDatabase.LoadAssetAtPath<InputActionAsset>(ControlsPath);
+            var cam = player.GetComponentInChildren<Camera>();
+
+            var potion = player.AddComponent<PotionPower>();
+            var so = new SerializedObject(potion);
+            so.FindProperty("data").objectReferenceValue = GetOrCreatePowerData("PD_EP2_Potion");
+            so.FindProperty("aimOrigin").objectReferenceValue = cam != null ? cam.transform : null;
+            so.FindProperty("audioSource").objectReferenceValue = player.GetComponent<AudioSource>();
+            so.ApplyModifiedPropertiesWithoutUndo();
+
+            var manager = player.AddComponent<PowerManager>();
+            Set(manager, "controls", controls);
+            Set(manager, "activePower", potion);
+        }
+
+        private static PowerData GetOrCreatePowerData(string fileName)
+        {
+            if (!AssetDatabase.IsValidFolder(PowerDataFolder))
+                AssetDatabase.CreateFolder("Assets/_Project/Data", "Powers");
+
+            string path = $"{PowerDataFolder}/{fileName}.asset";
+            var existing = AssetDatabase.LoadAssetAtPath<PowerData>(path);
+            if (existing != null) return existing; // on ne touche pas aux réglages déjà faits
+
+            // Les valeurs par défaut de PowerData sont celles du TDD (5 charges, 60 s, 10 m, 4 m, 60 dégâts)
+            var data = ScriptableObject.CreateInstance<PowerData>();
+            AssetDatabase.CreateAsset(data, path);
+            return data;
         }
 
         private static Weapon CreateWeapon<T>(GameObject holder, string name, WeaponData data,

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f2ccffd5757564c8da16f47abb35bd, type: 3}
   m_Name: WD_EP1_Pistol
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.WeaponData
-  displayName: Pistolet
+  displayName: Gun
   baseDamage: 15
   damageAtMaxRange: 0.5
   damageVariance: 0.1
@@ -21,5 +21,11 @@ MonoBehaviour:
   range: 40
   ammoPerShot: 1
   noiseRadius: 20
-  fireSound: {fileID: 0}
-  viewSprites: []
+  fireSound: {fileID: 8300000, guid: 3b8de14786d44e04b56589be7c341eed, type: 3}
+  emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
+  impactSounds: []
+  viewSprites:
+  - {fileID: -1838181735, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 1907740687, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 469305225, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 279152490, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}

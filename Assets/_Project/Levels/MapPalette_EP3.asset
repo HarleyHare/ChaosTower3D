@@ -1,0 +1,717 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ab5d05ce618e0f4ab62b693604801d3, type: 3}
+  m_Name: MapPalette_EP3
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Level.MapPalette
+  entries:
+  - label: Mur
+    color:
+      serializedVersion: 2
+      rgba: 4279703319
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: c707af581c44e914dbc4f1a285fdf967, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Panneau \xE9lectronique"
+    color:
+      serializedVersion: 2
+      rgba: 4284237858
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 9ee9062d7da1a71419b8d5cbdf7b00d4, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Hublot \xE9toiles"
+    color:
+      serializedVersion: 2
+      rgba: 4284362251
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 2424603420d67d344bd408f691bc0a4b, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Hublot Terre
+    color:
+      serializedVersion: 2
+      rgba: 4280700191
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: d2694160c2b94ec42810d3fb06e9ea9d, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Hublot soleil
+    color:
+      serializedVersion: 2
+      rgba: 4279252042
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 4f6173fb08fcab649aa95426897334fd, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Mur croix
+    color:
+      serializedVersion: 2
+      rgba: 4281021242
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 7769b25aebffb8f48bb96a26ed716660, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Panneau Attention
+    color:
+      serializedVersion: 2
+      rgba: 4279388746
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 01f5007ad39f6c34f8bd00dc91e6d6f1, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Casiers
+    color:
+      serializedVersion: 2
+      rgba: 4281547567
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 7eef083a3cc37c74eada87d567b8b1cf, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Hublot bataille spatiale
+    color:
+      serializedVersion: 2
+      rgba: 4283047739
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: b50cb21a8b2ccc6408b6a215da1f0a4e, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Sol
+    color:
+      serializedVersion: 2
+      rgba: 4294967295
+    kind: 1
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Porte
+    color:
+      serializedVersion: 2
+      rgba: 4294399400
+    kind: 2
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 7e47bfa221c498f4f9b9216e6cf5b213, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Porte verrouill\xE9e argent"
+    color:
+      serializedVersion: 2
+      rgba: 4292990411
+    kind: 3
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 6488be93608a96046982e8ef6063c2cc, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Porte verrouill\xE9e or"
+    color:
+      serializedVersion: 2
+      rgba: 4279618810
+    kind: 3
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 0
+  - label: "Cl\xE9 argent"
+    color:
+      serializedVersion: 2
+      rgba: 4290290580
+    kind: 5
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -79734461, guid: 537127bac24b834438e325f642eb020e, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Cl\xE9 or"
+    color:
+      serializedVersion: 2
+      rgba: 4278487754
+    kind: 5
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 6835265967753524661, guid: 537127bac24b834438e325f642eb020e, type: 3}
+    spriteHeight: 0
+    keyColor: 0
+  - label: Mur secret
+    color:
+      serializedVersion: 2
+      rgba: 4278252287
+    kind: 4
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "D\xE9part"
+    color:
+      serializedVersion: 2
+      rgba: 4279511644
+    kind: 6
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Sortie
+    color:
+      serializedVersion: 2
+      rgba: 4281028774
+    kind: 2
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Sortie optionnelle
+    color:
+      serializedVersion: 2
+      rgba: 4282611176
+    kind: 8
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Animal (rapide)
+    color:
+      serializedVersion: 2
+      rgba: 4284593663
+    kind: 9
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Ennemi de base
+    color:
+      serializedVersion: 2
+      rgba: 4281244415
+    kind: 9
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Boss
+    color:
+      serializedVersion: 2
+      rgba: 4278222591
+    kind: 9
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Trajet de patrouille
+    color:
+      serializedVersion: 2
+      rgba: 4293841698
+    kind: 10
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Croix
+    color:
+      serializedVersion: 2
+      rgba: 4293447675
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 9060412142548726234, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Calice
+    color:
+      serializedVersion: 2
+      rgba: 4292126969
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -525374562, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Coffre
+    color:
+      serializedVersion: 2
+      rgba: 4288235756
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1095470174, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Couronne
+    color:
+      serializedVersion: 2
+      rgba: 4284291262
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1255948410, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Gamelle
+    color:
+      serializedVersion: 2
+      rgba: 4288543193
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 5899707520498051879, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Assiette
+    color:
+      serializedVersion: 2
+      rgba: 4281722531
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 2011335894, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Trousse de soin
+    color:
+      serializedVersion: 2
+      rgba: 4279083877
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 925411012, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Sang
+    color:
+      serializedVersion: 2
+      rgba: 4290706150
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -476565665, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Arme rapide
+    color:
+      serializedVersion: 2
+      rgba: 4294821267
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 895776092, guid: 3fd0420f2dbce9444a23749c478d914a, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Chargeur
+    color:
+      serializedVersion: 2
+      rgba: 4292365853
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 5516166701031053861, guid: 3fd0420f2dbce9444a23749c478d914a, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Sph\xE8re 1-UP"
+    color:
+      serializedVersion: 2
+      rgba: 4281335961
+    kind: 11
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1562378089, guid: 537127bac24b834438e325f642eb020e, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Tonneau orange
+    color:
+      serializedVersion: 2
+      rgba: 4282206975
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 3805241097944268079, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Table et fauteuils
+    color:
+      serializedVersion: 2
+      rgba: 4281549311
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -544761555, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Colonne \xE0 bulles"
+    color:
+      serializedVersion: 2
+      rgba: 4280891391
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -167932232, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Squelette pendu au sabre
+    color:
+      serializedVersion: 2
+      rgba: 4280233727
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1919369541, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "\xC9chelle"
+    color:
+      serializedVersion: 2
+      rgba: 4279510271
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1249056683, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Plante carnivore
+    color:
+      serializedVersion: 2
+      rgba: 4278852607
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1166974554, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Lavabo
+    color:
+      serializedVersion: 2
+      rgba: 4278194687
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1842635116, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Plante s\xE9ch\xE9e"
+    color:
+      serializedVersion: 2
+      rgba: 4278194421
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1686882461, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Vase
+    color:
+      serializedVersion: 2
+      rgba: 4278194411
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1250793082, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Table hexagonale
+    color:
+      serializedVersion: 2
+      rgba: 4278194144
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 6847392, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Hologramme
+    color:
+      serializedVersion: 2
+      rgba: 4278193878
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -218010739, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Cage de force vide
+    color:
+      serializedVersion: 2
+      rgba: 4278193868
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1224646741, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Cage de force avec prisonnier
+    color:
+      serializedVersion: 2
+      rgba: 4278193602
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 134358685, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Lit
+    color:
+      serializedVersion: 2
+      rgba: 4278193336
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1573310037, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Coffre
+    color:
+      serializedVersion: 2
+      rgba: 4278193325
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -49879611, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Pupitre terminal
+    color:
+      serializedVersion: 2
+      rgba: 4278193059
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1050609468, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Ordinateur central
+    color:
+      serializedVersion: 2
+      rgba: 4278192793
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -443487834, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Drapeau
+    color:
+      serializedVersion: 2
+      rgba: 4278192783
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1399519609, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Plan\xE8te holographique"
+    color:
+      serializedVersion: 2
+      rgba: 4278192517
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 2048450516, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Support pour sabres
+    color:
+      serializedVersion: 2
+      rgba: 4278192250
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 639913873, guid: a7ce1f4b5e6bb904e9983d821914334d, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Flaque d'eau
+    color:
+      serializedVersion: 2
+      rgba: 4292537792
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 409919874313654882, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Lustre
+    color:
+      serializedVersion: 2
+      rgba: 4291881135
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -219369260, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Squelette allong\xE9"
+    color:
+      serializedVersion: 2
+      rgba: 4291224479
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -775564103, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Suspension
+    color:
+      serializedVersion: 2
+      rgba: 4290633358
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -470707631, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Tuyaux acier
+    color:
+      serializedVersion: 2
+      rgba: 4289976701
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1502439255, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Tas de cr\xE2nes"
+    color:
+      serializedVersion: 2
+      rgba: 4289320301
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1841596470, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Mini pot
+    color:
+      serializedVersion: 2
+      rgba: 4288729180
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -717142531, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Os et sang
+    color:
+      serializedVersion: 2
+      rgba: 4288072524
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 101698011, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Flaque de sang
+    color:
+      serializedVersion: 2
+      rgba: 4287415867
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 732886994, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "D\xE9bris 1"
+    color:
+      serializedVersion: 2
+      rgba: 4286691125
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -2114510289, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "D\xE9bris 2"
+    color:
+      serializedVersion: 2
+      rgba: 4285900336
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -202773141, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "D\xE9bris 3"
+    color:
+      serializedVersion: 2
+      rgba: 4285109547
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1660463722, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "D\xE9bris 4"
+    color:
+      serializedVersion: 2
+      rgba: 4284384551
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -255819785, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Tuyaux cuivre
+    color:
+      serializedVersion: 2
+      rgba: 4283593762
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 605196939, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "C\xE2bles"
+    color:
+      serializedVersion: 2
+      rgba: 4282803229
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -2033138740, guid: f7e210252b77b5c439f6249cc37bbbec, type: 3}
+    spriteHeight: 0
+    keyColor: 1

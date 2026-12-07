@@ -12,6 +12,7 @@ using System.Text;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using ChaosTower.Player;
 
 namespace ChaosTower.Level.EditorTools
 {
@@ -26,8 +27,14 @@ namespace ChaosTower.Level.EditorTools
             var builder = (LevelBuilder)target;
 
             EditorGUILayout.Space();
-            if (GUILayout.Button("Générer le niveau", GUILayout.Height(32))) Generate(builder);
-            if (GUILayout.Button("Effacer le niveau généré")) Clear(builder);
+            // pendant le Play, les changements seraient perdus à l'arrêt : on bloque les boutons
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                EditorGUILayout.HelpBox("Arrête le mode Play pour générer ou effacer le niveau.", MessageType.Warning);
+            using (new EditorGUI.DisabledScope(EditorApplication.isPlayingOrWillChangePlaymode))
+            {
+                if (GUILayout.Button("Générer le niveau", GUILayout.Height(32))) Generate(builder);
+                if (GUILayout.Button("Effacer le niveau généré")) Clear(builder);
+            }
 
             if (!string.IsNullOrEmpty(builder.lastReport))
                 EditorGUILayout.HelpBox(builder.lastReport, MessageType.Info);
@@ -76,6 +83,7 @@ namespace ChaosTower.Level.EditorTools
             Transform decor = Child(root, "Decor");
 
             float s = b.cellSize, H = b.wallHeight;
+            _cell = s;
             Vector3 Pos(int x, int y, float height) => new Vector3((x + 0.5f) * s, height, (y + 0.5f) * s);
             bool IsWall(int x, int y) => x < 0 || y < 0 || x >= w || y >= h || kind[x, y] == CellKind.Wall || kind[x, y] == CellKind.SecretWall;
 
@@ -120,9 +128,13 @@ namespace ChaosTower.Level.EditorTools
                 if (kind[x, y] == CellKind.SecretWall)
                 {
                     // pas « static » : le mur doit pouvoir bouger en jeu
-                    var go = Place(entry[x, y], walls, "MurSecret", Pos(x, y, H / 2f), new Vector3(s, H, s), new Color32(255, 242, 0, 255), PrimitiveType.Cube, 0f, false, x * 73856093 ^ y * 19349663);
+                    // le mur secret prend l'apparence des murs qui l'entourent, pour être invisible dans chaque salle
+                    var look = NeighborWallEntry(kind, entry, x, y, w, h) ?? entry[x, y];
+                    var go = Place(look, walls, "MurSecret", Pos(x, y, H / 2f), new Vector3(s, H, s), new Color32(255, 242, 0, 255), PrimitiveType.Cube, 0f, false, x * 73856093 ^ y * 19349663);
                     go.name = $"MurSecret_{x}_{y}";
-                    if (go.GetComponentInChildren<SecretWall>() == null) go.AddComponent<SecretWall>();
+                    var secret = go.GetComponentInChildren<SecretWall>();
+                    if (secret == null) secret = go.AddComponent<SecretWall>();
+                    secret.pushSound = b.secretWallSound;
                     // le NavMesh passe sous le mur ; l'obstacle bloque les ennemis tant qu'il n'a pas glissé
                     var modifierType = System.Type.GetType("Unity.AI.Navigation.NavMeshModifier, Unity.AI.Navigation");
                     if (modifierType != null)
@@ -183,9 +195,6 @@ namespace ChaosTower.Level.EditorTools
                         break;
                     }
                     case CellKind.Patrol when !b.showPatrols:
-                    case CellKind.Exit when !b.showMarkers:
-                    case CellKind.OptionalExit when !b.showMarkers:
-                        break;
                     case CellKind.PlayerStart when !b.showMarkers:
                         start = Pos(x, y, 0f);   // la caméra de test reste placée au départ
                         break;
@@ -203,6 +212,10 @@ namespace ChaosTower.Level.EditorTools
                         var door = go.GetComponentInChildren<Door>();
                         if (door == null) door = go.AddComponent<Door>();
                         door.locked = kind[x, y] == CellKind.LockedDoor;
+                        door.requiredKey = e != null ? e.keyColor : KeyColor.Silver;
+                        door.openSound = b.doorOpenSound;
+                        door.closeSound = b.doorCloseSound;
+                        door.lockedSound = b.doorLockedSound;
 
                         // cadre en métal : une plaque sur la seule face de chaque mur voisin qui regarde la porte
                         if (b.doorFrameMaterial != null)
@@ -222,6 +235,7 @@ namespace ChaosTower.Level.EditorTools
                                 frame.GetComponent<MeshRenderer>().sharedMaterial = b.doorFrameMaterial;
                             }
                         }
+
                         Count(label);
                         break;
                     }
@@ -232,8 +246,19 @@ namespace ChaosTower.Level.EditorTools
                             kind[x, y] == CellKind.Key ? PrimitiveType.Cube : PrimitiveType.Sphere, 0f, false);
                         go.name = $"{label}_{x}_{y}";
                         SetTrigger(go);
-                        if (kind[x, y] == CellKind.Key && go.GetComponentInChildren<KeyPickup>() == null)
-                            go.AddComponent<KeyPickup>();   // couleur argent par défaut, modifiable dans le prefab
+                        if (kind[x, y] == CellKind.Key)
+                        {
+                            var key = go.GetComponentInChildren<KeyPickup>();
+                            if (key == null) key = go.AddComponent<KeyPickup>();
+                            key.color = e != null ? e.keyColor : KeyColor.Silver;
+                        }
+                        // trésors, soins, munitions, arme, 1-UP : réglés d'après leur couleur
+                        if (kind[x, y] == CellKind.Pickup && go.GetComponentInChildren<ItemPickup>() == null)
+                        {
+                            var pickup = go.AddComponent<ItemPickup>();
+                            if (!pickup.ConfigureFromColor(e.color))
+                                Debug.LogWarning($"[LevelBuilder] {label} ({x}, {y}) : couleur absente de la légende des objets, ItemPickup à régler à la main.");
+                        }
                         Count(label);
                         break;
                     }
@@ -253,8 +278,27 @@ namespace ChaosTower.Level.EditorTools
                     case CellKind.Exit:
                     case CellKind.OptionalExit:
                     {
+                        // une sortie posée dans un passage (murs des deux côtés) devient un « mur de sortie » :
+                        // il a l'air d'un mur (matériau de la ligne de palette), mais on le traverse et le niveau est gagné
+                        if ((IsWall(x - 1, y) && IsWall(x + 1, y)) || (IsWall(x, y - 1) && IsWall(x, y + 1)))
+                        {
+                            var wallExit = Place(e, walls, label, Pos(x, y, H / 2f), new Vector3(s, H, s), e.color, PrimitiveType.Cube, 0f, false);
+                            wallExit.name = $"MurSortie_{x}_{y}";
+                            SetTrigger(wallExit);                                  // traversable
+                            var wexit = wallExit.GetComponentInChildren<LevelExit>();
+                            if (wexit == null) wexit = wallExit.AddComponent<LevelExit>();
+                            wexit.optional = kind[x, y] == CellKind.OptionalExit;
+                            Count(label);
+                            break;
+                        }
                         var go = Place(e, marks, label, Pos(x, y, 1.2f), new Vector3(s * 0.8f, 2.4f, s * 0.8f), e.color, PrimitiveType.Cube, 0f, false);
                         SetTrigger(go);
+                        // la sortie existe toujours (c'est du gameplay) ; on ne la voit que si « Show Markers » est coché
+                        var exit = go.GetComponentInChildren<LevelExit>();
+                        if (exit == null) exit = go.AddComponent<LevelExit>();
+                        exit.optional = kind[x, y] == CellKind.OptionalExit;
+                        if (!b.showMarkers)
+                            foreach (var rend in go.GetComponentsInChildren<Renderer>()) rend.enabled = false;
                         Count(label);
                         break;
                     }
@@ -420,6 +464,26 @@ namespace ChaosTower.Level.EditorTools
             return go;
         }
 
+        /// <summary>Le type de mur le plus présent autour d'une case (murs « simples » en priorité, sans tableau ni bannière).</summary>
+        private static PaletteEntry NeighborWallEntry(CellKind[,] kind, PaletteEntry[,] entry, int x, int y, int w, int h)
+        {
+            var count = new Dictionary<PaletteEntry, int>();
+            void Look(int dx, int dy)
+            {
+                int nx = x + dx, ny = y + dy;
+                if (nx < 0 || ny < 0 || nx >= w || ny >= h || kind[nx, ny] != CellKind.Wall || entry[nx, ny] == null) return;
+                var e = entry[nx, ny];
+                int weight = e.label != null && e.label.Contains("+") ? 1 : 3;   // un mur décoré compte moins
+                count[e] = (count.TryGetValue(e, out int c) ? c : 0) + weight;
+            }
+            Look(1, 0); Look(-1, 0); Look(0, 1); Look(0, -1);
+            if (count.Count == 0) { Look(1, 1); Look(1, -1); Look(-1, 1); Look(-1, -1); }
+            PaletteEntry best = null; int bestCount = 0;
+            foreach (var kv in count)
+                if (kv.Value > bestCount) { best = kv.Key; bestCount = kv.Value; }
+            return best;
+        }
+
         /// <summary>Cube 1×1×1 dont chaque face montre la texture à l'endroit (ni retournée ni en miroir) vue de l'extérieur.</summary>
         private static Mesh UprightCube()
         {
@@ -451,6 +515,8 @@ namespace ChaosTower.Level.EditorTools
         }
 
         /// <summary>Crée un décor ou objet en sprite : racine au sol (avec la collision), enfant qui affiche le sprite face au joueur.</summary>
+        private static float _cell = 2f;   // taille d'une case pendant la génération
+
         private static GameObject SpriteObject(PaletteEntry e, Transform parent, string name, Vector3 pos)
         {
             var root = new GameObject(name);
@@ -479,8 +545,9 @@ namespace ChaosTower.Level.EditorTools
             else if (e.kind == CellKind.Pickup || e.kind == CellKind.Key)
             {
                 var box = root.AddComponent<BoxCollider>();      // zone de ramassage
-                box.center = new Vector3(0f, 0.5f, 0f);
-                box.size = new Vector3(1f, 1f, 1f);
+                // comme dans Wolfenstein : on ramasse l'objet en entrant dans sa case, pas besoin de marcher pile dessus
+                box.center = new Vector3(0f, 1f, 0f);
+                box.size = new Vector3(_cell * 0.8f, 2f, _cell * 0.8f);
                 box.isTrigger = true;
             }
             return root;

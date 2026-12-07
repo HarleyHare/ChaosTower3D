@@ -50,7 +50,7 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 3088860128e62e045869ae4103acabaf, type: 2}
+    - {fileID: 2100000, guid: 514ceb4f0af8f504a85007a4c3e16a4b, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
   - label: "Mur \xE9toil\xE9e"
@@ -226,16 +226,6 @@ MonoBehaviour:
     kind: 6
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 0}
-    spriteHeight: 0
-  - label: Sortie
-    color:
-      serializedVersion: 2
-      rgba: 4281028774
-    kind: 2
-    prefab: {fileID: 0}
-    materials:
-    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
   - label: Sortie optionnelle
@@ -712,9 +702,19 @@ MonoBehaviour:
     color:
       serializedVersion: 2
       rgba: 4281533211
-    kind: 0
+    kind: 7
     prefab: {fileID: 0}
     materials:
     - {fileID: 2100000, guid: 9327df21fbaccd3439b7ebc6e1eaa501, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+  - label: 'Porte final '
+    color:
+      serializedVersion: 2
+      rgba: 4281028774
+    kind: 2
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
