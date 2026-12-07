@@ -3278,7 +3278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8957f03fc7e3f9c4a86e0a6820524a0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.HitscanWeapon
-  data: {fileID: 11400000, guid: ba916443b81c9cd459a542c6b835eee0, type: 2}
+  data: {fileID: 11400000, guid: 652ff396fb8cd9042a389995bf258c13, type: 2}
   aimOrigin: {fileID: 404727079}
   hitMask:
     serializedVersion: 2
@@ -3330,7 +3330,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12e812043ad1eec4c9001dd742961ea6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.MeleeWeapon
-  data: {fileID: 11400000, guid: 1a4dd685451d03e4ca5b527f3298918d, type: 2}
+  data: {fileID: 11400000, guid: 14c03cb1b7976c741a3738e8be9ea4f7, type: 2}
   aimOrigin: {fileID: 404727079}
   hitMask:
     serializedVersion: 2
@@ -6220,6 +6220,8 @@ GameObject:
   - component: {fileID: 1834909631}
   - component: {fileID: 1834909630}
   - component: {fileID: 1834909641}
+  - component: {fileID: 1834909643}
+  - component: {fileID: 1834909642}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -6256,7 +6258,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Powers.PowerManager
   controls: {fileID: -944628639613478452, guid: 9954bbb56c7662244891956811f6a5d3, type: 3}
-  activePower: {fileID: 1834909641}
+  activePower: {fileID: 1834909632}
 --- !u!114 &1834909632
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6515,6 +6517,41 @@ MonoBehaviour:
   fovKick: 15
   fovKickDuration: 0.25
   drawDebug: 1
+--- !u!114 &1834909642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834909629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4594cf9a84db0d041b2f77aae9ed5191, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Powers.PotionAimPreview
+  potion: {fileID: 0}
+  powerManager: {fileID: 0}
+  hideWhileFlying: 1
+  showArc: 1
+  arcColor: {r: 0.75, g: 0.45, b: 1, a: 0.6}
+  circleColor: {r: 0.75, g: 0.45, b: 1, a: 0.8}
+  lineWidth: 0.04
+  circleRadius: 0.8
+  flaskRadius: 0.1
+--- !u!114 &1834909643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834909629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 125203c5b2a81a64ea57dbcd5bedc78b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Player.PlayerScore
+  startLives: 3
+  maxLives: 9
 --- !u!1 &1868279854
 GameObject:
   m_ObjectHideFlags: 0
@@ -7035,7 +7072,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8957f03fc7e3f9c4a86e0a6820524a0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.HitscanWeapon
-  data: {fileID: 11400000, guid: fc603cecd8fac8741b1cf8e62cf97545, type: 2}
+  data: {fileID: 11400000, guid: 394a92f2553a32e4d86bb69dc0f165dc, type: 2}
   aimOrigin: {fileID: 404727079}
   hitMask:
     serializedVersion: 2
