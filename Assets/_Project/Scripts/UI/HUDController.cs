@@ -2,6 +2,10 @@
 // Fichier : HUDController.cs
 // Autrice : SS — créé le 28/11/2026
 // Modifs  : 01/12/2026 SS — barre de vie, cases d'arme 1-2-3
+//           02/12/2026 SS — icône du pouvoir lue dans PowerData
+//           05/12/2026 SS — jauge du pouvoir en cases (une par charge)
+//           07/12/2026 SS — icône d'arme lue dans WeaponData si renseignée
+//           07/12/2026 SS — case d'arme grisée tant que l'arme n'est pas ramassée
 // Rôle    : partie technique du HUD façon Wolfenstein (barre du bas) :
 //           LEVEL · SCORE · LIVES · HEALTH · AMMO · KEY · WEAPON · POWER.
 //           Récupère les valeurs sur le joueur et met les textes à jour
@@ -46,19 +50,30 @@ namespace ChaosTower.UI
         [SerializeField] private Sprite[] weaponIcons = new Sprite[3];
         [Tooltip("Barre verte de la jauge de pouvoir : Image en Image Type = Filled")]
         [SerializeField] private Image powerBar;
+        [Tooltip("Jauge en cases (une Image par charge, en Image Type = Filled, Fill Method = Horizontal). La case qui se recharge se remplit petit à petit.")]
+        [SerializeField] private Image[] powerSegments = new Image[0];
+        [Tooltip("Objet qui contient toute la jauge (fonds compris) : caché quand l'étage n'a pas de pouvoir.")]
+        [SerializeField] private GameObject powerGaugeRoot;
+        [SerializeField] private Color segmentFullColor = new Color(0.25f, 0.82f, 0.36f);
+        [SerializeField] private Color segmentChargingColor = new Color(0.25f, 0.82f, 0.36f, 0.45f);
+        [Tooltip("Icône du pouvoir : prend l'icône du PowerData de l'étage (cachée s'il n'y a pas de pouvoir)")]
+        [SerializeField] private Image powerIcon;
         [Tooltip("Barre de vie sous le % : Image en Image Type = Filled, Fill Method = Horizontal")]
         [SerializeField] private Image healthBar;
         [Tooltip("Les 3 petites cases 1 · 2 · 3 sous l'arme : celle de l'arme en main prend la couleur active")]
         [SerializeField] private Graphic[] weaponSlots = new Graphic[3];
         [SerializeField] private Color slotActiveColor = Color.white;
         [SerializeField] private Color slotInactiveColor = new Color(0.56f, 0.56f, 0.97f, 0.6f);
+        [Tooltip("Case d'une arme pas encore ramassée (ex. la SMG au début de l'étage)")]
+        [SerializeField] private Color slotLockedColor = new Color(0.35f, 0.35f, 0.35f, 0.35f);
 
         [Header("Réglages")]
         [Tooltip("Numéro affiché dans LEVEL. 0 = lu dans le nom de la scène (EP_01 → 1).")]
         [SerializeField] private int levelNumber = 0;
         [Tooltip("Couleur des PV quand la santé est critique")]
         [SerializeField] private Color criticalColor = Color.red;
-
+        [Tooltip("Les chiffres 1 · 2 · 3, dans le même ordre que Weapon Slots")]
+        [SerializeField] private Graphic[] weaponSlotNumbers = new Graphic[3];
         private PlayerInventory _inventory;
         private PlayerHealth _health;
         private PlayerScore _score;
@@ -115,6 +130,7 @@ namespace ChaosTower.UI
             // la recharge du pouvoir avance en continu : seule la barre est mise à jour à chaque image
             if (powerBar != null && _powers != null && _powers.MaxCharges > 0)
                 powerBar.fillAmount = Mathf.Clamp01((_powers.Charges + (_powers.Charges < _powers.MaxCharges ? _powers.RechargeProgress : 0f)) / _powers.MaxCharges);
+            UpdateSegments();
         }
 
         // ---------------------------------------------------------------- affichage
@@ -146,12 +162,39 @@ namespace ChaosTower.UI
             string name = weapon != null && weapon.Data != null ? weapon.Data.DisplayName : "-";
             SetText(weaponText, name.ToUpperInvariant());
             for (int i = 0; i < weaponSlots.Length; i++)
-                if (weaponSlots[i] != null) weaponSlots[i].color = i == slot ? slotActiveColor : slotInactiveColor;
+            {
+                Color c = i == slot ? slotActiveColor
+                        : _weapons != null && !_weapons.IsUnlocked(i) ? slotLockedColor
+                        : slotInactiveColor;
+                if (weaponSlots[i] != null) weaponSlots[i].color = c;
+                if (i < weaponSlotNumbers.Length && weaponSlotNumbers[i] != null) weaponSlotNumbers[i].color = c;
+            }
             if (weaponIcon != null)
             {
-                Sprite icon = slot >= 0 && slot < weaponIcons.Length ? weaponIcons[slot] : null;
+                // l'icône de la fiche de l'arme d'abord (armes différentes à chaque étage), sinon celle du HUD
+                Sprite icon = weapon != null && weapon.Data != null && weapon.Data.HudIcon != null ? weapon.Data.HudIcon
+                            : slot >= 0 && slot < weaponIcons.Length ? weaponIcons[slot] : null;
                 weaponIcon.enabled = icon != null;
                 weaponIcon.sprite = icon;
+            }
+        }
+
+        /// <summary>Une case par charge : pleine = vert, celle qui se recharge se remplit, les autres sont vides.</summary>
+        private void UpdateSegments()
+        {
+            bool has = _powers != null && _powers.ActivePower != null && _powers.MaxCharges > 0;
+            if (powerGaugeRoot != null && powerGaugeRoot.activeSelf != has) powerGaugeRoot.SetActive(has);
+            if (powerSegments == null || powerSegments.Length == 0) return;
+            int charges = has ? _powers.Charges : 0, max = has ? _powers.MaxCharges : 0;
+            for (int i = 0; i < powerSegments.Length; i++)
+            {
+                Image seg = powerSegments[i];
+                if (seg == null) continue;
+                seg.enabled = has && i < max;                          // pas plus de cases que de charges
+                if (!seg.enabled) continue;
+                if (i < charges) { seg.fillAmount = 1f; seg.color = segmentFullColor; }
+                else if (i == charges) { seg.fillAmount = _powers.RechargeProgress; seg.color = segmentChargingColor; }
+                else { seg.fillAmount = 0f; seg.color = segmentChargingColor; }
             }
         }
 
@@ -159,6 +202,13 @@ namespace ChaosTower.UI
         {
             bool has = _powers != null && _powers.ActivePower != null && _powers.ActivePower.Data != null;
             SetText(powerText, has ? _powers.ActivePower.Data.DisplayName.ToUpperInvariant() : "-");
+            if (powerIcon != null)
+            {
+                Sprite icon = has ? _powers.ActivePower.Data.Icon : null;
+                powerIcon.enabled = icon != null;
+                powerIcon.sprite = icon;
+            }
+            UpdateSegments();
             if (powerBar != null)
             {
                 powerBar.enabled = has;

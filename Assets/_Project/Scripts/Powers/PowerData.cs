@@ -3,7 +3,7 @@
 // Autrice : SD — créé le 16/11/2026
 // Rôle : réglages d'un pouvoir (un fichier .asset par pouvoir),
 //        modifiables par les game designers sans code
-// Modifs :
+// Modifs : 05/12/2026 SS — ajout de explosionPrefab (effet d'explosion en sprite)
 // ------------------------------------------------------------
 using UnityEngine;
 
@@ -41,6 +41,8 @@ namespace ChaosTower.Powers
         [Header("Retours")]
         [Tooltip("Prefab de la fiole (facultatif : une sphère colorée sinon)")]
         [SerializeField] private GameObject projectilePrefab;
+        [Tooltip("Effet d'explosion posé à l'impact (vide = effet provisoire ExplosionFlash)")]
+        [SerializeField] private GameObject explosionPrefab;
         [SerializeField] private Color placeholderColor = new Color(0.6f, 0.2f, 0.9f);
         [SerializeField] private AudioClip castSound;
         [SerializeField] private AudioClip impactSound;
@@ -57,6 +59,7 @@ namespace ChaosTower.Powers
         public bool DamagesPlayer => damagesPlayer;
         public float NoiseRadius => noiseRadius;
         public GameObject ProjectilePrefab => projectilePrefab;
+        public GameObject ExplosionPrefab => explosionPrefab;
         public Color PlaceholderColor => placeholderColor;
         public AudioClip CastSound => castSound;
         public AudioClip ImpactSound => impactSound;

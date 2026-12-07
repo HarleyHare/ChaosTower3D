@@ -4,7 +4,7 @@
 // Rôle : pouvoir de l'étage 2. Lance une fiole en cloche
 //        (Rigidbody, AddForce VelocityChange) qui explose à
 //        l'impact (voir PotionProjectile et la figure 4 du TDD)
-// Modifs :
+// Modifs : 05/12/2026 SS — calcul du lancer dans GetLaunch() pour l'aperçu de chute
 // ------------------------------------------------------------
 using UnityEngine;
 
@@ -18,11 +18,13 @@ namespace ChaosTower.Powers
         [Tooltip("Taille de la fiole provisoire")]
         [Range(0.05f, 0.5f)] [SerializeField] private float placeholderSize = 0.2f;
 
-        public override bool Activate()
+        /// <summary>Point de départ et vitesse du lancer, d'après la caméra. Sert au lancer et à l'aperçu (PotionAimPreview).</summary>
+        public bool GetLaunch(out Vector3 spawn, out Vector3 velocity)
         {
+            spawn = velocity = Vector3.zero;
             if (data == null || aimOrigin == null) return false;
 
-            Vector3 spawn = aimOrigin.TransformPoint(spawnOffset);
+            spawn = aimOrigin.TransformPoint(spawnOffset);
 
             // Direction : vers l'avant à l'horizontale, relevée de l'angle de lancer
             Vector3 flatForward = Vector3.ProjectOnPlane(aimOrigin.forward, Vector3.up).normalized;
@@ -32,10 +34,17 @@ namespace ChaosTower.Powers
             // Vitesse pour atteindre la portée sur sol plat : v0 = √(g·d / sin 2θ), soit 9,9 m/s pour 10 m à 45°
             float g = Mathf.Abs(Physics.gravity.y);
             float speed = Mathf.Sqrt(g * data.Range / Mathf.Sin(2f * data.LaunchAngle * Mathf.Deg2Rad));
+            velocity = direction * speed;
+            return true;
+        }
+
+        public override bool Activate()
+        {
+            if (!GetLaunch(out Vector3 spawn, out Vector3 velocity)) return false;
 
             GameObject flask = CreateFlask(spawn);
             var body = flask.GetComponent<Rigidbody>();
-            body.AddForce(direction * speed, ForceMode.VelocityChange);
+            body.AddForce(velocity, ForceMode.VelocityChange);
 
             // La fiole ne doit pas rebondir sur le joueur qui la lance
             Collider flaskCollider = flask.GetComponent<Collider>();
