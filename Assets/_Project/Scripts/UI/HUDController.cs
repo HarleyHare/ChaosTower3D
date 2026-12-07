@@ -4,6 +4,7 @@
 // Modifs  : 01/12/2026 SS — barre de vie, cases d'arme 1-2-3
 //           02/12/2026 SS — icône du pouvoir lue dans PowerData
 //           05/12/2026 SS — jauge du pouvoir en cases (une par charge)
+//           07/12/2026 SS — icône d'arme lue dans WeaponData si renseignée
 // Rôle    : partie technique du HUD façon Wolfenstein (barre du bas) :
 //           LEVEL · SCORE · LIVES · HEALTH · AMMO · KEY · WEAPON · POWER.
 //           Récupère les valeurs sur le joueur et met les textes à jour
@@ -160,7 +161,9 @@ namespace ChaosTower.UI
                 if (weaponSlots[i] != null) weaponSlots[i].color = i == slot ? slotActiveColor : slotInactiveColor;
             if (weaponIcon != null)
             {
-                Sprite icon = slot >= 0 && slot < weaponIcons.Length ? weaponIcons[slot] : null;
+                // l'icône de la fiche de l'arme d'abord (armes différentes à chaque étage), sinon celle du HUD
+                Sprite icon = weapon != null && weapon.Data != null && weapon.Data.HudIcon != null ? weapon.Data.HudIcon
+                            : slot >= 0 && slot < weaponIcons.Length ? weaponIcons[slot] : null;
                 weaponIcon.enabled = icon != null;
                 weaponIcon.sprite = icon;
             }

@@ -4,6 +4,7 @@
 // Rôle : réglages d'une arme (un fichier .asset par arme et par
 //        univers), modifiables par les game designers sans code
 // Modifs : 18/11/2026 SD — sons d'arme vide et d'impact
+//          07/12/2026 SS — icône HUD par arme (une arme différente par étage)
 // ------------------------------------------------------------
 using UnityEngine;
 
@@ -44,6 +45,8 @@ namespace ChaosTower.Weapons
         [SerializeField] private AudioClip[] impactSounds;
         [Tooltip("Sprites de l'arme en main : [0] = repos, puis l'animation de tir")]
         [SerializeField] private Sprite[] viewSprites;
+        [Tooltip("Icône de l'arme dans le HUD (vide = icône par défaut du HUD)")]
+        [SerializeField] private Sprite hudIcon;
 
         public string DisplayName => displayName;
         public float BaseDamage => baseDamage;
@@ -58,6 +61,7 @@ namespace ChaosTower.Weapons
         public AudioClip EmptySound => emptySound;
         public AudioClip[] ImpactSounds => impactSounds;
         public Sprite[] ViewSprites => viewSprites;
+        public Sprite HudIcon => hudIcon;
 
         /// <summary>Dégâts d'un tir à une distance donnée : baisse linéaire avec la distance, puis variation aléatoire.</summary>
         public float ComputeDamage(float distance)
