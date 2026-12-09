@@ -12,6 +12,7 @@
 //           MENU revient au menu (nouvelle partie).
 // 09/12/2026 SS : murs secrets qui se poussent l'un l'autre (« jaune, sol,
 //           jaune ») = un seul secret dans le pourcentage.
+// 09/12/2026 SS : God Mode = pas de bonus de temps (le reste est compté).
 // À mettre sur le Canvas. Le panneau de l'écran (Panel Root) est
 // caché au lancement et montré à la fin du niveau.
 // ------------------------------------------------------------
@@ -134,10 +135,11 @@ namespace ChaosTower.Level
             LevelTimer timer = LevelTimer.Instance;
             float elapsed = timer != null ? timer.Elapsed : 0f;
             float par = timer != null ? timer.ParTime : 0f;
-            int timeBonus = timer != null ? timer.TimeBonus : 0;
+            bool god = LevelExit.ByGodMode;                       // God Mode : pas de bonus de temps
+            int timeBonus = timer != null && !god ? timer.TimeBonus : 0;
             SetText(timeValue, LevelTimer.Format(elapsed));
             SetText(parValue, par > 0f ? "PAR " + LevelTimer.Format(par) : "");
-            SetText(timeBonusValue, par > 0f ? $"{Mathf.Max(0, Mathf.FloorToInt(par - elapsed))}S" : "-");
+            SetText(timeBonusValue, god ? "0S" : par > 0f ? $"{Mathf.Max(0, Mathf.FloorToInt(par - elapsed))}S" : "-");
             SetText(timeBonusPoints, timeBonus > 0 ? "+" + Number(timeBonus) : "");
             bonusTotal += timeBonus;
 

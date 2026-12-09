@@ -5,6 +5,7 @@
 //           Sortie, le niveau est gagné : LevelCompleted est levé
 //           (le chrono s'arrête, l'écran Victoire s'affichera).
 //           Complete() peut aussi être appelé directement (God Mode).
+// 09/12/2026 SS : ByGodMode (pas de bonus de temps avec le God Mode).
 // Posé automatiquement par le LevelBuilder sur les cases Sortie et
 // Sortie optionnelle.
 // ------------------------------------------------------------
@@ -24,8 +25,10 @@ namespace ChaosTower.Level
         /// <summary>Vrai si le niveau a été fini par la sortie optionnelle.</summary>
         public static bool ByOptionalExit { get; private set; }
         public static bool IsCompleted { get; private set; }
+        /// <summary>Vrai si le niveau a été gagné avec le God Mode (pas de bonus de temps).</summary>
+        public static bool ByGodMode { get; private set; }
 
-        private void Awake() { IsCompleted = false; ByOptionalExit = false; }   // nouvelle partie du niveau
+        private void Awake() { IsCompleted = false; ByOptionalExit = false; ByGodMode = false; }   // nouvelle partie du niveau
 
         private void OnTriggerEnter(Collider other)
         {
@@ -38,11 +41,12 @@ namespace ChaosTower.Level
         }
 
         /// <summary>Termine le niveau tout de suite (une seule fois par partie).</summary>
-        public static void Complete(bool optionalExit = false)
+        public static void Complete(bool optionalExit = false, bool godMode = false)
         {
             if (IsCompleted) return;
             IsCompleted = true;
             ByOptionalExit = optionalExit;
+            ByGodMode = godMode;
             Debug.Log($"[LevelExit] Niveau terminé{(optionalExit ? " par la sortie optionnelle" : "")}.");
             LevelCompleted?.Invoke();
         }
