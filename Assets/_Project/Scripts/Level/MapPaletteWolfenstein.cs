@@ -63,8 +63,6 @@ namespace ChaosTower.Level
             ("Mur griffon", "0B1626", CellKind.Wall),
             ("Mur pierre moussue", "365314", CellKind.Wall),
             ("Mur brique rouge", "7F1D1D", CellKind.Wall),
-            ("Mur final bibliothèque", "2E0557", CellKind.Wall),
-            ("Mur final violet", "1B0333", CellKind.Wall),
             ("Porte final ", "A6502B", CellKind.Exit),
             ("Pierre + bannière rouge", "4C0519", CellKind.Wall),
             ("Pierre + tableau soldats", "1E293B", CellKind.Wall),
