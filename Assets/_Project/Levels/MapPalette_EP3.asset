@@ -199,7 +199,7 @@ MonoBehaviour:
     color:
       serializedVersion: 2
       rgba: 4281028774
-    kind: 2
+    kind: 7
     prefab: {fileID: 0}
     materials:
     - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
@@ -212,7 +212,8 @@ MonoBehaviour:
       rgba: 4282611176
     kind: 8
     prefab: {fileID: 0}
-    materials: []
+    materials:
+    - {fileID: 2100000, guid: 054a9e89348153f439ca9eabcae494d4, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
