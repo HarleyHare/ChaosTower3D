@@ -19,6 +19,10 @@ namespace ChaosTower.Level
         private static int _enemies;
         private static int _killed;
 
+        /// <summary>Chaque Play repart de zéro (les variables static ne sont pas rechargées entre deux Play dans ce projet).</summary>
+        [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetOnPlay() { _scene = default; _enemies = 0; _killed = 0; }
+
         /// <summary>Remet à zéro si on a changé de scène (ou rechargé la même).</summary>
         private static void CheckScene()
         {

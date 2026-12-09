@@ -10,10 +10,13 @@
 //           par seconde gagnée sur le PAR (LevelTimer.TimeBonus).
 //           NEXT LEVEL charge l'étage suivant (score et vies gardés),
 //           MENU revient au menu (nouvelle partie).
+// 09/12/2026 SS : murs secrets qui se poussent l'un l'autre (« jaune, sol,
+//           jaune ») = un seul secret dans le pourcentage.
 // À mettre sur le Canvas. Le panneau de l'écran (Panel Root) est
 // caché au lancement et montré à la fin du niveau.
 // ------------------------------------------------------------
 using System.Collections;
+using System.Collections.Generic;
 using System.Globalization;
 using System.Text.RegularExpressions;
 using ChaosTower.Player;
@@ -73,7 +76,7 @@ namespace ChaosTower.Level
         private PlayerScore _score;
         private int _scoreAtStart;
         private int _treasuresTotal;
-        private int _secretsTotal;
+        private readonly List<List<SecretWall>> _secrets = new List<List<SecretWall>>();   // un groupe = un secret
         private bool _shown;
 
         private static readonly NumberFormatInfo Spaces = new NumberFormatInfo { NumberGroupSeparator = " " };
@@ -98,7 +101,7 @@ namespace ChaosTower.Level
             // ce qu'il y a à trouver dans le niveau, compté au départ
             foreach (var p in FindObjectsByType<ItemPickup>(FindObjectsInactive.Exclude))
                 if (p.type == PickupType.Treasure) _treasuresTotal++;
-            _secretsTotal = FindObjectsByType<SecretWall>(FindObjectsInactive.Exclude).Length;
+            GroupSecretWalls();
         }
 
         private void OnLevelCompleted()
@@ -118,12 +121,13 @@ namespace ChaosTower.Level
             foreach (var p in FindObjectsByType<ItemPickup>(FindObjectsInactive.Exclude))
                 if (p.type == PickupType.Treasure) treasuresLeft++;
             int secretsFound = 0;
-            foreach (var w in FindObjectsByType<SecretWall>(FindObjectsInactive.Exclude))
-                if (w.Used) secretsFound++;
+            foreach (var group in _secrets)
+                foreach (var w in group)
+                    if (w != null && w.Used) { secretsFound++; break; }   // un mur du groupe poussé = secret trouvé
 
             int bonusTotal = 0;
             ShowRatio(LevelStats.EnemiesKilled, LevelStats.EnemiesTotal, enemiesValue, enemiesBonus, ref bonusTotal);
-            ShowRatio(secretsFound, _secretsTotal, secretsValue, secretsBonus, ref bonusTotal);
+            ShowRatio(secretsFound, _secrets.Count, secretsValue, secretsBonus, ref bonusTotal);
             ShowRatio(_treasuresTotal - treasuresLeft, _treasuresTotal, treasureValue, treasureBonus, ref bonusTotal);
 
             // --- temps
@@ -149,6 +153,39 @@ namespace ChaosTower.Level
             // manette : le bouton NEXT LEVEL est déjà sélectionné (Croix pour valider)
             if (nextButton != null && EventSystem.current != null)
                 EventSystem.current.SetSelectedGameObject(nextButton.gameObject);
+        }
+
+        /// <summary>
+        /// Regroupe les murs secrets qui se poussent l'un l'autre : alignés sur une ligne
+        /// ou une colonne, à 2 cases ou moins (« jaune, jaune » ou « jaune, sol, jaune »).
+        /// Chaque groupe compte pour un seul secret.
+        /// </summary>
+        private void GroupSecretWalls()
+        {
+            var walls = new List<SecretWall>(FindObjectsByType<SecretWall>(FindObjectsInactive.Exclude));
+            var done = new HashSet<SecretWall>();
+            foreach (var start in walls)
+            {
+                if (!done.Add(start)) continue;
+                var group = new List<SecretWall> { start };
+                for (int i = 0; i < group.Count; i++)          // ajoute les voisins des voisins
+                {
+                    Collider col = group[i].GetComponent<Collider>();
+                    float cell = col != null ? col.bounds.size.x : 3f;
+                    foreach (var other in walls)
+                    {
+                        if (done.Contains(other)) continue;
+                        Vector3 d = other.transform.position - group[i].transform.position;
+                        bool aligned = Mathf.Abs(d.x) < cell * 0.25f || Mathf.Abs(d.z) < cell * 0.25f;
+                        if (aligned && new Vector2(d.x, d.z).magnitude <= cell * 2.1f)
+                        {
+                            done.Add(other);
+                            group.Add(other);
+                        }
+                    }
+                }
+                _secrets.Add(group);
+            }
         }
 
         /// <summary>« 67% » et « +10 000 » si 100 %. Rien à trouver dans le niveau : « - ».</summary>

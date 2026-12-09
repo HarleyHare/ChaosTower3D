@@ -7,6 +7,8 @@
 //           de Mila (il appelle LoseLife quand PlayerHealth.PlayerDied).
 // 07/12/2026 SS : score et vies gardés d'un niveau à l'autre
 //           (CarryToNextLevel / ResetCarry), en attendant le GameManager.
+// 09/12/2026 SS : remis à zéro à chaque Play (le projet ne recharge pas
+//           les variables static entre deux Play : Enter Play Mode Options).
 // À mettre sur le Player, à côté de PlayerInventory.
 // ------------------------------------------------------------
 using System;
@@ -48,6 +50,10 @@ namespace ChaosTower.Player
             _carriedScore = _score;
             _carriedLives = _lives;
         }
+
+        /// <summary>Chaque Play repart d'une nouvelle partie, même sans rechargement du domaine.</summary>
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetOnPlay() => ResetCarry();
 
         /// <summary>Nouvelle partie (retour au menu) : score à 0 et vies de départ.</summary>
         public static void ResetCarry()

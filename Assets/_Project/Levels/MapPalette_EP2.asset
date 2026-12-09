@@ -23,6 +23,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: c50324d26ad59594cba7a0d7c6586a70, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois
     color:
       serializedVersion: 2
@@ -33,6 +34,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 72bc7e85d8355bd4598fb88eec03a09e, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau sorcier vert
     color:
       serializedVersion: 2
@@ -43,6 +45,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: fa0286d6d476af542b3395ba9bc277e6, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau sorcier rouge
     color:
       serializedVersion: 2
@@ -53,6 +56,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: fb3a207b6309ace43b58b9b74c4aa0dc, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau sorcier bleu
     color:
       serializedVersion: 2
@@ -63,6 +67,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 746f9d6590bc4cd48a69bb27bb4369a0, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau sorcier
     color:
       serializedVersion: 2
@@ -73,6 +78,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 23beb6aa0c028464780413020f093edd, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau potion
     color:
       serializedVersion: 2
@@ -83,6 +89,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 16f65bcbc37ea4f4b8403aeeacf84d3c, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau serpent
     color:
       serializedVersion: 2
@@ -93,6 +100,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 02d8ade5e7203ba4e947a8a26bd86d52, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Bois + tableau crane
     color:
       serializedVersion: 2
@@ -103,6 +111,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 1c5980bf67cec204aae3eb1d9d3e7510, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Griffon
     color:
       serializedVersion: 2
@@ -113,6 +122,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 6d16f7e28d206424c97a6c4b8a7bd793, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Pierre avec mousse
     color:
       serializedVersion: 2
@@ -123,6 +133,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 75d66240372cce946938861b02d9f70b, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Mur pierre avec mousse + cellule squelette
     color:
       serializedVersion: 2
@@ -133,6 +144,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: b33e24af5197d3e4f9f4096145c96662, type: 2}
     sprite: {fileID: 1415382383, guid: 9f17acee82d877b4a8298b62cc815020, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Mur pierre + tableau m\xE9chant"
     color:
       serializedVersion: 2
@@ -143,6 +155,7 @@ MonoBehaviour:
     - {fileID: 0}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: "Pierre + banni\xE8re rouge"
     color:
       serializedVersion: 2
@@ -153,6 +166,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 1966f0baf2e6026479ec26626b41e106, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: "Pierre + bani\xE8re verte"
     color:
       serializedVersion: 2
@@ -163,6 +177,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 1eff4050d370e1d4386f7b0f76327507, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Pierre + tableau seigneur
     color:
       serializedVersion: 2
@@ -173,6 +188,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: b76aa9e96e1f3e24b82e850590de9d15, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Pierre + panneau Attention
     color:
       serializedVersion: 2
@@ -183,6 +199,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: bf959c1a3163b834198be1c477aa7398, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Panneau Attention
     color:
       serializedVersion: 2
@@ -193,6 +210,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: bf959c1a3163b834198be1c477aa7398, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Sol
     color:
       serializedVersion: 2
@@ -202,6 +220,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Porte
     color:
       serializedVersion: 2
@@ -212,6 +231,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 9cb413d980c3dcb4187cf4853df8465a, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Mur secret
     color:
       serializedVersion: 2
@@ -221,6 +241,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: "D\xE9part"
     color:
       serializedVersion: 2
@@ -230,16 +251,18 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Sortie Wolfenstein
     color:
       serializedVersion: 2
       rgba: 4281028774
-    kind: 0
+    kind: 7
     prefab: {fileID: 0}
     materials:
     - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Sortie optionnelle
     color:
       serializedVersion: 2
@@ -249,6 +272,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Animal (rapide)
     color:
       serializedVersion: 2
@@ -258,6 +282,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Ennemi de base
     color:
       serializedVersion: 2
@@ -267,6 +292,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Boss
     color:
       serializedVersion: 2
@@ -276,6 +302,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Trajet de patrouille
     color:
       serializedVersion: 2
@@ -285,6 +312,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Croix
     color:
       serializedVersion: 2
@@ -294,6 +322,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 9060412142548726234, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Calice
     color:
       serializedVersion: 2
@@ -303,6 +332,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -525374562, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Coffre
     color:
       serializedVersion: 2
@@ -312,6 +342,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1095470174, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Couronne
     color:
       serializedVersion: 2
@@ -321,6 +352,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1255948410, guid: b3a9e334de10d674396a0f66c05b0bfb, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Gamelle
     color:
       serializedVersion: 2
@@ -330,6 +362,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 5899707520498051879, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Assiette
     color:
       serializedVersion: 2
@@ -339,6 +372,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 2011335894, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Trousse de soin
     color:
       serializedVersion: 2
@@ -348,6 +382,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 925411012, guid: f97d827c6becd074292c7f2cfe137892, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Sang
     color:
       serializedVersion: 2
@@ -357,6 +392,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -476565665, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Arme rapide
     color:
       serializedVersion: 2
@@ -366,6 +402,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 895776092, guid: 3fd0420f2dbce9444a23749c478d914a, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Chargeur
     color:
       serializedVersion: 2
@@ -375,6 +412,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 5516166701031053861, guid: 3fd0420f2dbce9444a23749c478d914a, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Sph\xE8re 1-UP"
     color:
       serializedVersion: 2
@@ -384,6 +422,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1562378089, guid: 537127bac24b834438e325f642eb020e, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Table ronde
     color:
       serializedVersion: 2
@@ -393,6 +432,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 26076200, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Table avec chaises
     color:
       serializedVersion: 2
@@ -402,6 +442,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1359027518, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Table napp\xE9e avec chaises"
     color:
       serializedVersion: 2
@@ -411,6 +452,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1015737939603185880, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lampe sur pied
     color:
       serializedVersion: 2
@@ -420,6 +462,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1879267539, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Squelette pendu
     color:
       serializedVersion: 2
@@ -429,6 +472,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -2113570580, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Pilier
     color:
       serializedVersion: 2
@@ -438,6 +482,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 678477522, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Vase bleu
     color:
       serializedVersion: 2
@@ -447,6 +492,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1669932950, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Plante en pot (arbre)
     color:
       serializedVersion: 2
@@ -456,6 +502,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1147300215, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Plante s\xE9ch\xE9e (vase bleu)"
     color:
       serializedVersion: 2
@@ -465,6 +512,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1732638428, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lavabo
     color:
       serializedVersion: 2
@@ -474,6 +522,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 378723135, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Armure
     color:
       serializedVersion: 2
@@ -483,6 +532,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1281706125, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Armure2
     color:
       serializedVersion: 2
@@ -492,6 +542,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -751588615, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Cage vide
     color:
       serializedVersion: 2
@@ -501,6 +552,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1237982, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Cage avec squelette
     color:
       serializedVersion: 2
@@ -510,6 +562,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1361715654, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Petite cage vide
     color:
       serializedVersion: 2
@@ -519,6 +572,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1484683030, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Petite cage
     color:
       serializedVersion: 2
@@ -528,6 +582,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -89642251, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lit
     color:
       serializedVersion: 2
@@ -537,6 +592,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1795061739, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Fauteuil
     color:
       serializedVersion: 2
@@ -546,6 +602,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -395469868, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Tonneau en bois
     color:
       serializedVersion: 2
@@ -555,6 +612,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1881589815, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Puits avec eau
     color:
       serializedVersion: 2
@@ -564,6 +622,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1370649475, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Puits vide
     color:
       serializedVersion: 2
@@ -573,6 +632,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -472930031, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Drapeau
     color:
       serializedVersion: 2
@@ -582,6 +642,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1438632997, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Po\xEAle"
     color:
       serializedVersion: 2
@@ -591,6 +652,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -588130192, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "R\xE2telier de lances"
     color:
       serializedVersion: 2
@@ -600,6 +662,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 555741906, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Flaque d'eau
     color:
       serializedVersion: 2
@@ -609,6 +672,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1032999231649713675, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lustre
     color:
       serializedVersion: 2
@@ -618,6 +682,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1830610559, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Squelette allong\xE9"
     color:
       serializedVersion: 2
@@ -627,6 +692,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1011624988, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lampe de plafond
     color:
       serializedVersion: 2
@@ -636,6 +702,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -739084635, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Ustensiles suspendus
     color:
       serializedVersion: 2
@@ -645,6 +712,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1542945105, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Tas de cr\xE2nes"
     color:
       serializedVersion: 2
@@ -654,6 +722,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -2037010941, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Panier
     color:
       serializedVersion: 2
@@ -663,6 +732,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 295512104, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Os et sang
     color:
       serializedVersion: 2
@@ -672,6 +742,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -1972434358, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Flaque de sang
     color:
       serializedVersion: 2
@@ -681,6 +752,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -476565665, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Os \xE9pars 1"
     color:
       serializedVersion: 2
@@ -690,6 +762,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1784136352, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Os \xE9pars 2"
     color:
       serializedVersion: 2
@@ -699,6 +772,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1502192109, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Os \xE9pars 3"
     color:
       serializedVersion: 2
@@ -708,6 +782,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1250774977, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Os \xE9pars 4"
     color:
       serializedVersion: 2
@@ -717,6 +792,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1677943966, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Casseroles suspendues
     color:
       serializedVersion: 2
@@ -726,6 +802,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1542945105, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Lianes
     color:
       serializedVersion: 2
@@ -735,6 +812,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: -645810501, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: "Biblioth\xE8que"
     color:
       serializedVersion: 2
@@ -745,6 +823,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 63a07fc1cc3616b4391abc6e9437dedd, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
+    keyColor: 1
   - label: Chaudron
     color:
       serializedVersion: 2
@@ -754,6 +833,7 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 1362232069, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
   - label: Balais
     color:
       serializedVersion: 2
@@ -763,3 +843,4 @@ MonoBehaviour:
     materials: []
     sprite: {fileID: 57798046, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
+    keyColor: 1
