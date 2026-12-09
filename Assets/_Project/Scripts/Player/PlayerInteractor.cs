@@ -4,6 +4,9 @@
 // Rôle    : regarde droit devant le joueur ; si l'objet visé est
 //           interactif (porte…), affiche son texte et l'active quand
 //           on appuie sur Interact (E / bouton A).
+// 09/12/2026 EL : texte « [E] Sortir » devant la sortie (promptText).
+// 09/12/2026 SS : aussi quand on se tient sur une case de sortie au sol ;
+//           texte caché quand le joueur est bloqué (pause, écran de fin).
 // À mettre sur l'objet Player, à côté du PlayerController.
 // ------------------------------------------------------------
 using UnityEngine;
@@ -34,6 +37,9 @@ namespace ChaosTower.Player
 
         private void OnEnable() => _interact?.actionMap.Enable();
 
+        // pause ou écran de fin : le joueur est bloqué, le texte ne doit pas rester affiché
+        private void OnDisable() => ShowPrompt("");
+
         private void Update()
         {
             _target = null;
@@ -43,15 +49,21 @@ namespace ChaosTower.Player
             if (Physics.Raycast(cam.position, cam.forward, out RaycastHit hit, range, ~0, QueryTriggerInteraction.Ignore))
                 _target = hit.collider.GetComponentInParent<IInteractable>();
 
-             if (promptText != null)
-                {
-                    string p = _target is ChaosTower.Level.LevelExit ? _target.Prompt : "";
-                    promptText.text = p;
-                    promptText.enabled = !string.IsNullOrEmpty(p);
-                }
+            // sortie posée au sol : on se tient dessus au lieu de la regarder
+            if (_target == null && ChaosTower.Level.LevelExit.PlayerInside != null)
+                _target = ChaosTower.Level.LevelExit.PlayerInside;
+
+            ShowPrompt(_target is ChaosTower.Level.LevelExit ? _target.Prompt : "");
 
             if (_target != null && _interact.WasPressedThisFrame())
                 _target.Interact(gameObject);
+        }
+
+        private void ShowPrompt(string p)
+        {
+            if (promptText == null) return;
+            promptText.text = p;
+            promptText.enabled = !string.IsNullOrEmpty(p);
         }
     }
 }
