@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace ChaosTower.Level
 {
-    public class LevelExit : MonoBehaviour
+    public class LevelExit : MonoBehaviour, IInteractable
     {
         [Tooltip("Cochée pour la sortie optionnelle (#E87543).")]
         public bool optional;
@@ -24,6 +24,10 @@ namespace ChaosTower.Level
         /// <summary>Vrai si le niveau a été fini par la sortie optionnelle.</summary>
         public static bool ByOptionalExit { get; private set; }
         public static bool IsCompleted { get; private set; }
+         /// <summary>Texte affiché quand on regarde le mur de sortie.</summary>
+        public string Prompt => IsCompleted ? "" : "[E] Sortir";
+        /// <summary>Appuyer sur E en regardant le mur de sortie termine le niveau.</summary>
+        public void Interact(GameObject player) => Complete(optional);
 
         private void Awake() { IsCompleted = false; ByOptionalExit = false; }   // nouvelle partie du niveau
 

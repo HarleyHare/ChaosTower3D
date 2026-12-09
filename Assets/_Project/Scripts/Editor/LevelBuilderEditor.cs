@@ -283,7 +283,7 @@ namespace ChaosTower.Level.EditorTools
                         {
                             var wallExit = Place(e, walls, label, Pos(x, y, H / 2f), new Vector3(s, H, s), e.color, PrimitiveType.Cube, 0f, false);
                             wallExit.name = $"MurSortie_{x}_{y}";
-                            SetTrigger(wallExit);                                  // traversable
+                            // mur plein : on ne le traverse plus, on appuie sur E en le regardant (LevelExit est un IInteractable)
                             var wexit = wallExit.GetComponentInChildren<LevelExit>();
                             if (wexit == null) wexit = wallExit.AddComponent<LevelExit>();
                             wexit.optional = kind[x, y] == CellKind.OptionalExit;

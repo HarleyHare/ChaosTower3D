@@ -8,6 +8,7 @@
 // ------------------------------------------------------------
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 namespace ChaosTower.Player
 {
@@ -19,6 +20,8 @@ namespace ChaosTower.Player
         [SerializeField] private Camera playerCamera;
         [Tooltip("Distance maximale pour ouvrir une porte, en mètres.")]
         [Range(1f, 5f)] [SerializeField] private float range = 2.5f;
+        [Tooltip("Texte du Canvas qui affiche « [E] Ouvrir », « [E] Sortir »… (facultatif)")]
+        [SerializeField] private TMP_Text promptText;
 
         private InputAction _interact;
         private IInteractable _target;
@@ -39,6 +42,13 @@ namespace ChaosTower.Player
             Transform cam = playerCamera.transform;
             if (Physics.Raycast(cam.position, cam.forward, out RaycastHit hit, range, ~0, QueryTriggerInteraction.Ignore))
                 _target = hit.collider.GetComponentInParent<IInteractable>();
+
+             if (promptText != null)
+                {
+                    string p = _target is ChaosTower.Level.LevelExit ? _target.Prompt : "";
+                    promptText.text = p;
+                    promptText.enabled = !string.IsNullOrEmpty(p);
+                }
 
             if (_target != null && _interact.WasPressedThisFrame())
                 _target.Interact(gameObject);
