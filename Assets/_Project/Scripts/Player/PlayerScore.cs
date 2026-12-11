@@ -5,6 +5,10 @@
 //           la sphère 1-UP ajoute une vie. Le HUD s'abonne aux
 //           événements. Retirer une vie à la mort reste au GameManager
 //           de Mila (il appelle LoseLife quand PlayerHealth.PlayerDied).
+// 07/12/2026 SS : score et vies gardés d'un niveau à l'autre
+//           (CarryToNextLevel / ResetCarry), en attendant le GameManager.
+// 09/12/2026 SS : remis à zéro à chaque Play (le projet ne recharge pas
+//           les variables static entre deux Play : Enter Play Mode Options).
 // À mettre sur le Player, à côté de PlayerInventory.
 // ------------------------------------------------------------
 using System;
@@ -22,6 +26,10 @@ namespace ChaosTower.Player
         private int _score;
         private int _lives;
 
+        // gardés entre deux scènes (static = survit au chargement du niveau suivant)
+        private static int _carriedScore;
+        private static int _carriedLives = -1;     // -1 = nouvelle partie : startLives
+
         /// <summary>Nouveau score. Le HUD s'y abonne.</summary>
         public event Action<int> ScoreChanged;
         /// <summary>Nouveau nombre de vies. Le HUD s'y abonne.</summary>
@@ -30,7 +38,29 @@ namespace ChaosTower.Player
         public int Score => _score;
         public int Lives => _lives;
 
-        private void Awake() => _lives = startLives;
+        private void Awake()
+        {
+            _score = _carriedScore;
+            _lives = _carriedLives >= 0 ? _carriedLives : startLives;
+        }
+
+        /// <summary>À appeler juste avant de charger le niveau suivant : score et vies sont repris là-bas.</summary>
+        public void CarryToNextLevel()
+        {
+            _carriedScore = _score;
+            _carriedLives = _lives;
+        }
+
+        /// <summary>Chaque Play repart d'une nouvelle partie, même sans rechargement du domaine.</summary>
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetOnPlay() => ResetCarry();
+
+        /// <summary>Nouvelle partie (retour au menu) : score à 0 et vies de départ.</summary>
+        public static void ResetCarry()
+        {
+            _carriedScore = 0;
+            _carriedLives = -1;
+        }
 
         private void Start()
         {

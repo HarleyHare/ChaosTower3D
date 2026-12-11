@@ -9,6 +9,7 @@
 // 03/12 : les murs du « train » avancent ensemble dans une seule
 //         animation, et la place libre est vérifiée en ignorant les
 //         murs du train (avant, le 2e mur pouvait bloquer le 1er).
+// 07/12 : Used, lu par l'écran de fin (% de secrets découverts).
 // Posé automatiquement par le LevelBuilder sur les cases jaunes.
 // ------------------------------------------------------------
 using System.Collections;
@@ -35,6 +36,9 @@ namespace ChaosTower.Level
 
         // aucun texte : le joueur ne doit pas savoir que c'est un passage secret
         public string Prompt => "";
+
+        /// <summary>Le mur a été poussé (ou entraîné par un autre) : secret découvert.</summary>
+        public bool Used => _used;
 
         private void Awake() => _collider = GetComponent<Collider>();
         private void OnEnable() => All.Add(this);
