@@ -5,6 +5,7 @@
 //        poing, arme rafale), changement d'arme et tir
 // Modifs : 07/12/2026 SS — IsUnlocked() pour griser les cases du HUD
 //          07/12/2026 SD — charge les contrôles tout seul si le champ est vide
+//          11/12/2026 SD — joue le son de sortie de l'arme au changement d'arme
 // ------------------------------------------------------------
 using System;
 using UnityEngine;
@@ -28,6 +29,10 @@ namespace ChaosTower.Weapons
         [Tooltip("Armes possédées au début de l'étage. L'arme rafale se ramasse.")]
         [SerializeField] private bool[] startUnlocked = { true, true, false };
         [Range(0, 2)] [SerializeField] private int startSlot = HandgunSlot;
+
+        [Header("Son")]
+        [Tooltip("Joue le son de sortie d'arme (WeaponData > Equip Sound). Vide = l'AudioSource du joueur")]
+        [SerializeField] private AudioSource equipAudioSource;
 
         private bool[] _unlocked;
         private int _current = -1;
@@ -58,6 +63,8 @@ namespace ChaosTower.Weapons
                 map.FindAction("Weapon2", true),
                 map.FindAction("Weapon3", true)
             };
+
+            if (equipAudioSource == null) equipAudioSource = GetComponentInParent<AudioSource>();
 
             _unlocked = new bool[slots.Length];
             for (int i = 0; i < slots.Length; i++)
@@ -106,11 +113,20 @@ namespace ChaosTower.Weapons
         {
             if (slot < 0 || slot >= slots.Length || !_unlocked[slot] || slot == _current) return false;
 
+            bool isFirstEquip = _current < 0; // pas de son pour l'arme de départ
             if (_current >= 0) slots[_current].gameObject.SetActive(false);
             _current = slot;
             slots[_current].gameObject.SetActive(true);
             WeaponChanged?.Invoke(_current, slots[_current]);
+            if (!isFirstEquip) PlayEquipSound(slots[_current]);
             return true;
+        }
+
+        /// <summary>Joue le son de sortie de l'arme s'il y en a un (ex. allumage du sabre laser).</summary>
+        private void PlayEquipSound(Weapon weapon)
+        {
+            AudioClip clip = weapon.Data != null ? weapon.Data.EquipSound : null;
+            if (equipAudioSource != null && clip != null) equipAudioSource.PlayOneShot(clip);
         }
 
         /// <summary>

@@ -23,6 +23,7 @@ MonoBehaviour:
   noiseRadius: 20
   fireSound: {fileID: 8300000, guid: 3b8de14786d44e04b56589be7c341eed, type: 3}
   emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
+  equipSound: {fileID: 0}
   impactSounds: []
   viewSprites:
   - {fileID: -1838181735, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}

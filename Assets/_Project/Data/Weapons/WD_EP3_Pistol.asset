@@ -21,7 +21,7 @@ MonoBehaviour:
   range: 40
   ammoPerShot: 1
   noiseRadius: 20
-  fireSound: {fileID: 8300000, guid: 3b8de14786d44e04b56589be7c341eed, type: 3}
+  fireSound: {fileID: 8300000, guid: b9f96f367ff24c3b93b90456bcf688a2, type: 3}
   emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
   impactSounds: []
   viewSprites:
