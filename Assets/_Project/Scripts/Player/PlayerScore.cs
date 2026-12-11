@@ -9,9 +9,11 @@
 //           (CarryToNextLevel / ResetCarry), en attendant le GameManager.
 // 09/12/2026 SS : remis à zéro à chaque Play (le projet ne recharge pas
 //           les variables static entre deux Play : Enter Play Mode Options).
+// 11/12/2026 SS : temps total de la partie (RunTime) pour les highscores.
 // À mettre sur le Player, à côté de PlayerInventory.
 // ------------------------------------------------------------
 using System;
+using ChaosTower.Level;
 using UnityEngine;
 
 namespace ChaosTower.Player
@@ -29,6 +31,7 @@ namespace ChaosTower.Player
         // gardés entre deux scènes (static = survit au chargement du niveau suivant)
         private static int _carriedScore;
         private static int _carriedLives = -1;     // -1 = nouvelle partie : startLives
+        private static float _carriedTime;         // temps des étages déjà finis, en secondes
 
         /// <summary>Nouveau score. Le HUD s'y abonne.</summary>
         public event Action<int> ScoreChanged;
@@ -37,6 +40,8 @@ namespace ChaosTower.Player
 
         public int Score => _score;
         public int Lives => _lives;
+        /// <summary>Temps total de la partie : étages déjà finis + chrono de l'étage en cours.</summary>
+        public float RunTime => _carriedTime + (LevelTimer.Instance != null ? LevelTimer.Instance.Elapsed : 0f);
 
         private void Awake()
         {
@@ -49,6 +54,7 @@ namespace ChaosTower.Player
         {
             _carriedScore = _score;
             _carriedLives = _lives;
+            _carriedTime = RunTime;
         }
 
         /// <summary>Chaque Play repart d'une nouvelle partie, même sans rechargement du domaine.</summary>
@@ -60,6 +66,7 @@ namespace ChaosTower.Player
         {
             _carriedScore = 0;
             _carriedLives = -1;
+            _carriedTime = 0f;
         }
 
         private void Start()

@@ -13,6 +13,8 @@
 // 09/12/2026 SS : murs secrets qui se poussent l'un l'autre (« jaune, sol,
 //           jaune ») = un seul secret dans le pourcentage.
 // 09/12/2026 SS : God Mode = pas de bonus de temps (le reste est compté).
+// 11/12/2026 SS : MENU termine la partie : pseudo demandé si c'est un
+//           highscore (HighscoreNameEntry) ; l'étage suivant est débloqué.
 // À mettre sur le Canvas. Le panneau de l'écran (Panel Root) est
 // caché au lancement et montré à la fin du niveau.
 // ------------------------------------------------------------
@@ -22,6 +24,8 @@ using System.Globalization;
 using System.Text.RegularExpressions;
 using ChaosTower.Player;
 using ChaosTower.Powers;
+using ChaosTower.Save;
+using ChaosTower.UI;
 using ChaosTower.Weapons;
 using TMPro;
 using UnityEngine;
@@ -67,6 +71,8 @@ namespace ChaosTower.Level
         [SerializeField] private string nextScene = "";
         [Tooltip("Scène du menu principal.")]
         [SerializeField] private string menuScene = "Menu";
+        [Tooltip("Cadre « NEW HIGHSCORE ! » : MENU termine la partie, le pseudo est demandé si le score entre dans le top.")]
+        [SerializeField] private HighscoreNameEntry nameEntry;
 
         [Header("Réglages")]
         [Tooltip("Points pour 100 % d'ennemis, de secrets ou de trésors (Wolfenstein : 10 000).")]
@@ -79,6 +85,7 @@ namespace ChaosTower.Level
         private int _treasuresTotal;
         private readonly List<List<SecretWall>> _secrets = new List<List<SecretWall>>();   // un groupe = un secret
         private bool _shown;
+        private bool _leaving;
 
         private static readonly NumberFormatInfo Spaces = new NumberFormatInfo { NumberGroupSeparator = " " };
 
@@ -149,7 +156,8 @@ namespace ChaosTower.Level
             SetText(levelScoreText, Number(total - _scoreAtStart));
             SetText(totalScoreText, Number(total));
 
-            SetText(titleText, string.Format(titleFormat, levelNumber > 0 ? levelNumber : LevelFromScene()));
+            SetText(titleText, string.Format(titleFormat, CurrentLevel));
+            HighscoreStore.UnlockLevel(CurrentLevel + 1);          // l'étage suivant devient jouable depuis le menu
             if (panelRoot != null) panelRoot.SetActive(true);
 
             // manette : le bouton NEXT LEVEL est déjà sélectionné (Croix pour valider)
@@ -226,6 +234,7 @@ namespace ChaosTower.Level
         /// <summary>NEXT LEVEL : étage suivant, avec le score et les vies.</summary>
         public void LoadNext()
         {
+            if (_leaving) return;
             if (_score != null) _score.CarryToNextLevel();
             if (!string.IsNullOrEmpty(nextScene))
             {
@@ -241,22 +250,36 @@ namespace ChaosTower.Level
             else Debug.LogWarning("[LevelCompleteScreen] Pas de scène après celle-ci dans les Build Settings : remplis Next Scene.");
         }
 
-        /// <summary>MENU : retour au menu, nouvelle partie.</summary>
+        /// <summary>MENU : la partie s'arrête ici. Highscore → pseudo demandé, puis retour au menu.</summary>
         public void LoadMenu()
         {
-            PlayerScore.ResetCarry();
-            Load(menuScene);
+            if (_leaving) return;
+            _leaving = true;
+
+            int score = _score != null ? _score.Score : 0;
+            float time = _score != null ? _score.RunTime : 0f;
+            if (nameEntry != null) nameEntry.Ask(score, CurrentLevel, time, GoToMenu);
+            else GoToMenu();
         }
 
-        private static void Load(string scene)
+        private void GoToMenu()
+        {
+            PlayerScore.ResetCarry();
+            if (!Load(menuScene)) _leaving = false;           // pas de scène Menu : on reste sur l'écran
+        }
+
+        private int CurrentLevel => levelNumber > 0 ? levelNumber : LevelFromScene();
+
+        private static bool Load(string scene)
         {
             if (!Application.CanStreamedLevelBeLoaded(scene))
             {
                 Debug.LogWarning($"[LevelCompleteScreen] La scène « {scene} » n'est pas dans File > Build Profiles > Scene List.");
-                return;
+                return false;
             }
             Time.timeScale = 1f;
             SceneManager.LoadScene(scene);
+            return true;
         }
 
         private static string Number(int n) => n.ToString("#,0", Spaces);   // 24000 → « 24 000 »
