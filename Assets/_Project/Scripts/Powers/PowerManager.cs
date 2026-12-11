@@ -17,7 +17,7 @@ namespace ChaosTower.Powers
         [Header("Références")]
         [Tooltip("Fichier d'actions ChaosTowerControls")]
         [SerializeField] private InputActionAsset controls;
-        [Tooltip("Pouvoir de l'étage : vide à l'étage 1, PotionPower à l'étage 2, TeleportPower à l'étage 3")]
+        [Tooltip("Pouvoir de l'étage : vide à l'étage 1, PotionPower à l'étage 2, FreezePower à l'étage 3")]
         [SerializeField] private Power activePower;
 
         private InputAction _powerAction;

@@ -4,7 +4,7 @@
 // Rôle : réglages d'un pouvoir (un fichier .asset par pouvoir),
 //        modifiables par les game designers sans code
 // Modifs : 05/12/2026 SS — ajout de explosionPrefab (effet d'explosion en sprite)
-//          07/12/2026 SD — réglages de la téléportation (cône, distance derrière l'ennemi, marge au mur)
+//          11/12/2026 SD — la téléportation est remplacée par le gel : cône + durée du gel
 // ------------------------------------------------------------
 using UnityEngine;
 
@@ -39,13 +39,11 @@ namespace ChaosTower.Powers
         [Tooltip("Rayon du bruit qui alerte les ennemis, en mètres")]
         [Range(0f, 50f)] [SerializeField] private float noiseRadius = 20f;
 
-        [Header("Téléportation (étage 3)")]
+        [Header("Gel (étage 3)")]
         [Tooltip("Largeur du cône de recherche d'un ennemi devant le joueur, en degrés")]
         [Range(10f, 180f)] [SerializeField] private float coneAngle = 60f;
-        [Tooltip("Distance d'arrivée derrière l'ennemi, en mètres")]
-        [Range(0.5f, 4f)] [SerializeField] private float behindDistance = 1.5f;
-        [Tooltip("Sans ennemi : arrêt à cette distance avant le mur, en mètres")]
-        [Range(0f, 2f)] [SerializeField] private float wallMargin = 0.5f;
+        [Tooltip("Durée pendant laquelle l'ennemi visé reste figé, en secondes")]
+        [Range(0.5f, 15f)] [SerializeField] private float freezeDuration = 4f;
 
         [Header("Retours")]
         [Tooltip("Prefab de la fiole (facultatif : une sphère colorée sinon)")]
@@ -68,8 +66,7 @@ namespace ChaosTower.Powers
         public bool DamagesPlayer => damagesPlayer;
         public float NoiseRadius => noiseRadius;
         public float ConeAngle => coneAngle;
-        public float BehindDistance => behindDistance;
-        public float WallMargin => wallMargin;
+        public float FreezeDuration => freezeDuration;
         public GameObject ProjectilePrefab => projectilePrefab;
         public GameObject ExplosionPrefab => explosionPrefab;
         public Color PlaceholderColor => placeholderColor;

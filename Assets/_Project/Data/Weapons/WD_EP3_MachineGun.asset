@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f2ccffd5757564c8da16f47abb35bd, type: 3}
+  m_Name: WD_EP3_MachineGun
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.WeaponData
+  displayName: Blaster Rifle
+  baseDamage: 10
+  damageAtMaxRange: 0.5
+  damageVariance: 0.1
+  fireInterval: 0.1
+  isAutomatic: 1
+  range: 40
+  ammoPerShot: 1
+  noiseRadius: 20
+  fireSound: {fileID: 8300000, guid: 06efe5a13ae24668a4ab82efd92cd9bb, type: 3}
+  emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
+  impactSounds: []
+  viewSprites:
+  - {fileID: -160068609, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 1423829309, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: 1720719409, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: -1276022905, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  hudIcon: {fileID: 0}

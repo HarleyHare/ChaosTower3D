@@ -6,7 +6,7 @@
 //        jouer l'étage (armes de l'univers, inventaire, score, santé,
 //        pouvoir de l'étage, son de blessure). Annulable avec Ctrl + Z.
 //        Le HUD (Canvas) reste à placer par la propriétaire de la scène.
-// Modifs :
+// Modifs : 11/12/2026 SD — étage 3 : gel (FreezePower) au lieu de la téléportation
 // ------------------------------------------------------------
 using ChaosTower.Player;
 using ChaosTower.Powers;
@@ -25,12 +25,12 @@ namespace ChaosTower.EditorTools
         private const string ControlsPath = "Assets/_Project/Data/Resources/ChaosTowerControls.inputactions";
         private const string PlayerHurtSound = "Assets/_Project/Audio/SFX/SFX_Player_Hurt.wav";
 
-        // Noms affichés des armes de chaque étage (MGDD) : corps à corps, arme de poing, arme rafale
+        // Noms affichés des armes (en anglais, comme le HUD) : corps à corps, arme de poing, arme rafale
         private static readonly string[][] WeaponNames =
         {
             new[] { "Knife", "Gun", "SMG" },                                       // étage 1 : noms déjà en place
-            new[] { "Dent de basilic", "Baguette marron", "Baguette violette" },   // étage 2
-            new[] { "Sabre laser", "Pistolet blaster", "Mitraillette blaster" }    // étage 3
+            new[] { "Dagger", "Wand", "SMG" },                                      // étage 2 : noms choisis par l'équipe
+            new[] { "Lightsaber", "Blaster", "Blaster Rifle" }                     // étage 3
         };
         private static readonly string[] SlotFiles = { "Knife", "Pistol", "MachineGun" };
 
@@ -83,7 +83,7 @@ namespace ChaosTower.EditorTools
             Undo.CollapseUndoOperations(undoGroup);
             EditorSceneManager.MarkSceneDirty(player.scene);
             Debug.Log($"[Étage {floor}] {player.name} équipé : {string.Join(", ", WeaponNames[floor - 1])}, " +
-                      $"pouvoir : {(floor == 1 ? "aucun" : floor == 2 ? "potion" : "téléportation")}. Enregistre la scène (Ctrl + S).", player);
+                      $"pouvoir : {(floor == 1 ? "aucun" : floor == 2 ? "potion" : "gel")}. Enregistre la scène (Ctrl + S).", player);
         }
 
         // ------------------------------------------------------------------ Armes
@@ -200,9 +200,9 @@ namespace ChaosTower.EditorTools
 
             Power power = floor == 2
                 ? GetOrAdd<PotionPower>(player, out _)
-                : (Power)GetOrAdd<TeleportPower>(player, out _);
+                : (Power)GetOrAdd<FreezePower>(player, out _);
 
-            string dataPath = floor == 2 ? $"{PowerFolder}/PD_EP2_Potion.asset" : $"{PowerFolder}/PD_EP3_Teleport.asset";
+            string dataPath = floor == 2 ? $"{PowerFolder}/PD_EP2_Potion.asset" : $"{PowerFolder}/PD_EP3_Freeze.asset";
             var so = new SerializedObject(power);
             so.FindProperty("data").objectReferenceValue = AssetDatabase.LoadAssetAtPath<PowerData>(dataPath);
             so.FindProperty("aimOrigin").objectReferenceValue = cam;

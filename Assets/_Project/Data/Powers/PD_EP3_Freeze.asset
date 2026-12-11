@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 350284cb6ebd3a54caba0b89259be015, type: 3}
-  m_Name: PD_EP3_Teleport
+  m_Name: PD_EP3_Freeze
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Powers.PowerData
-  displayName: "T\xE9l\xE9portation"
+  displayName: Gel
   icon: {fileID: 0}
   maxCharges: 5
   rechargeTime: 60
@@ -26,8 +26,7 @@ MonoBehaviour:
   damagesPlayer: 0
   noiseRadius: 0
   coneAngle: 60
-  behindDistance: 1.5
-  wallMargin: 0.5
+  freezeDuration: 4
   projectilePrefab: {fileID: 0}
   explosionPrefab: {fileID: 0}
   placeholderColor: {r: 0.6, g: 0.2, b: 0.9, a: 1}
