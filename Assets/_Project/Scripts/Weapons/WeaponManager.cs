@@ -4,6 +4,7 @@
 // Rôle : emplacements d'armes du joueur (corps à corps, arme de
 //        poing, arme rafale), changement d'arme et tir
 // Modifs : 07/12/2026 SS — IsUnlocked() pour griser les cases du HUD
+//          07/12/2026 SD — charge les contrôles tout seul si le champ est vide
 // ------------------------------------------------------------
 using System;
 using UnityEngine;
@@ -46,6 +47,7 @@ namespace ChaosTower.Weapons
 
         private void Awake()
         {
+            controls = ControlsLocator.Resolve(controls, this); // secours si le champ Controls est vide
             InputActionMap map = controls.FindActionMap("Player", throwIfNotFound: true);
             _fireAction = map.FindAction("Fire", true);
             _nextAction = map.FindAction("NextWeapon", true);

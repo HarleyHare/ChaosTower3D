@@ -4,6 +4,7 @@
 // Rôle : déplacement FPS du joueur (marche, course, rotation
 //        horizontale uniquement) et réglage du champ de vision
 // Modifs : 03/11/2026 SD — reste droit, se pose sur le sol au démarrage
+//          07/12/2026 SD — charge les contrôles tout seul si le champ est vide
 // ------------------------------------------------------------
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -47,6 +48,7 @@ namespace ChaosTower.Player
 
         private void Awake()
         {
+            controls = ControlsLocator.Resolve(controls, this); // secours si le champ Controls est vide
             _controller = GetComponent<CharacterController>();
 
             InputActionMap map = controls.FindActionMap("Player", throwIfNotFound: true);

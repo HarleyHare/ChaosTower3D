@@ -5,12 +5,13 @@
 //        les vrais ennemis d'Emma). Rougit quand on la touche,
 //        disparaît à 0 PV, peut réapparaître.
 // Modifs : 18/11/2026 SD — sons de blessure et de mort (3D)
+//          11/12/2026 SD — peut être figée (IFreezable) : devient bleue
 // ------------------------------------------------------------
 using UnityEngine;
 
 namespace ChaosTower.Weapons
 {
-    public class DummyTarget : MonoBehaviour, IDamageable
+    public class DummyTarget : MonoBehaviour, IDamageable, IFreezable
     {
         [Tooltip("30 = ennemi de base, 20 = rapide, 80 = boss")]
         [Range(1f, 200f)] [SerializeField] private float maxHealth = 30f;
@@ -29,6 +30,19 @@ namespace ChaosTower.Weapons
         private MaterialPropertyBlock _block;
         private float _flashUntil;
         private AudioSource _audio;
+        private float _frozenUntil;
+
+        private static readonly Color FrozenColor = new Color(0.4f, 0.75f, 1f);
+
+        public bool IsFrozen => Time.time < _frozenUntil;
+
+        /// <summary>Gel du pouvoir de l'étage 3 : la cible devient bleue (une vraie IA arrêterait aussi de bouger et d'attaquer).</summary>
+        public void Freeze(float duration)
+        {
+            if (_health <= 0f) return;
+            _frozenUntil = Mathf.Max(_frozenUntil, Time.time + duration);
+            SetColor(FrozenColor);
+        }
 
         private void Awake()
         {
@@ -62,9 +76,15 @@ namespace ChaosTower.Weapons
 
         private void Update()
         {
+            // Rouge pendant le flash de dégâts, puis bleu si figée, sinon blanc
             if (_flashUntil > 0f && Time.time >= _flashUntil)
             {
                 _flashUntil = 0f;
+                SetColor(IsFrozen ? FrozenColor : Color.white);
+            }
+            else if (_flashUntil == 0f && _frozenUntil > 0f && !IsFrozen)
+            {
+                _frozenUntil = 0f;
                 SetColor(Color.white);
             }
         }
@@ -80,6 +100,7 @@ namespace ChaosTower.Weapons
         private void Respawn()
         {
             _health = maxHealth;
+            _frozenUntil = 0f;
             SetColor(Color.white);
             SetVisible(true);
         }

@@ -29,3 +29,4 @@ MonoBehaviour:
   - {fileID: 1423829309, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
   - {fileID: 1720719409, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
   - {fileID: -1276022905, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  hudIcon: {fileID: 0}
