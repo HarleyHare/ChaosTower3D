@@ -955,7 +955,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 378819820}
         m_TargetAssemblyTypeName: MenuNavigation, Assembly-CSharp
-        m_MethodName: ShowDifficultyChoice
+        m_MethodName: ShowLevelChoice
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4697,7 +4697,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!114 &378819820
 MonoBehaviour:
@@ -4712,10 +4712,31 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuNavigation
   principalMenu: {fileID: 1855966696}
+  levelChoice: {fileID: 2114724197}
   difficultyChoice: {fileID: 571858872}
   options: {fileID: 141835775}
   highScores: {fileID: 591957879}
   credits: {fileID: 367977300}
+  militaryBase:
+    levelNumber: 1
+    completed: {fileID: 1499597245}
+    uncompleted: {fileID: 1096655405}
+    locked: {fileID: 1075874677}
+  magicCastle:
+    levelNumber: 2
+    completed: {fileID: 1939545222}
+    uncompleted: {fileID: 1075874677}
+    locked: {fileID: 259525673}
+  spaceShip:
+    levelNumber: 3
+    completed: {fileID: 1707582223}
+    uncompleted: {fileID: 2070726082}
+    locked: {fileID: 1097915314}
+  levelContinueButton: {fileID: 1654351909}
+  difficultyContinueButton: {fileID: 2086121437}
+  episode1Scene: EP_01_tests
+  episode2Scene: EP_02
+  episode3Scene: EP_03
 --- !u!4 &378819821
 Transform:
   m_ObjectHideFlags: 0
@@ -21081,7 +21102,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 378819820}
         m_TargetAssemblyTypeName: MenuNavigation, Assembly-CSharp
-        m_MethodName: ContinueGame
+        m_MethodName: ShowDifficultyChoice
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
