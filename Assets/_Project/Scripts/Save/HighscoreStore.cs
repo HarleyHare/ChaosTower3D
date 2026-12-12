@@ -13,6 +13,7 @@
 //   HighscoreStore.IsHighscore(score)        ce score entre-t-il dans le top ?
 //   HighscoreStore.Submit(nom, score, étage, difficulté, temps)
 //   HighscoreStore.UnlockedLevel / UnlockLevel(n)
+// 12/12/2026 SS : une seule ligne par pseudo (on garde son meilleur score).
 // ------------------------------------------------------------
 using System;
 using System.Collections.Generic;
@@ -85,17 +86,31 @@ namespace ChaosTower.Save
 
         /// <summary>
         /// Ajoute un score, trie, garde les 10 meilleurs et sauvegarde.
-        /// Renvoie la place obtenue (0 = premier), ou -1 si le score n'entre pas dans le top.
+        /// Une seule ligne par pseudo : si le pseudo existe déjà, on garde son MEILLEUR score
+        /// (le nouveau remplace l'ancien s'il est plus haut, sinon l'ancien reste).
+        /// « ??? » (pseudo vide) n'est jamais fusionné.
+        /// Renvoie la place obtenue (0 = premier), ou -1 si rien n'a été ajouté.
         /// </summary>
         public static int Submit(string name, int score, int level, int difficulty, float time)
         {
-            if (!IsHighscore(score)) return -1;
-
             name = CleanName(name);
-            var entry = new HighscoreEntry { name = name, score = score, level = level, difficulty = difficulty, time = time };
             var list = Data.entries;
 
-            int rank = RankOf(score);
+            int existing = name == "???" ? -1 : list.FindIndex(e => e.name == name);
+            if (existing >= 0)
+            {
+                if (list[existing].score >= score)
+                {
+                    Debug.Log($"[HighscoreStore] {name} a déjà un meilleur score ({list[existing].score}) : on le garde.");
+                    return -1;
+                }
+                list.RemoveAt(existing);                      // l'ancien score de ce pseudo est remplacé
+            }
+            else if (!IsHighscore(score)) return -1;
+
+            var entry = new HighscoreEntry { name = name, score = score, level = level, difficulty = difficulty, time = time };
+            int rank = list.FindIndex(e => score > e.score);  // à score égal, l'ancien reste devant
+            if (rank < 0) rank = list.Count;
             list.Insert(rank, entry);
             if (list.Count > MaxEntries) list.RemoveRange(MaxEntries, list.Count - MaxEntries);
 

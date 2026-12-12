@@ -11,6 +11,7 @@
 //           de l'écran de fin d'étage.
 // 11/12/2026 SS : titre selon le cas : « NEW HIGHSCORE ! » si le record
 //           est battu, sinon la place obtenue (« 3RD PLACE ! »).
+// 12/12/2026 SS : LastRank (place obtenue) pour l'écran ESCAPED / GAME OVER.
 // ------------------------------------------------------------
 using System;
 using ChaosTower.Level;
@@ -47,6 +48,9 @@ namespace ChaosTower.UI
         private Action _then;
         private bool _open;
 
+        /// <summary>Place obtenue au dernier enregistrement (0 = premier), -1 si pas de highscore.</summary>
+        public int LastRank { get; private set; } = -1;
+
         private void Awake()
         {
             if (panelRoot != null) panelRoot.SetActive(false);
@@ -64,6 +68,7 @@ namespace ChaosTower.UI
         /// </summary>
         public void Ask(int score, int level, float time, Action then)
         {
+            LastRank = -1;
             if (!HighscoreStore.IsHighscore(score) || panelRoot == null)
             {
                 then?.Invoke();
@@ -91,7 +96,7 @@ namespace ChaosTower.UI
         }
 
         /// <summary>1 → « 1ST », 2 → « 2ND », 3 → « 3RD », 4 → « 4TH »…</summary>
-        private static string Ordinal(int n)
+        public static string Ordinal(int n)
         {
             string suffix = n % 100 >= 11 && n % 100 <= 13 ? "TH"
                           : n % 10 == 1 ? "ST" : n % 10 == 2 ? "ND" : n % 10 == 3 ? "RD" : "TH";
@@ -106,6 +111,7 @@ namespace ChaosTower.UI
             string name = nameField != null ? nameField.text : "";
             _lastName = HighscoreStore.CleanName(name);
             int rank = HighscoreStore.Submit(name, _score, _level, LevelTimer.Difficulty, _time);
+            LastRank = rank;
             Debug.Log($"[Highscore] {_lastName} : {_score} points, place {rank + 1}.");
 
             if (board != null) board.Highlight(rank);
