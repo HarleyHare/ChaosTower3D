@@ -5,6 +5,7 @@
 //        univers), modifiables par les game designers sans code
 // Modifs : 18/11/2026 SD — sons d'arme vide et d'impact
 //          07/12/2026 SS — icône HUD par arme (une arme différente par étage)
+//          11/12/2026 SD — son quand on sort l'arme (allumage du sabre laser)
 // ------------------------------------------------------------
 using UnityEngine;
 
@@ -41,6 +42,8 @@ namespace ChaosTower.Weapons
         [SerializeField] private AudioClip fireSound;
         [Tooltip("Clic quand on tire sans munitions (armes à feu)")]
         [SerializeField] private AudioClip emptySound;
+        [Tooltip("Joué quand on sort l'arme (ex. allumage du sabre laser). Vide = aucun son")]
+        [SerializeField] private AudioClip equipSound;
         [Tooltip("Joués au hasard quand le coup touche quelque chose (corps à corps)")]
         [SerializeField] private AudioClip[] impactSounds;
         [Tooltip("Sprites de l'arme en main : [0] = repos, puis l'animation de tir")]
@@ -59,6 +62,7 @@ namespace ChaosTower.Weapons
         public float NoiseRadius => noiseRadius;
         public AudioClip FireSound => fireSound;
         public AudioClip EmptySound => emptySound;
+        public AudioClip EquipSound => equipSound;
         public AudioClip[] ImpactSounds => impactSounds;
         public Sprite[] ViewSprites => viewSprites;
         public Sprite HudIcon => hudIcon;
