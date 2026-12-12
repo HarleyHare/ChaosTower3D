@@ -2,6 +2,7 @@
 // Fichier : LevelTimer.cs
 // Autrice : SS — créé le 04/12/2026
 // Modifs  : 04/12/2026 SS — affichage PAR, un PAR par difficulté, bonus de temps
+//           11/12/2026 SS — difficulté lue dans le choix du menu (PlayerPrefs « Difficulty »)
 // Rôle    : chronomètre du niveau. Démarre au lancement, se met en
 //           pause avec le jeu (Time.timeScale = 0) et s'arrête quand
 //           le joueur meurt ou atteint la sortie. Affiche alors le
@@ -56,6 +57,13 @@ namespace ChaosTower.Level
         private void Awake()
         {
             Instance = this;
+            // difficulté choisie dans le menu (MenuNavigation l'enregistre en texte : Easy / Medium / Hard)
+            switch (PlayerPrefs.GetString("Difficulty", "Medium"))
+            {
+                case "Easy": Difficulty = 0; break;
+                case "Hard": Difficulty = 2; break;
+                default: Difficulty = 1; break;
+            }
             if (resultPanel != null) resultPanel.SetActive(false);
             if (liveText != null) _liveColor = liveText.color;
             if (parText != null)

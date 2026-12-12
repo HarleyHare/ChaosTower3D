@@ -22,3 +22,65 @@ Projet pédagogique, non diffusé. Les sons de l'étage 1 reprennent ceux de Wol
 
 Source Wolfenstein 3D : https://sounds.spriters-resource.com/ms_dos/wolfenstein3d/
 Traitement : conversion WAV 44,1 kHz 16 bits mono, silences coupés, volume normalisé (−1 dB crête).
+
+## Interface, ramassages et pas (T25, T44)
+
+| Fichier | Source |
+|---|---|
+| SFX_UI_Click | Pixabay (UI_click) |
+| SFX_Pickup_Ammo | Star Wars: Dark Forces (LucasArts, 1995), AMMO – via The Sounds Resource |
+| SFX_Pickup_Health | Pixabay – freesound_gamestudio, « heal sound 2 » (409138) |
+| SFX_Pickup_Key | Pixabay – freesound_community, « keys jingle light » (98231) |
+| SFX_Pickup_TreasureCup | Pixabay – freesound_community, « money pickup 2 » (89563) |
+| SFX_Pickup_TreasureChest | Pixabay – freesound_community, « chest opening » (87569) |
+| SFX_Pickup_ExtraLife | Pixabay – chisper, « 8-bit extra life 1-up » (634763) |
+| SFX_Door_Locked | Pixabay – yodguard, « locked door 4 » (540180) |
+| SFX_Player_LifeLost | Pixabay – freesound_community, « game over » (38511) |
+| SFX_EP1_Footstep | Pixabay – freesound_community, « concrete footsteps » (6752) |
+
+## Étage 2 – Harry Potter (T44)
+
+Source : Harry Potter and the Chamber of Secrets (PC, EA / KnowWonder, 2002) – via The Sounds Resource.
+
+| Fichier | Son d'origine |
+|---|---|
+| SFX_EP2_Wand_Shot / Wand_Burst / Spell_Impact | cast_Flipendo / Spells1_e / spell_hit |
+| SFX_EP2_Basilisk_Swing / Basilisk_Hit_1 à 3 | Dueling_EXP_swoosh / Adv11a_slicer01-03_hit |
+| SFX_EP2_Potion_Throw / Potion_Explosion | Dueling_EXP_swoosh / vase_breaking + ExplG02 (mixés) |
+| AMB_EP2_Castle (ambiance en boucle) | AMB_hallways_background |
+| SFX_EP2_DeathEater_Shot | cast_Expelliarmus |
+| SFX_EP2_DeathEater_Alert / Hurt / Death | Pixabay, « death hallow screech » : 1er cri / début du 2e cri / 3e cri |
+| SFX_EP2_Spider_Alert / Bite / Death | SPI_large_Hiss2 / SPI_large_bite2 / SS_ARA_Hurtscream_0003 |
+| SFX_EP2_Voldemort_Alert / Shot / Death | witch_statue_laugh / Basilisk_eyes_shoot / Basilisk_scream_death |
+| SFX_EP2_Door_Open / Door_Close / SecretWall | wood_door_open / wood_door_close / secret_door_open |
+
+## Étage 3 – Star Wars (T61)
+
+Source : Star Wars: Dark Forces (PC, LucasArts, 1995) – via The Sounds Resource.
+
+| Fichier | Son d'origine |
+|---|---|
+| SFX_EP3_Blaster_Shot / BlasterRifle_Shot | PISTOL-1 / REPEAT-1 |
+| SFX_EP3_Freeze (pouvoir de gel) | INTSTUN |
+| SFX_EP3_Alarm | PROBALM |
+| SFX_EP3_Stormtrooper_Alert / Shot / Death_1 à 3 | INTALERT / RIFLE-1 / EEEK-1 à 3 |
+| SFX_EP3_Droid_Alert / Shot / Death | PROBALM1 / PROBFIR1 / EX-SMALL |
+| SFX_EP3_Door_Open / Door_Close / SecretWall | DOOR / DOOR2-3 / DOOR3-2 |
+
+| Fichier | Autre source |
+|---|---|
+| SFX_EP3_Lightsaber_Swing / Lightsaber_Hit / Vader_Attack | OpenGameArt – « Light Sabre Sounds » (CC0), extraits de light_sabre2 |
+| SFX_EP3_Lightsaber_On | Pixabay – freesound_community, « lightsaber ignition » (6816) |
+| SFX_EP3_Vader_Alert | Pixabay – freesound_community, « darth vader breathing » (26674) |
+| SFX_EP3_Vader_Death | Même source (26674), ralentie et assombrie jusqu'à l'arrêt |
+| AMB_EP3_Spaceship (ambiance en boucle) | Pixabay – audiopapkin, « spaceship hum low frequency » (296518) |
+
+## Musiques (T60) – Assets/_Project/Audio/Music
+
+| Fichier | Source |
+|---|---|
+| MUS_EP3_Galactic | Pixabay Music – prettyjohn1, « synthwave futuristic » (646014) |
+| MUS_Victory | Pixabay Music – u_ss015dykrt, « brass fanfare reverberated » (146263) |
+| MUS_GameOver | Pixabay Music – alphix, « game over » (417465) |
+
+Musiques : OGG 44,1 kHz stéréo, volume normalisé (−16 LUFS).
