@@ -10,6 +10,7 @@
 //             GOD MODE       gagne le niveau tout de suite (LevelExit.Complete)
 //             QUIT GAME      quitte le jeu (ou charge Quit Scene si elle est remplie)
 //           Bandeau du bas : « LEVEL 1 - MEDIUM » et « TIME : 02:45 - SCORE : 3200 ».
+// 14/12/2026 SS : pas de pause pendant la page d'entrée d'étage (LevelIntroScreen).
 // À mettre sur le Canvas. Le panneau (Panel Root) est caché au lancement.
 // ------------------------------------------------------------
 using ChaosTower.Level;
@@ -96,7 +97,7 @@ namespace ChaosTower.UI
             if (_pauseAction == null || !_pauseAction.WasPressedThisFrame()) return;
             if (IsPaused) { Resume(); return; }
             // pas de pause sur l'écran de fin ni quand le joueur est mort
-            if (LevelExit.IsCompleted || (_health != null && _health.IsDead)) return;
+            if (LevelIntroScreen.IsOpen || LevelExit.IsCompleted || (_health != null && _health.IsDead)) return;
             Pause();
         }
 
