@@ -16,6 +16,14 @@ public class MenuNavigation : MonoBehaviour
         public GameObject locked;
     }
 
+    // Configuration visuelle des boutons de difficulté
+    [System.Serializable]
+    public class DifficultyVisuals
+    {
+        public Button button;
+        public Graphic buttonText;
+    }
+
     [Header("Menu Panels")]
     [SerializeField] private GameObject principalMenu;
     [SerializeField] private GameObject levelChoice;
@@ -33,6 +41,16 @@ public class MenuNavigation : MonoBehaviour
 
     [Header("Difficulty Choice")]
     [SerializeField] private Button difficultyContinueButton;
+
+    [Header("Difficulty Button Visuals")]
+    [SerializeField] private DifficultyVisuals easy;
+    [SerializeField] private DifficultyVisuals medium;
+    [SerializeField] private DifficultyVisuals hard;
+
+    [Header("Level Colors")]
+    [SerializeField] private Color militaryBaseColor;
+    [SerializeField] private Color magicCastleColor;
+    [SerializeField] private Color spaceShipColor;
 
     [Header("Scenes")]
     [SerializeField] private string episode1Scene = "EP_01_tests";
@@ -61,7 +79,7 @@ public class MenuNavigation : MonoBehaviour
         // Bouton Continuer du choix de difficulté
         if (difficultyContinueButton != null)
             difficultyContinueButton.onClick.AddListener(ContinueGame);
-        
+
         ShowPrincipalMenu();
         //HighscoreStore.ClearAll();
     }
@@ -69,7 +87,6 @@ public class MenuNavigation : MonoBehaviour
     // --------------------------------------------------
     // NAVIGATION ENTRE LES FENÊTRES
     // --------------------------------------------------
-
 
     public void ShowPrincipalMenu()
     {
@@ -102,6 +119,9 @@ public class MenuNavigation : MonoBehaviour
         difficultyChoice.SetActive(true);
 
         selectedDifficulty = "";
+
+        // Actualiser les couleurs selon le niveau sélectionné
+        UpdateDifficultyColors();
     }
 
     public void ShowOptions()
@@ -223,6 +243,57 @@ public class MenuNavigation : MonoBehaviour
     // --------------------------------------------------
     // GESTION DE LA DIFFICULTÉ
     // --------------------------------------------------
+
+    // Actualiser les couleurs selon le niveau sélectionné
+    private void UpdateDifficultyColors()
+    {
+        Color levelColor;
+
+        switch (selectedLevel)
+        {
+            case 1:
+                levelColor = militaryBaseColor;
+                break;
+
+            case 2:
+                levelColor = magicCastleColor;
+                break;
+
+            case 3:
+                levelColor = spaceShipColor;
+                break;
+
+            default:
+                Debug.LogWarning("Couleur du niveau introuvable !");
+                return;
+        }
+
+        UpdateDifficultyVisual(easy, levelColor);
+        UpdateDifficultyVisual(medium, levelColor);
+        UpdateDifficultyVisual(hard, levelColor);
+    }
+
+    // Modifier la couleur normale du bouton et la couleur du texte
+    private void UpdateDifficultyVisual(
+        DifficultyVisuals difficulty,
+        Color color)
+    {
+        if (difficulty == null) return;
+
+        // Modifier la Normal Color du bouton
+        if (difficulty.button != null)
+        {
+            ColorBlock colors = difficulty.button.colors;
+            colors.normalColor = color;
+            difficulty.button.colors = colors;
+        }
+
+        // Modifier la Vertex Color du texte
+        if (difficulty.buttonText != null)
+        {
+            difficulty.buttonText.color = color;
+        }
+    }
 
     public void SelectEasyMode()
     {

@@ -753,46 +753,6 @@ MonoBehaviour:
     sprite: {fileID: -476565665, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: "Os \xE9pars 1"
-    color:
-      serializedVersion: 2
-      rgba: 4288458527
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1784136352, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
-  - label: "Os \xE9pars 2"
-    color:
-      serializedVersion: 2
-      rgba: 4287141915
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1502192109, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
-  - label: "Os \xE9pars 3"
-    color:
-      serializedVersion: 2
-      rgba: 4285759767
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1250774977, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
-  - label: "Os \xE9pars 4"
-    color:
-      serializedVersion: 2
-      rgba: 4284443411
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1677943966, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
   - label: Casseroles suspendues
     color:
       serializedVersion: 2
