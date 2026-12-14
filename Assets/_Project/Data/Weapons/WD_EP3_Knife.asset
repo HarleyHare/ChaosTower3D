@@ -21,12 +21,11 @@ MonoBehaviour:
   range: 1.5
   ammoPerShot: 0
   noiseRadius: 0
-  fireSound: {fileID: 8300000, guid: e10dfd638a5940d0894a746ce5dca541, type: 3}
+  fireSound: {fileID: 8300000, guid: 8612432ca75d49a591ff48dbfb187da3, type: 3}
   emptySound: {fileID: 0}
+  equipSound: {fileID: 8300000, guid: b81b6f66f21446168986ca0f74e79e6e, type: 3}
   impactSounds:
-  - {fileID: 8300000, guid: cf8073ab83ed48ae9c84b45094126ab1, type: 3}
-  - {fileID: 8300000, guid: 692cfb2107ff4092b7b14b025dcd3c39, type: 3}
-  - {fileID: 8300000, guid: 2d6809061de547789f0ced063ddacb80, type: 3}
+  - {fileID: 8300000, guid: 41e8de8add6e4bb8b51deeaebe6ad251, type: 3}
   viewSprites:
   - {fileID: -944014540, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
   - {fileID: 492602033, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}

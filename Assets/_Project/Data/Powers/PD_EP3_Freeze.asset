@@ -30,5 +30,5 @@ MonoBehaviour:
   projectilePrefab: {fileID: 0}
   explosionPrefab: {fileID: 0}
   placeholderColor: {r: 0.6, g: 0.2, b: 0.9, a: 1}
-  castSound: {fileID: 0}
+  castSound: {fileID: 8300000, guid: 68bf630232a54054a28ddf6ef54db539, type: 3}
   impactSound: {fileID: 0}

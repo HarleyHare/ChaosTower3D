@@ -8,6 +8,7 @@
 //           Utilisé sur la page High scores (menu) et sur ESCAPED / GAME OVER.
 // Le tableau se remplit chaque fois que l'objet est affiché (OnEnable),
 // ou quand on appelle Refresh().
+// 12/12/2026 SS : numéros alignés (« 1. » complété d'un espace pour s'aligner sur « 10. »).
 // ------------------------------------------------------------
 using System.Collections.Generic;
 using ChaosTower.Save;
@@ -76,7 +77,7 @@ namespace ChaosTower.UI
                 if (i < top.Count)
                 {
                     HighscoreEntry e = top[i];
-                    Set(row, "Name", showRank ? $"{i + 1}. {e.name}" : e.name, c);
+                    Set(row, "Name", showRank ? $"{Rank(i, count)}{e.name}" : e.name, c);
                     Set(row, "Level", $"EP{e.level}", c);
                     Set(row, "Score", e.score.ToString(), c);
                     Set(row, "Difficulty", e.difficulty >= 0 && e.difficulty < difficultyNames.Length ? difficultyNames[e.difficulty] : "-", c);
@@ -84,7 +85,7 @@ namespace ChaosTower.UI
                 }
                 else
                 {
-                    Set(row, "Name", showRank ? $"{i + 1}. ---" : "---", c);
+                    Set(row, "Name", showRank ? $"{Rank(i, count)}---" : "---", c);
                     Set(row, "Level", "", c);
                     Set(row, "Score", "", c);
                     Set(row, "Difficulty", "", c);
@@ -93,6 +94,16 @@ namespace ChaosTower.UI
             }
 
             if (bestScoreText != null) bestScoreText.text = string.Format(bestScoreFormat, HighscoreStore.Best);
+        }
+
+        /// <summary>
+        /// « 1. » complété d'espaces devant pour faire la même largeur que « 10. » :
+        /// la police est à chasse fixe, donc tous les pseudos commencent au même endroit.
+        /// </summary>
+        private static string Rank(int i, int count)
+        {
+            int width = count.ToString().Length;              // 10 lignes → 2 chiffres
+            return (i + 1).ToString().PadLeft(width) + ". ";
         }
 
         /// <summary>Remplit le texte enfant de ce nom (s'il existe : on peut retirer des colonnes).</summary>

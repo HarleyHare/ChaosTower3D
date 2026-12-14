@@ -28,5 +28,5 @@ MonoBehaviour:
   projectilePrefab: {fileID: 6498834852673267274, guid: 99c93a9455a99a841b3c2c4502510b18, type: 3}
   explosionPrefab: {fileID: 1199401507226813439, guid: 9b5358711b7f50f419079aeada1f12d3, type: 3}
   placeholderColor: {r: 0.6, g: 0.2, b: 0.9, a: 1}
-  castSound: {fileID: 0}
-  impactSound: {fileID: 0}
+  castSound: {fileID: 8300000, guid: a3a98f46aa994187a68cbb6755493aa9, type: 3}
+  impactSound: {fileID: 8300000, guid: 4a9e0ad789f2458dbd607124206eb3df, type: 3}

@@ -15,6 +15,7 @@
 // 09/12/2026 SS : God Mode = pas de bonus de temps (le reste est compté).
 // 11/12/2026 SS : MENU termine la partie : pseudo demandé si c'est un
 //           highscore (HighscoreNameEntry) ; l'étage suivant est débloqué.
+// 11/12/2026 SS : dernier étage : NEXT LEVEL ouvre l'écran ESCAPED (Escaped Screen).
 // À mettre sur le Canvas. Le panneau de l'écran (Panel Root) est
 // caché au lancement et montré à la fin du niveau.
 // ------------------------------------------------------------
@@ -70,9 +71,11 @@ namespace ChaosTower.Level
         [Tooltip("Scène chargée par NEXT LEVEL (ex. EP_02). Vide = la scène suivante dans les Build Settings.")]
         [SerializeField] private string nextScene = "";
         [Tooltip("Scène du menu principal.")]
-        [SerializeField] private string menuScene = "Menu";
+        [SerializeField] private string menuScene = "Game-menu";
         [Tooltip("Cadre « NEW HIGHSCORE ! » : MENU termine la partie, le pseudo est demandé si le score entre dans le top.")]
         [SerializeField] private HighscoreNameEntry nameEntry;
+        [Tooltip("Dernier étage seulement (EP03) : NEXT LEVEL ouvre cet écran ESCAPED au lieu de charger une scène.")]
+        [SerializeField] private GameEndScreen escapedScreen;
 
         [Header("Réglages")]
         [Tooltip("Points pour 100 % d'ennemis, de secrets ou de trésors (Wolfenstein : 10 000).")]
@@ -235,6 +238,13 @@ namespace ChaosTower.Level
         public void LoadNext()
         {
             if (_leaving) return;
+            if (escapedScreen != null)                          // fin du jeu : écran ESCAPED
+            {
+                _leaving = true;
+                if (panelRoot != null) panelRoot.SetActive(false);
+                escapedScreen.ShowEscaped();
+                return;
+            }
             if (_score != null) _score.CarryToNextLevel();
             if (!string.IsNullOrEmpty(nextScene))
             {
