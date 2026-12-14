@@ -222,7 +222,7 @@ MonoBehaviour:
       serializedVersion: 2
       rgba: 4284593663
     kind: 9
-    prefab: {fileID: 0}
+    prefab: {fileID: 5057017570668184132, guid: 2d44d56a2e1d9c54287efacda9b0938a, type: 3}
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
@@ -232,7 +232,7 @@ MonoBehaviour:
       serializedVersion: 2
       rgba: 4281244415
     kind: 9
-    prefab: {fileID: 0}
+    prefab: {fileID: 5057017570668184132, guid: 43cf7eeed5963844fa5804358dee86b1, type: 3}
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
@@ -242,7 +242,7 @@ MonoBehaviour:
       serializedVersion: 2
       rgba: 4278222591
     kind: 9
-    prefab: {fileID: 0}
+    prefab: {fileID: 5057017570668184132, guid: 7597703ed1e4c854e935f579af737c77, type: 3}
     materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
