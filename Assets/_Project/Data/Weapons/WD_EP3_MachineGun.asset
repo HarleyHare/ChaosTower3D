@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f2ccffd5757564c8da16f47abb35bd, type: 3}
   m_Name: WD_EP3_MachineGun
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.WeaponData
-  displayName: Blaster Rifle
+  displayName: Rifle
   baseDamage: 10
   damageAtMaxRange: 0.5
   damageVariance: 0.1
@@ -23,10 +23,11 @@ MonoBehaviour:
   noiseRadius: 20
   fireSound: {fileID: 8300000, guid: 23a861ec198740448de9e5751c748598, type: 3}
   emptySound: {fileID: 8300000, guid: ccfc391cfb074e67a23118f17afce8f1, type: 3}
+  equipSound: {fileID: 0}
   impactSounds: []
   viewSprites:
-  - {fileID: -160068609, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: 1423829309, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: 1720719409, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: -1276022905, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: -2013153547, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: 1143168081, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: -1658048449, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: 2050783736, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
   hudIcon: {fileID: 0}

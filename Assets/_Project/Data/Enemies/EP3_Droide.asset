@@ -18,18 +18,20 @@ MonoBehaviour:
   chaseSpeed: 6
   sightRange: 20
   fieldOfView: 150
-  attackRange: 4
+  attackRange: 2
   damage: 6
   attackCooldown: 0.7
   accuracyNear: 0.9
-  accuracyFar: 0.6
-  shotNoiseRadius: 15
+  accuracyFar: 0.9
+  shotNoiseRadius: 0
   ammoDropPrefab: {fileID: 0}
   dropChance: 0
-  alertSound: {fileID: 0}
-  attackSound: {fileID: 0}
-  hurtSounds: []
-  deathSounds: []
+  alertSound: {fileID: 8300000, guid: ba0efad6f81e2514ca5c0a2f59c37b4c, type: 3}
+  attackSound: {fileID: 8300000, guid: 1be1790ddc7868c4bab4b6e5aa9d3544, type: 3}
+  hurtSounds:
+  - {fileID: 8300000, guid: 2572a1f98791e6f4f97ec04be107f138, type: 3}
+  deathSounds:
+  - {fileID: 8300000, guid: acbd268e1969a78459c7dfcf49cb8556, type: 3}
   frames:
   - {fileID: 5836876742347780136, guid: 2159d6e2ca0072f4192e0920215aa3e9, type: 3}
   - {fileID: -477598037, guid: 2159d6e2ca0072f4192e0920215aa3e9, type: 3}

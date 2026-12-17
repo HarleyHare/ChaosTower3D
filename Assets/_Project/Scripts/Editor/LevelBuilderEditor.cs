@@ -14,6 +14,7 @@ using System.Text;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using ChaosTower.Player;
 
 namespace ChaosTower.Level.EditorTools
 {
@@ -216,6 +217,7 @@ namespace ChaosTower.Level.EditorTools
                         var door = go.GetComponentInChildren<Door>();
                         if (door == null) door = go.AddComponent<Door>();
                         door.locked = kind[x, y] == CellKind.LockedDoor;
+                        door.requiredKey = e != null ? e.keyColor : KeyColor.Silver;   // couleur lue dans la palette
                         door.openSound = b.doorOpenSound;
                         door.closeSound = b.doorCloseSound;
                         door.lockedSound = b.doorLockedSound;
@@ -249,8 +251,12 @@ namespace ChaosTower.Level.EditorTools
                             kind[x, y] == CellKind.Key ? PrimitiveType.Cube : PrimitiveType.Sphere, 0f, false);
                         go.name = $"{label}_{x}_{y}";
                         SetTrigger(go);
-                        if (kind[x, y] == CellKind.Key && go.GetComponentInChildren<KeyPickup>() == null)
-                            go.AddComponent<KeyPickup>();   // couleur argent par défaut, modifiable dans le prefab
+                        if (kind[x, y] == CellKind.Key)
+                        {
+                            var key = go.GetComponentInChildren<KeyPickup>();
+                            if (key == null) key = go.AddComponent<KeyPickup>();
+                            key.color = e != null ? e.keyColor : KeyColor.Silver;   // couleur lue dans la palette
+                        }
                         // trésors, soins, munitions, arme, 1-UP : réglés d'après leur couleur
                         if (kind[x, y] == CellKind.Pickup && go.GetComponentInChildren<ItemPickup>() == null)
                         {

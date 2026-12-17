@@ -85,6 +85,7 @@ namespace ChaosTower.Enemies
                 Debug.LogWarning($"[EnemyAI] {name} n'est pas sur le NavMesh : as-tu cliqué sur Bake ?", this);
                 return;
             }
+            FaceOpenSpace();
             if (patrol != null && patrol.waypoints.Count > 1)
             {
                 State = EnemyState.Patrol;
@@ -202,6 +203,21 @@ namespace ChaosTower.Enemies
             if (_data.shotNoiseRadius > 0f) Weapon.MakeNoise(transform.position, _data.shotNoiseRadius);
         }
 
+        /// <summary>Se tourne vers la direction la plus dégagée (8 directions testées), pour regarder la salle.</summary>
+        private void FaceOpenSpace()
+        {
+            Vector3 eye = transform.position + Vector3.up * 1.5f;
+            float best = -1f;
+            Vector3 bestDir = transform.forward;
+            for (int i = 0; i < 8; i++)
+            {
+                Vector3 dir = Quaternion.Euler(0f, i * 45f, 0f) * Vector3.forward;
+                float d = Physics.Raycast(eye, dir, out RaycastHit hit, 50f, ~0, QueryTriggerInteraction.Ignore) ? hit.distance : 50f;
+                if (d > best) { best = d; bestDir = dir; }
+            }
+            transform.rotation = Quaternion.LookRotation(bestDir);
+        }
+        
         private void FacePlayer()
         {
             Vector3 d = _player.position - transform.position;

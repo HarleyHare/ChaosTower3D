@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f2ccffd5757564c8da16f47abb35bd, type: 3}
   m_Name: WD_EP3_Knife
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Weapons.WeaponData
-  displayName: Lightsaber
+  displayName: Saber
   baseDamage: 25
   damageAtMaxRange: 0.5
   damageVariance: 0.1
@@ -21,14 +21,14 @@ MonoBehaviour:
   range: 1.5
   ammoPerShot: 0
   noiseRadius: 0
-  fireSound: {fileID: 8300000, guid: 8612432ca75d49a591ff48dbfb187da3, type: 3}
+  fireSound: {fileID: 8300000, guid: 9aeb9f1a9084ce247943711bc46fbfb3, type: 3}
   emptySound: {fileID: 0}
   equipSound: {fileID: 8300000, guid: b81b6f66f21446168986ca0f74e79e6e, type: 3}
   impactSounds:
   - {fileID: 8300000, guid: 41e8de8add6e4bb8b51deeaebe6ad251, type: 3}
   viewSprites:
-  - {fileID: -944014540, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: 492602033, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: -689439429, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
-  - {fileID: -950782362, guid: 4e89907582789354dbdf5594083d9e7c, type: 3}
+  - {fileID: -2028645782, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: 219429318, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: -366419892, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
+  - {fileID: 2072738989, guid: 379d5f751dd2a564b9dd5cc058b0fc58, type: 3}
   hudIcon: {fileID: 0}

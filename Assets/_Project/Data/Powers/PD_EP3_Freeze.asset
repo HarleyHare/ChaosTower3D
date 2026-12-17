@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 350284cb6ebd3a54caba0b89259be015, type: 3}
   m_Name: PD_EP3_Freeze
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Powers.PowerData
-  displayName: Gel
-  icon: {fileID: 0}
+  displayName: Force
+  icon: {fileID: 21300000, guid: 70f502a649a3a1c41a814a650e7b8d8e, type: 3}
   maxCharges: 5
   rechargeTime: 60
   range: 10

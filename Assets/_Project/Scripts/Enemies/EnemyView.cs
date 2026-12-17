@@ -90,7 +90,7 @@ namespace ChaosTower.Enemies
             toCam.y = 0f;
             if (toCam.sqrMagnitude < 0.0001f) return 0;
             float angle = Vector3.SignedAngle(_body.forward, toCam, Vector3.up);
-            return ((Mathf.RoundToInt(angle / 45f) % Directions) + Directions) % Directions;
+            return ((Mathf.RoundToInt(-angle / 45f) % Directions) + Directions) % Directions;
         }
 
         private Sprite Frame(int index)

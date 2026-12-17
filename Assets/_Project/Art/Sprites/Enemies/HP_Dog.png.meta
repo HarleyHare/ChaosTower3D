@@ -131,8 +131,8 @@ TextureImporter:
       name: HP_Dog_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 320
+        x: 1
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -153,8 +153,8 @@ TextureImporter:
       name: HP_Dog_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 320
+        x: 66
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -175,8 +175,8 @@ TextureImporter:
       name: HP_Dog_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 320
+        x: 131
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -197,8 +197,8 @@ TextureImporter:
       name: HP_Dog_3
       rect:
         serializedVersion: 2
-        x: 192
-        y: 320
+        x: 196
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -219,8 +219,8 @@ TextureImporter:
       name: HP_Dog_4
       rect:
         serializedVersion: 2
-        x: 256
-        y: 320
+        x: 261
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -241,8 +241,8 @@ TextureImporter:
       name: HP_Dog_5
       rect:
         serializedVersion: 2
-        x: 320
-        y: 320
+        x: 326
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -263,8 +263,8 @@ TextureImporter:
       name: HP_Dog_6
       rect:
         serializedVersion: 2
-        x: 384
-        y: 320
+        x: 391
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -285,8 +285,8 @@ TextureImporter:
       name: HP_Dog_7
       rect:
         serializedVersion: 2
-        x: 448
-        y: 320
+        x: 456
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -307,8 +307,8 @@ TextureImporter:
       name: HP_Dog_8
       rect:
         serializedVersion: 2
-        x: 0
-        y: 256
+        x: 1
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -329,8 +329,8 @@ TextureImporter:
       name: HP_Dog_9
       rect:
         serializedVersion: 2
-        x: 64
-        y: 256
+        x: 66
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -351,8 +351,8 @@ TextureImporter:
       name: HP_Dog_10
       rect:
         serializedVersion: 2
-        x: 128
-        y: 256
+        x: 131
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -373,8 +373,8 @@ TextureImporter:
       name: HP_Dog_11
       rect:
         serializedVersion: 2
-        x: 192
-        y: 256
+        x: 196
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -395,8 +395,8 @@ TextureImporter:
       name: HP_Dog_12
       rect:
         serializedVersion: 2
-        x: 256
-        y: 256
+        x: 261
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -417,8 +417,8 @@ TextureImporter:
       name: HP_Dog_13
       rect:
         serializedVersion: 2
-        x: 320
-        y: 256
+        x: 326
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -439,8 +439,8 @@ TextureImporter:
       name: HP_Dog_14
       rect:
         serializedVersion: 2
-        x: 384
-        y: 256
+        x: 391
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -461,8 +461,8 @@ TextureImporter:
       name: HP_Dog_15
       rect:
         serializedVersion: 2
-        x: 448
-        y: 256
+        x: 456
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -483,8 +483,8 @@ TextureImporter:
       name: HP_Dog_16
       rect:
         serializedVersion: 2
-        x: 0
-        y: 192
+        x: 1
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -505,8 +505,8 @@ TextureImporter:
       name: HP_Dog_17
       rect:
         serializedVersion: 2
-        x: 64
-        y: 192
+        x: 66
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -527,8 +527,8 @@ TextureImporter:
       name: HP_Dog_18
       rect:
         serializedVersion: 2
-        x: 128
-        y: 192
+        x: 131
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -549,8 +549,8 @@ TextureImporter:
       name: HP_Dog_19
       rect:
         serializedVersion: 2
-        x: 192
-        y: 192
+        x: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -571,8 +571,8 @@ TextureImporter:
       name: HP_Dog_20
       rect:
         serializedVersion: 2
-        x: 256
-        y: 192
+        x: 261
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -593,8 +593,8 @@ TextureImporter:
       name: HP_Dog_21
       rect:
         serializedVersion: 2
-        x: 320
-        y: 192
+        x: 326
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -615,8 +615,8 @@ TextureImporter:
       name: HP_Dog_22
       rect:
         serializedVersion: 2
-        x: 384
-        y: 192
+        x: 391
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -637,8 +637,8 @@ TextureImporter:
       name: HP_Dog_23
       rect:
         serializedVersion: 2
-        x: 448
-        y: 192
+        x: 456
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -659,8 +659,8 @@ TextureImporter:
       name: HP_Dog_24
       rect:
         serializedVersion: 2
-        x: 0
-        y: 128
+        x: 1
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -681,8 +681,8 @@ TextureImporter:
       name: HP_Dog_25
       rect:
         serializedVersion: 2
-        x: 64
-        y: 128
+        x: 66
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -703,8 +703,8 @@ TextureImporter:
       name: HP_Dog_26
       rect:
         serializedVersion: 2
-        x: 128
-        y: 128
+        x: 131
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -725,8 +725,8 @@ TextureImporter:
       name: HP_Dog_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 128
+        x: 196
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -747,8 +747,8 @@ TextureImporter:
       name: HP_Dog_28
       rect:
         serializedVersion: 2
-        x: 256
-        y: 128
+        x: 261
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -769,8 +769,8 @@ TextureImporter:
       name: HP_Dog_29
       rect:
         serializedVersion: 2
-        x: 320
-        y: 128
+        x: 326
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -791,8 +791,8 @@ TextureImporter:
       name: HP_Dog_30
       rect:
         serializedVersion: 2
-        x: 384
-        y: 128
+        x: 391
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -813,8 +813,8 @@ TextureImporter:
       name: HP_Dog_31
       rect:
         serializedVersion: 2
-        x: 448
-        y: 128
+        x: 456
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -835,8 +835,8 @@ TextureImporter:
       name: HP_Dog_32
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
+        x: 1
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -857,8 +857,8 @@ TextureImporter:
       name: HP_Dog_33
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
+        x: 66
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -879,8 +879,8 @@ TextureImporter:
       name: HP_Dog_34
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
+        x: 131
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -901,8 +901,8 @@ TextureImporter:
       name: HP_Dog_35
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
+        x: 196
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -923,8 +923,8 @@ TextureImporter:
       name: HP_Dog_36
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
+        x: 261
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -945,8 +945,8 @@ TextureImporter:
       name: HP_Dog_37
       rect:
         serializedVersion: 2
-        x: 128
-        y: 0
+        x: 326
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -967,8 +967,8 @@ TextureImporter:
       name: HP_Dog_38
       rect:
         serializedVersion: 2
-        x: 192
-        y: 0
+        x: 391
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -981,6 +981,204 @@ TextureImporter:
       bones: []
       spriteID: d83d0afac85a4374489cb8dd4271d3ae
       internalID: -306974715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_39
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 131
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31fee1a2dc0b7464b8083c498c029378
+      internalID: -686902547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 66
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a61f6a1d2e8538242bbd738dd7377804
+      internalID: -2076438793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_41
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 66
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5e1421f3dac7040bc68b189dac1b9c
+      internalID: 752240280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_42
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 66
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d57ee88a1c2ee34da0fb7006f44317d
+      internalID: 1876429299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_43
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 66
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53977960b58171e4e93023f8c3908e39
+      internalID: 644674544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_44
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 66
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddbfb97978ec0c64a87e908adcd83b3f
+      internalID: 496258929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_45
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37e8f6529132ef34ea1bca70bb53a661
+      internalID: 435696579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_46
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee08346ce07965e42a9078f32c76c91d
+      internalID: -1869224176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Dog_47
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e5fef5a6aab2ff42a371078f8b44a52
+      internalID: 1192996659
       vertices: []
       indices: 
       edges: []
@@ -999,7 +1197,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":6.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       HP_Dog_0: 9031662723344366558
       HP_Dog_1: -1402173193
@@ -1034,7 +1232,16 @@ TextureImporter:
       HP_Dog_36: 703318598
       HP_Dog_37: 1162253482
       HP_Dog_38: -306974715
+      HP_Dog_39: -686902547
       HP_Dog_4: -1312088817
+      HP_Dog_40: -2076438793
+      HP_Dog_41: 752240280
+      HP_Dog_42: 1876429299
+      HP_Dog_43: 644674544
+      HP_Dog_44: 496258929
+      HP_Dog_45: 435696579
+      HP_Dog_46: -1869224176
+      HP_Dog_47: 1192996659
       HP_Dog_5: -784388750
       HP_Dog_6: -621128807
       HP_Dog_7: -81287096

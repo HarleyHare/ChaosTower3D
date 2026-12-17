@@ -131,8 +131,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 320
+        x: 1
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -154,7 +154,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 320
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -175,8 +175,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_2
       rect:
         serializedVersion: 2
-        x: 130
-        y: 320
+        x: 131
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -197,8 +197,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_3
       rect:
         serializedVersion: 2
-        x: 194
-        y: 320
+        x: 196
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -219,8 +219,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_4
       rect:
         serializedVersion: 2
-        x: 258
-        y: 320
+        x: 261
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -241,8 +241,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_5
       rect:
         serializedVersion: 2
-        x: 322
-        y: 320
+        x: 326
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -263,8 +263,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_6
       rect:
         serializedVersion: 2
-        x: 386
-        y: 320
+        x: 391
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -285,8 +285,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_7
       rect:
         serializedVersion: 2
-        x: 450
-        y: 320
+        x: 456
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -307,8 +307,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_8
       rect:
         serializedVersion: 2
-        x: 2
-        y: 256
+        x: 1
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -330,7 +330,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 256
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -351,8 +351,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_10
       rect:
         serializedVersion: 2
-        x: 130
-        y: 256
+        x: 131
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -373,8 +373,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_11
       rect:
         serializedVersion: 2
-        x: 194
-        y: 256
+        x: 196
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -395,8 +395,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_12
       rect:
         serializedVersion: 2
-        x: 258
-        y: 256
+        x: 261
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -417,8 +417,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_13
       rect:
         serializedVersion: 2
-        x: 322
-        y: 256
+        x: 326
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -439,8 +439,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_14
       rect:
         serializedVersion: 2
-        x: 386
-        y: 256
+        x: 391
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -461,8 +461,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_15
       rect:
         serializedVersion: 2
-        x: 450
-        y: 256
+        x: 456
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -483,8 +483,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_16
       rect:
         serializedVersion: 2
-        x: 2
-        y: 192
+        x: 1
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -506,7 +506,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 192
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -527,8 +527,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_18
       rect:
         serializedVersion: 2
-        x: 130
-        y: 192
+        x: 131
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -549,8 +549,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_19
       rect:
         serializedVersion: 2
-        x: 194
-        y: 192
+        x: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -571,8 +571,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_20
       rect:
         serializedVersion: 2
-        x: 258
-        y: 192
+        x: 261
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -593,8 +593,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_21
       rect:
         serializedVersion: 2
-        x: 322
-        y: 192
+        x: 326
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -615,8 +615,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_22
       rect:
         serializedVersion: 2
-        x: 386
-        y: 192
+        x: 391
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -637,8 +637,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_23
       rect:
         serializedVersion: 2
-        x: 450
-        y: 192
+        x: 456
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -659,8 +659,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_24
       rect:
         serializedVersion: 2
-        x: 2
-        y: 128
+        x: 1
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -682,7 +682,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 128
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -703,8 +703,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_26
       rect:
         serializedVersion: 2
-        x: 130
-        y: 128
+        x: 131
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -725,8 +725,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_27
       rect:
         serializedVersion: 2
-        x: 194
-        y: 128
+        x: 196
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -747,8 +747,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_28
       rect:
         serializedVersion: 2
-        x: 258
-        y: 128
+        x: 261
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -769,8 +769,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_29
       rect:
         serializedVersion: 2
-        x: 322
-        y: 128
+        x: 326
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -791,8 +791,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_30
       rect:
         serializedVersion: 2
-        x: 386
-        y: 128
+        x: 391
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -813,8 +813,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_31
       rect:
         serializedVersion: 2
-        x: 450
-        y: 128
+        x: 456
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -835,8 +835,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_32
       rect:
         serializedVersion: 2
-        x: 2
-        y: 64
+        x: 1
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -858,7 +858,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 64
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -879,8 +879,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_34
       rect:
         serializedVersion: 2
-        x: 130
-        y: 64
+        x: 131
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -901,8 +901,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_35
       rect:
         serializedVersion: 2
-        x: 194
-        y: 64
+        x: 196
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -923,8 +923,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_36
       rect:
         serializedVersion: 2
-        x: 258
-        y: 64
+        x: 261
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -945,8 +945,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_37
       rect:
         serializedVersion: 2
-        x: 322
-        y: 64
+        x: 326
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -967,8 +967,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_38
       rect:
         serializedVersion: 2
-        x: 386
-        y: 64
+        x: 391
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -989,8 +989,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_39
       rect:
         serializedVersion: 2
-        x: 450
-        y: 64
+        x: 456
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -1011,8 +1011,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_40
       rect:
         serializedVersion: 2
-        x: 2
-        y: 0
+        x: 1
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1034,7 +1034,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 0
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1055,8 +1055,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_42
       rect:
         serializedVersion: 2
-        x: 130
-        y: 0
+        x: 131
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1077,8 +1077,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_43
       rect:
         serializedVersion: 2
-        x: 194
-        y: 0
+        x: 196
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1099,8 +1099,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_44
       rect:
         serializedVersion: 2
-        x: 258
-        y: 0
+        x: 261
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1121,8 +1121,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_45
       rect:
         serializedVersion: 2
-        x: 322
-        y: 0
+        x: 1
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1143,8 +1143,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_46
       rect:
         serializedVersion: 2
-        x: 386
-        y: 0
+        x: 66
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1165,8 +1165,8 @@ TextureImporter:
       name: Wolfenstein_Guard_Dog_47
       rect:
         serializedVersion: 2
-        x: 450
-        y: 0
+        x: 131
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1197,7 +1197,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":2.0,"y":5.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":true,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Wolfenstein_Guard_Dog_0: 4570650556524879579
       Wolfenstein_Guard_Dog_1: 918337291

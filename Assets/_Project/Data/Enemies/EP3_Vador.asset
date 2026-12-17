@@ -26,10 +26,11 @@ MonoBehaviour:
   shotNoiseRadius: 15
   ammoDropPrefab: {fileID: 0}
   dropChance: 0
-  alertSound: {fileID: 0}
-  attackSound: {fileID: 0}
+  alertSound: {fileID: 8300000, guid: 81501a81fe12f4b4eb5ea0692a4e6e9e, type: 3}
+  attackSound: {fileID: 8300000, guid: fdaeac32812ad0b45aae29d4eaac0bfd, type: 3}
   hurtSounds: []
-  deathSounds: []
+  deathSounds:
+  - {fileID: 8300000, guid: f56424395954ed349b2618495d067ba3, type: 3}
   frames:
   - {fileID: -3704248378223874578, guid: 72ec98f542b6ae2428578a21ccd30a2d, type: 3}
   - {fileID: 203694075, guid: 72ec98f542b6ae2428578a21ccd30a2d, type: 3}
