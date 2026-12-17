@@ -258,7 +258,7 @@ MonoBehaviour:
     kind: 8
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
+    - {fileID: 2100000, guid: b33e24af5197d3e4f9f4096145c96662, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -770,7 +770,7 @@ MonoBehaviour:
     kind: 7
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
+    - {fileID: 2100000, guid: b33e24af5197d3e4f9f4096145c96662, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1

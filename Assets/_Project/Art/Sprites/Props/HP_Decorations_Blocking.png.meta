@@ -47,11 +47,11 @@ TextureImporter:
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
-  spriteExtrude: 0
+  spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 30
+  spritePixelsToUnits: 21.33
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -119,7 +119,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1
-        y: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -141,7 +141,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -152,8 +152,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cb3a5ea9336653f4dafb440b4c6d1991
-      internalID: -1359027518
+      spriteID: b28b48ceca35d784ca279057d66bd585
+      internalID: -709798302
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 131
-        y: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -174,8 +174,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d88b7dfe26a5d164aaf8bc9862096369
-      internalID: -777300601
+      spriteID: 3dc1a082735df90418fdce9e0df580ce
+      internalID: -334898467
       vertices: []
       indices: 
       edges: []
@@ -184,8 +184,8 @@ TextureImporter:
       name: HP_Decorations_Blocking_3
       rect:
         serializedVersion: 2
-        x: 196
-        y: 196
+        x: 197
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -196,8 +196,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8add62f0f7f8e65438291d9c40941d02
-      internalID: -2113570580
+      spriteID: f48d314bc1f851640827b0fea1596c9f
+      internalID: -873782419
       vertices: []
       indices: 
       edges: []
@@ -207,7 +207,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1
-        y: 131
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -218,8 +218,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 72f8f837d0308414c83c16c1786d364c
-      internalID: 551070541
+      spriteID: 79f4a8f21d4c7f7419e94360e8aede6b
+      internalID: -347115831
       vertices: []
       indices: 
       edges: []
@@ -229,7 +229,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 66
-        y: 131
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -240,8 +240,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 81e924f501803d34c87a85c13cfe5088
-      internalID: 1147300215
+      spriteID: 1458022e2eaed8c499cf8fd88f545a9a
+      internalID: -1923199542
       vertices: []
       indices: 
       edges: []
@@ -251,6 +251,50 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 131
+        y: 196
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e433ebe1d582bd443bc33cc0c2058d20
+      internalID: 1531222464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Decorations_Blocking_7
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 196
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cce1a31cbdd70545937795b20261d66
+      internalID: -87636254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Decorations_Blocking_8
+      rect:
+        serializedVersion: 2
+        x: 1
         y: 131
         width: 64
         height: 64
@@ -262,14 +306,58 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 77a3f5fe4b8b6434b981d46fd06fcb3b
-      internalID: 1362232069
+      spriteID: ade7189ee58f1604a9a6ccc97b71594d
+      internalID: 24651833
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_7
+      name: HP_Decorations_Blocking_9
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 131
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 828109b575024034eb1ead86256b0389
+      internalID: -580744741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Decorations_Blocking_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 64
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af39033317862c24bb36f672eb1b5cc8
+      internalID: 184460690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_Decorations_Blocking_11
       rect:
         serializedVersion: 2
         x: 196
@@ -284,17 +372,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 542a41f570939d34fbbb243632682811
-      internalID: 57798046
+      spriteID: 9fd37cef71f517f478d978fe8eb7176c
+      internalID: -788808767
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_8
+      name: HP_Decorations_Blocking_12
       rect:
         serializedVersion: 2
-        x: 1
+        x: 2
         y: 66
         width: 64
         height: 64
@@ -306,14 +394,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 81228ea74ce564840bad09d31cdb5ccf
-      internalID: 1281706125
+      spriteID: 28cadace6ebd83e41aa0aeca95d3255c
+      internalID: 1077720784
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_9
+      name: HP_Decorations_Blocking_13
       rect:
         serializedVersion: 2
         x: 66
@@ -328,14 +416,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ed7f3fa4b89c1c74c8e60e27853b29ca
-      internalID: -751588615
+      spriteID: 746b09dbd81308543b136abe995abdbc
+      internalID: -772280240
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_10
+      name: HP_Decorations_Blocking_14
       rect:
         serializedVersion: 2
         x: 131
@@ -350,18 +438,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 83a590bda76766c4ca286ce8b652e6e3
-      internalID: -89642251
+      spriteID: c3ace1f5a16bdcb4fa8aa9093fbdc18b
+      internalID: -634061170
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_11
+      name: HP_Decorations_Blocking_15
       rect:
         serializedVersion: 2
         x: 196
-        y: 66
+        y: 67
         width: 64
         height: 64
       alignment: 7
@@ -372,17 +460,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9ae9f26937d5bdc4e9ed65d56e644ab3
-      internalID: 1484683030
+      spriteID: 8759652a99610cf4fb764a6d4ffb95d1
+      internalID: -819429890
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_12
+      name: HP_Decorations_Blocking_16
       rect:
         serializedVersion: 2
-        x: 1
+        x: 2
         y: 1
         width: 64
         height: 64
@@ -394,14 +482,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0ab5fb86f8bf1a8408de4b883d598ccd
-      internalID: -395469868
+      spriteID: d639a6250f9eb8e47aa8c877eba93bc6
+      internalID: 897185828
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: HP_Decorations_Blocking_13
+      name: HP_Decorations_Blocking_17
       rect:
         serializedVersion: 2
         x: 66
@@ -416,8 +504,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3f8d6627671f2b646a794188a166cd14
-      internalID: -1795061739
+      spriteID: c847151ae3442e445a26a90086dbac41
+      internalID: -1454894469
       vertices: []
       indices: 
       edges: []
@@ -426,7 +514,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e833dfb76e1a584468bc1e2f9410f08d
+    spriteID: 9cb6aea48d83e624993d979a6ad158d7
     internalID: 0
     vertices: []
     indices: 
@@ -436,22 +524,26 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       HP_Decorations_Blocking_0: -1015737939603185880
-      HP_Decorations_Blocking_1: -1359027518
-      HP_Decorations_Blocking_10: -89642251
-      HP_Decorations_Blocking_11: 1484683030
-      HP_Decorations_Blocking_12: -395469868
-      HP_Decorations_Blocking_13: -1795061739
-      HP_Decorations_Blocking_2: -777300601
-      HP_Decorations_Blocking_3: -2113570580
-      HP_Decorations_Blocking_4: 551070541
-      HP_Decorations_Blocking_5: 1147300215
-      HP_Decorations_Blocking_6: 1362232069
-      HP_Decorations_Blocking_7: 57798046
-      HP_Decorations_Blocking_8: 1281706125
-      HP_Decorations_Blocking_9: -751588615
+      HP_Decorations_Blocking_1: -709798302
+      HP_Decorations_Blocking_10: 184460690
+      HP_Decorations_Blocking_11: -788808767
+      HP_Decorations_Blocking_12: 1077720784
+      HP_Decorations_Blocking_13: -772280240
+      HP_Decorations_Blocking_14: -634061170
+      HP_Decorations_Blocking_15: -819429890
+      HP_Decorations_Blocking_16: 897185828
+      HP_Decorations_Blocking_17: -1454894469
+      HP_Decorations_Blocking_2: -334898467
+      HP_Decorations_Blocking_3: -873782419
+      HP_Decorations_Blocking_4: -347115831
+      HP_Decorations_Blocking_5: -1923199542
+      HP_Decorations_Blocking_6: 1531222464
+      HP_Decorations_Blocking_7: -87636254
+      HP_Decorations_Blocking_8: 24651833
+      HP_Decorations_Blocking_9: -580744741
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

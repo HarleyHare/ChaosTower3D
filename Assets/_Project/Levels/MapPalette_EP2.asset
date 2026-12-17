@@ -13,14 +13,13 @@ MonoBehaviour:
   m_Name: MapPalette_EP2
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Level.MapPalette
   entries:
-  - label: Pierre
+  - label: Sol
     color:
       serializedVersion: 2
-      rgba: 4279703319
-    kind: 0
+      rgba: 4294967295
+    kind: 1
     prefab: {fileID: 0}
-    materials:
-    - {fileID: 2100000, guid: c50324d26ad59594cba7a0d7c6586a70, type: 2}
+    materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -64,18 +63,18 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 746f9d6590bc4cd48a69bb27bb4369a0, type: 2}
+    - {fileID: 2100000, guid: 06df474c328fede46abac81bda0541b9, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
-  - label: Bois + tableau sorcier
+  - label: Bois + tableau sorcier orange
     color:
       serializedVersion: 2
       rgba: 4279136645
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 23beb6aa0c028464780413020f093edd, type: 2}
+    - {fileID: 2100000, guid: b9f6c0f86d033ba4ea56382a9fcf29ff, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -86,18 +85,7 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 16f65bcbc37ea4f4b8403aeeacf84d3c, type: 2}
-    sprite: {fileID: 0}
-    spriteHeight: 0
-    keyColor: 1
-  - label: Bois + tableau serpent
-    color:
-      serializedVersion: 2
-      rgba: 4279382385
-    kind: 0
-    prefab: {fileID: 0}
-    materials:
-    - {fileID: 2100000, guid: 02d8ade5e7203ba4e947a8a26bd86d52, type: 2}
+    - {fileID: 2100000, guid: 1eff4050d370e1d4386f7b0f76327507, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -108,18 +96,18 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 1c5980bf67cec204aae3eb1d9d3e7510, type: 2}
+    - {fileID: 2100000, guid: 1eff4050d370e1d4386f7b0f76327507, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
-  - label: Griffon
+  - label: Pierre
     color:
       serializedVersion: 2
-      rgba: 4280686091
+      rgba: 4279703319
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 6d16f7e28d206424c97a6c4b8a7bd793, type: 2}
+    - {fileID: 2100000, guid: c50324d26ad59594cba7a0d7c6586a70, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -134,6 +122,17 @@ MonoBehaviour:
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
+  - label: Griffon
+    color:
+      serializedVersion: 2
+      rgba: 4280686091
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 6d16f7e28d206424c97a6c4b8a7bd793, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
   - label: Mur pierre avec mousse + cellule squelette
     color:
       serializedVersion: 2
@@ -141,18 +140,18 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: b33e24af5197d3e4f9f4096145c96662, type: 2}
+    - {fileID: 2100000, guid: 162289368856384479591a46a62505d3, type: 2}
     sprite: {fileID: 1415382383, guid: 9f17acee82d877b4a8298b62cc815020, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: "Mur pierre + tableau m\xE9chant"
+  - label: Pierre + tableau lord
     color:
       serializedVersion: 2
-      rgba: 4283704599
+      rgba: 4282067230
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 0}
+    - {fileID: 2100000, guid: b76aa9e96e1f3e24b82e850590de9d15, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -174,33 +173,33 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 1eff4050d370e1d4386f7b0f76327507, type: 2}
+    - {fileID: 2100000, guid: 1c5980bf67cec204aae3eb1d9d3e7510, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
   - label: Pierre + tableau seigneur
     color:
       serializedVersion: 2
-      rgba: 4282067230
+      rgba: 4283704599
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: b76aa9e96e1f3e24b82e850590de9d15, type: 2}
+    - {fileID: 2100000, guid: 3b607b432eb22fd4b8058ff2973708a7, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: "Pierre + tableau sorci\xE8re"
+    color:
+      serializedVersion: 2
+      rgba: 4284689687
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 02d8ade5e7203ba4e947a8a26bd86d52, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
   - label: Pierre + panneau Attention
-    color:
-      serializedVersion: 2
-      rgba: 4282793791
-    kind: 0
-    prefab: {fileID: 0}
-    materials:
-    - {fileID: 2100000, guid: bf959c1a3163b834198be1c477aa7398, type: 2}
-    sprite: {fileID: 0}
-    spriteHeight: 0
-    keyColor: 1
-  - label: Panneau Attention
     color:
       serializedVersion: 2
       rgba: 4285093191
@@ -208,16 +207,6 @@ MonoBehaviour:
     prefab: {fileID: 0}
     materials:
     - {fileID: 2100000, guid: bf959c1a3163b834198be1c477aa7398, type: 2}
-    sprite: {fileID: 0}
-    spriteHeight: 0
-    keyColor: 1
-  - label: Sol
-    color:
-      serializedVersion: 2
-      rgba: 4294967295
-    kind: 1
-    prefab: {fileID: 0}
-    materials: []
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -242,24 +231,14 @@ MonoBehaviour:
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
-  - label: "D\xE9part"
-    color:
-      serializedVersion: 2
-      rgba: 4279511644
-    kind: 6
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 0}
-    spriteHeight: 0
-    keyColor: 1
-  - label: Sortie Wolfenstein
+  - label: Tableau chateau
     color:
       serializedVersion: 2
       rgba: 4281028774
-    kind: 7
+    kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
+    - {fileID: 2100000, guid: b33e24af5197d3e4f9f4096145c96662, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -269,7 +248,19 @@ MonoBehaviour:
       rgba: 4282611176
     kind: 8
     prefab: {fileID: 0}
-    materials: []
+    materials:
+    - {fileID: 2100000, guid: 5b4bf36964ee98843bb91c35bb29bc43, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Sortie
+    color:
+      serializedVersion: 2
+      rgba: 4282611141
+    kind: 7
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 5b4bf36964ee98843bb91c35bb29bc43, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -423,14 +414,14 @@ MonoBehaviour:
     sprite: {fileID: -1562378089, guid: 537127bac24b834438e325f642eb020e, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Table ronde
+  - label: Table avec potions
     color:
       serializedVersion: 2
       rgba: 4281348328
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 26076200, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
+    sprite: {fileID: -347115831, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Table avec chaises
@@ -440,7 +431,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -1359027518, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -709798302, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: "Table napp\xE9e avec chaises"
@@ -470,7 +461,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -2113570580, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -873782419, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Pilier
@@ -493,24 +484,24 @@ MonoBehaviour:
     sprite: {fileID: 1669932950, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Plante en pot (arbre)
+  - label: Plante en pot
     color:
       serializedVersion: 2
       rgba: 4286085360
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1147300215, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -1923199542, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: "Plante s\xE9ch\xE9e (vase bleu)"
+  - label: Plante
     color:
       serializedVersion: 2
       rgba: 4283716844
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1732638428, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
+    sprite: {fileID: -87636254, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Lavabo
@@ -530,7 +521,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1281706125, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: 24651833, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Armure2
@@ -540,7 +531,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -751588615, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -580744741, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Cage vide
@@ -550,7 +541,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1237982, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
+    sprite: {fileID: -634061170, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Cage avec squelette
@@ -560,7 +551,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1361715654, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
+    sprite: {fileID: -819429890, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Petite cage vide
@@ -570,7 +561,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1484683030, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -788808767, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Petite cage
@@ -580,7 +571,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -89642251, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: 184460690, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Lit
@@ -590,7 +581,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -1795061739, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: 1077720784, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Fauteuil
@@ -600,7 +591,7 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -395469868, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: -772280240, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Tonneau en bois
@@ -623,24 +614,14 @@ MonoBehaviour:
     sprite: {fileID: 1370649475, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Puits vide
+  - label: Puits avec potion
     color:
       serializedVersion: 2
-      rgba: 4279111295
+      rgba: 4290318481
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -472930031, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
-    spriteHeight: 0
-    keyColor: 1
-  - label: Drapeau
-    color:
-      serializedVersion: 2
-      rgba: 4278979693
-    kind: 12
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1438632997, guid: 994b4bb7a0b43e140b50358429d52c01, type: 3}
+    sprite: {fileID: 897185828, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: "Po\xEAle"
@@ -703,16 +684,6 @@ MonoBehaviour:
     sprite: {fileID: -739084635, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Ustensiles suspendus
-    color:
-      serializedVersion: 2
-      rgba: 4292668038
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: 1542945105, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
   - label: "Tas de cr\xE2nes"
     color:
       serializedVersion: 2
@@ -743,14 +714,14 @@ MonoBehaviour:
     sprite: {fileID: -1972434358, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Flaque de sang
+  - label: Flaque de potion
     color:
       serializedVersion: 2
-      rgba: 4289775139
-    kind: 13
+      rgba: 4293960139
+    kind: 11
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: -476565665, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
+    sprite: {fileID: -2011492819, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Casseroles suspendues
@@ -763,16 +734,6 @@ MonoBehaviour:
     sprite: {fileID: 1542945105, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Lianes
-    color:
-      serializedVersion: 2
-      rgba: 4281744651
-    kind: 13
-    prefab: {fileID: 0}
-    materials: []
-    sprite: {fileID: -645810501, guid: 7d7c2615a3286bd488ede58bf40f5546, type: 3}
-    spriteHeight: 0
-    keyColor: 1
   - label: "Biblioth\xE8que"
     color:
       serializedVersion: 2
@@ -780,7 +741,50 @@ MonoBehaviour:
     kind: 0
     prefab: {fileID: 0}
     materials:
-    - {fileID: 2100000, guid: 63a07fc1cc3616b4391abc6e9437dedd, type: 2}
+    - {fileID: 2100000, guid: cf451613c8597c547ae8b3fda6b7415f, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Balais
+    color:
+      serializedVersion: 2
+      rgba: 4282058825
+    kind: 12
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1454894469, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Vitrail
+    color:
+      serializedVersion: 2
+      rgba: 4285954413
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: 41e31848a2203d441abb66b208b135df, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Pierre + lanterne
+    color:
+      serializedVersion: 2
+      rgba: 4280756782
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: b33649d4fd35ad64b99cad498cb70ea0, type: 2}
+    sprite: {fileID: 0}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Pierre + carte
+    color:
+      serializedVersion: 2
+      rgba: 4281348919
+    kind: 0
+    prefab: {fileID: 0}
+    materials:
+    - {fileID: 2100000, guid: d74fe9c67f79e7548bbf1c1310014446, type: 2}
     sprite: {fileID: 0}
     spriteHeight: 0
     keyColor: 1
@@ -791,16 +795,76 @@ MonoBehaviour:
     kind: 12
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 1362232069, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: 1531222464, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
     spriteHeight: 0
     keyColor: 1
-  - label: Balais
+  - label: Chandelier
     color:
       serializedVersion: 2
-      rgba: 4282058825
-    kind: 12
+      rgba: 4293973684
+    kind: 13
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 57798046, guid: 1d71c2f16baf47a4fb01ad682d570dba, type: 3}
+    sprite: {fileID: 568565339, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: Lanterne
+    color:
+      serializedVersion: 2
+      rgba: 4292210868
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 4686107447354660220, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: 'Toile 1 '
+    color:
+      serializedVersion: 2
+      rgba: 4290427578
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 142359272, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: 'Toile 2 '
+    color:
+      serializedVersion: 2
+      rgba: 4288519581
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 654578093, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: 'Toile 3 '
+    color:
+      serializedVersion: 2
+      rgba: 4286611584
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 53211010, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: 'Crochets 1 '
+    color:
+      serializedVersion: 2
+      rgba: 4282071888
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: 1670141965, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
+    spriteHeight: 0
+    keyColor: 1
+  - label: 'Crochets 2 '
+    color:
+      serializedVersion: 2
+      rgba: 4282073680
+    kind: 13
+    prefab: {fileID: 0}
+    materials: []
+    sprite: {fileID: -1366061071, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}
     spriteHeight: 0
     keyColor: 1
