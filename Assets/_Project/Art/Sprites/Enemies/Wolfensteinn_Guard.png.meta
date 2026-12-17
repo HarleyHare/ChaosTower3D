@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 20
+  spritePixelsToUnits: 21.33
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -111,6 +111,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -118,8 +131,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 384
+        x: 1
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -140,8 +153,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_1
       rect:
         serializedVersion: 2
-        x: 70
-        y: 384
+        x: 66
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -162,8 +175,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_2
       rect:
         serializedVersion: 2
-        x: 134
-        y: 384
+        x: 131
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -184,8 +197,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_3
       rect:
         serializedVersion: 2
-        x: 198
-        y: 384
+        x: 196
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -206,8 +219,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_4
       rect:
         serializedVersion: 2
-        x: 262
-        y: 384
+        x: 261
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -229,7 +242,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 326
-        y: 384
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -250,8 +263,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_6
       rect:
         serializedVersion: 2
-        x: 390
-        y: 384
+        x: 391
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -272,8 +285,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_7
       rect:
         serializedVersion: 2
-        x: 454
-        y: 384
+        x: 456
+        y: 391
         width: 64
         height: 64
       alignment: 7
@@ -294,8 +307,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_8
       rect:
         serializedVersion: 2
-        x: 6
-        y: 320
+        x: 1
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -316,8 +329,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_9
       rect:
         serializedVersion: 2
-        x: 70
-        y: 320
+        x: 66
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -338,8 +351,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_10
       rect:
         serializedVersion: 2
-        x: 134
-        y: 320
+        x: 131
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -360,8 +373,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_11
       rect:
         serializedVersion: 2
-        x: 198
-        y: 320
+        x: 196
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -382,8 +395,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_12
       rect:
         serializedVersion: 2
-        x: 262
-        y: 320
+        x: 261
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -405,7 +418,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 326
-        y: 320
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -426,8 +439,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_14
       rect:
         serializedVersion: 2
-        x: 390
-        y: 320
+        x: 391
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -448,8 +461,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_15
       rect:
         serializedVersion: 2
-        x: 454
-        y: 320
+        x: 456
+        y: 326
         width: 64
         height: 64
       alignment: 7
@@ -470,8 +483,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_16
       rect:
         serializedVersion: 2
-        x: 6
-        y: 256
+        x: 1
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -492,8 +505,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_17
       rect:
         serializedVersion: 2
-        x: 70
-        y: 256
+        x: 66
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -514,8 +527,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_18
       rect:
         serializedVersion: 2
-        x: 134
-        y: 256
+        x: 131
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -536,8 +549,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_19
       rect:
         serializedVersion: 2
-        x: 198
-        y: 256
+        x: 196
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -558,8 +571,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_20
       rect:
         serializedVersion: 2
-        x: 262
-        y: 256
+        x: 261
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -581,7 +594,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 326
-        y: 256
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -602,8 +615,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_22
       rect:
         serializedVersion: 2
-        x: 390
-        y: 256
+        x: 391
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -624,8 +637,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_23
       rect:
         serializedVersion: 2
-        x: 454
-        y: 256
+        x: 456
+        y: 261
         width: 64
         height: 64
       alignment: 7
@@ -646,8 +659,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_24
       rect:
         serializedVersion: 2
-        x: 6
-        y: 192
+        x: 1
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -668,8 +681,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_25
       rect:
         serializedVersion: 2
-        x: 70
-        y: 192
+        x: 66
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -690,8 +703,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_26
       rect:
         serializedVersion: 2
-        x: 134
-        y: 192
+        x: 131
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -712,8 +725,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_27
       rect:
         serializedVersion: 2
-        x: 198
-        y: 192
+        x: 196
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -734,8 +747,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_28
       rect:
         serializedVersion: 2
-        x: 262
-        y: 192
+        x: 261
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -757,7 +770,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 326
-        y: 192
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -778,8 +791,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_30
       rect:
         serializedVersion: 2
-        x: 390
-        y: 192
+        x: 391
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -800,8 +813,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_31
       rect:
         serializedVersion: 2
-        x: 454
-        y: 192
+        x: 456
+        y: 196
         width: 64
         height: 64
       alignment: 7
@@ -822,8 +835,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_32
       rect:
         serializedVersion: 2
-        x: 6
-        y: 128
+        x: 1
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -844,8 +857,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_33
       rect:
         serializedVersion: 2
-        x: 70
-        y: 128
+        x: 66
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -866,8 +879,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_34
       rect:
         serializedVersion: 2
-        x: 134
-        y: 128
+        x: 131
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -888,8 +901,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_35
       rect:
         serializedVersion: 2
-        x: 198
-        y: 128
+        x: 196
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -910,8 +923,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_36
       rect:
         serializedVersion: 2
-        x: 262
-        y: 128
+        x: 261
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -933,7 +946,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 326
-        y: 128
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -954,8 +967,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_38
       rect:
         serializedVersion: 2
-        x: 390
-        y: 128
+        x: 391
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -976,8 +989,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_39
       rect:
         serializedVersion: 2
-        x: 454
-        y: 128
+        x: 456
+        y: 131
         width: 64
         height: 64
       alignment: 7
@@ -998,8 +1011,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_40
       rect:
         serializedVersion: 2
-        x: 6
-        y: 64
+        x: 1
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1020,8 +1033,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_41
       rect:
         serializedVersion: 2
-        x: 70
-        y: 64
+        x: 66
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1042,8 +1055,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_42
       rect:
         serializedVersion: 2
-        x: 134
-        y: 64
+        x: 131
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1064,8 +1077,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_43
       rect:
         serializedVersion: 2
-        x: 198
-        y: 64
+        x: 196
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1086,8 +1099,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_44
       rect:
         serializedVersion: 2
-        x: 262
-        y: 64
+        x: 261
+        y: 66
         width: 64
         height: 64
       alignment: 7
@@ -1108,8 +1121,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_45
       rect:
         serializedVersion: 2
-        x: 326
-        y: 64
+        x: 1
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1130,8 +1143,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_46
       rect:
         serializedVersion: 2
-        x: 390
-        y: 64
+        x: 66
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1152,8 +1165,8 @@ TextureImporter:
       name: Wolfensteinn_Guard_47
       rect:
         serializedVersion: 2
-        x: 454
-        y: 64
+        x: 131
+        y: 1
         width: 64
         height: 64
       alignment: 7
@@ -1166,182 +1179,6 @@ TextureImporter:
       bones: []
       spriteID: fadb43f6707244b41b0c8115842b8d30
       internalID: -908576855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_48
-      rect:
-        serializedVersion: 2
-        x: 6
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: da6b669ba2da7924fb3ae3b75bc8ee8f
-      internalID: -1211339411
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_49
-      rect:
-        serializedVersion: 2
-        x: 70
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b5a97371db516004aac8e244ba17230c
-      internalID: -740577797
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_50
-      rect:
-        serializedVersion: 2
-        x: 134
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e89de72314da4d34084271b3d0dc8192
-      internalID: -157725694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_51
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8e8a926144224b34fb9086ad1392ce32
-      internalID: -991173898
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_52
-      rect:
-        serializedVersion: 2
-        x: 262
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 16f937eb6e59cbf45bc1618c2477b3fc
-      internalID: 1340488624
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_53
-      rect:
-        serializedVersion: 2
-        x: 326
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 98dca386a85b4484bb1bcf638a2859b4
-      internalID: 1392841344
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_54
-      rect:
-        serializedVersion: 2
-        x: 390
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6421439491fe1f84d8a5d8b133af70f3
-      internalID: -1782388643
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Wolfensteinn_Guard_55
-      rect:
-        serializedVersion: 2
-        x: 454
-        y: 0
-        width: 64
-        height: 64
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 329544bcd69d09349b11c9778a3a9d06
-      internalID: -74894857
       vertices: []
       indices: 
       edges: []
@@ -1360,7 +1197,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":6.0,"y":6.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":true,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Wolfensteinn_Guard_0: -8183429978097237299
       Wolfensteinn_Guard_1: -934931409
@@ -1405,15 +1242,7 @@ TextureImporter:
       Wolfensteinn_Guard_45: -2009634560
       Wolfensteinn_Guard_46: 396411549
       Wolfensteinn_Guard_47: -908576855
-      Wolfensteinn_Guard_48: -1211339411
-      Wolfensteinn_Guard_49: -740577797
       Wolfensteinn_Guard_5: -1794642175
-      Wolfensteinn_Guard_50: -157725694
-      Wolfensteinn_Guard_51: -991173898
-      Wolfensteinn_Guard_52: 1340488624
-      Wolfensteinn_Guard_53: 1392841344
-      Wolfensteinn_Guard_54: -1782388643
-      Wolfensteinn_Guard_55: -74894857
       Wolfensteinn_Guard_6: 1614404333
       Wolfensteinn_Guard_7: 2035961178
       Wolfensteinn_Guard_8: -1474095147
