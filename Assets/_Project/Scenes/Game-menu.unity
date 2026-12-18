@@ -4746,7 +4746,7 @@ MonoBehaviour:
   militaryBaseColor: {r: 0.28235295, g: 0.3372549, b: 0.15294118, a: 1}
   magicCastleColor: {r: 0.36862746, g: 0.19607845, b: 0.57254905, a: 1}
   spaceShipColor: {r: 0.08627451, g: 0.2784314, b: 0.49411768, a: 1}
-  episode1Scene: EP_01_tests
+  episode1Scene: EP_01
   episode2Scene: EP_02
   episode3Scene: EP_03
 --- !u!4 &378819821
