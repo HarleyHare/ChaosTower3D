@@ -5,12 +5,13 @@
 //           ouvre et ferme la pause : jeu figé, sons coupés, joueur
 //           bloqué, curseur libre. Boutons :
 //             CONTINUE       reprend la partie
-//             OPTIONS        (plus tard, scène GameMenu)
+//             OPTIONS        ouvre le panneau d'options (volumes) ; RETOUR ou Échap revient à la pause
 //             RESTART LEVEL  recommence l'étage avec le score du début de l'étage
 //             GOD MODE       gagne le niveau tout de suite (LevelExit.Complete)
 //             QUIT GAME      quitte le jeu (ou charge Quit Scene si elle est remplie)
 //           Bandeau du bas : « LEVEL 1 - MEDIUM » et « TIME : 02:45 - SCORE : 3200 ».
 // 14/12/2026 SS : pas de pause pendant la page d'entrée d'étage (LevelIntroScreen).
+// 18/12/2026 SS : bouton OPTIONS actif (panneau d'options dans l'étage).
 // À mettre sur le Canvas. Le panneau (Panel Root) est caché au lancement.
 // ------------------------------------------------------------
 using ChaosTower.Level;
@@ -40,6 +41,12 @@ namespace ChaosTower.UI
         [SerializeField] private Button restartButton;
         [SerializeField] private Button godModeButton;
         [SerializeField] private Button quitButton;
+
+        [Header("Options")]
+        [Tooltip("Panneau d'options affiché par OPTIONS (copie du panneau Options du menu). Vide = bouton grisé.")]
+        [SerializeField] private GameObject optionsPanel;
+        [Tooltip("Bouton RETOUR du panneau d'options (revient à la pause)")]
+        [SerializeField] private Button optionsBackButton;
 
         [Header("Bandeau du bas")]
         [Tooltip("« LEVEL 1 - MEDIUM »")]
@@ -72,7 +79,13 @@ namespace ChaosTower.UI
             if (restartButton != null) restartButton.onClick.AddListener(Restart);
             if (godModeButton != null) godModeButton.onClick.AddListener(GodMode);
             if (quitButton != null) quitButton.onClick.AddListener(Quit);
-            if (optionsButton != null) optionsButton.interactable = false;   // scène GameMenu pas encore faite
+            if (optionsPanel != null) optionsPanel.SetActive(false);
+            if (optionsButton != null)
+            {
+                optionsButton.interactable = optionsPanel != null;
+                optionsButton.onClick.AddListener(ShowOptions);
+            }
+            if (optionsBackButton != null) optionsBackButton.onClick.AddListener(HideOptions);
         }
 
         private void Start()
@@ -95,6 +108,7 @@ namespace ChaosTower.UI
         private void Update()
         {
             if (_pauseAction == null || !_pauseAction.WasPressedThisFrame()) return;
+            if (optionsPanel != null && optionsPanel.activeSelf) { HideOptions(); return; }   // Échap dans les options : retour à la pause
             if (IsPaused) { Resume(); return; }
             // pas de pause sur l'écran de fin ni quand le joueur est mort
             if (LevelIntroScreen.IsOpen || LevelExit.IsCompleted || (_health != null && _health.IsDead)) return;
@@ -115,8 +129,30 @@ namespace ChaosTower.UI
                 EventSystem.current.SetSelectedGameObject(continueButton.gameObject);   // manette : Croix = continuer
         }
 
+        /// <summary>OPTIONS : cache la pause et montre le panneau d'options.</summary>
+        public void ShowOptions()
+        {
+            if (optionsPanel == null) return;
+            if (panelRoot != null) panelRoot.SetActive(false);
+            optionsPanel.SetActive(true);
+            AudioListener.pause = false;          // on entend l'effet des réglages de volume
+            if (optionsBackButton != null && EventSystem.current != null)
+                EventSystem.current.SetSelectedGameObject(optionsBackButton.gameObject);
+        }
+
+        /// <summary>RETOUR : referme les options et revient à la pause.</summary>
+        public void HideOptions()
+        {
+            if (optionsPanel != null) optionsPanel.SetActive(false);
+            AudioListener.pause = true;
+            if (panelRoot != null) panelRoot.SetActive(true);
+            if (optionsButton != null && EventSystem.current != null)
+                EventSystem.current.SetSelectedGameObject(optionsButton.gameObject);
+        }
+
         public void Resume()
         {
+            if (optionsPanel != null) optionsPanel.SetActive(false);
             if (panelRoot != null) panelRoot.SetActive(false);
             IsPaused = false;
             Time.timeScale = 1f;

@@ -35,7 +35,7 @@ namespace ChaosTower.Save
     public static class HighscoreStore
     {
         public const int MaxEntries = 10;
-        public const int MaxNameLength = 10;
+        public const int MaxNameLength = 8;
 
         private const string ScoresKey = "ChaosTower.Highscores";
         private const string UnlockedKey = "ChaosTower.UnlockedLevel";
@@ -138,7 +138,7 @@ namespace ChaosTower.Save
             _table = new Table();
         }
 
-        /// <summary>Pseudo en majuscules, sans espaces au bout, 10 caractères au plus, « ??? » si vide.</summary>
+        /// <summary>Pseudo en majuscules, sans espaces au bout, 12 caractères au plus, « ??? » si vide.</summary>
         public static string CleanName(string name)
         {
             name = (name ?? "").Trim().ToUpperInvariant();
