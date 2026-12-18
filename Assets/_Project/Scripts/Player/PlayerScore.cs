@@ -24,6 +24,8 @@ namespace ChaosTower.Player
         [Range(0, 9)] [SerializeField] private int startLives = 3;
         [Tooltip("Vies maximum (1-UP sans effet au-delà, sauf le soin et les munitions)")]
         [Range(1, 9)] [SerializeField] private int maxLives = 9;
+        [Tooltip("Une vie bonus tous les … points (MGDD : 40 000)")]
+        [SerializeField] private int bonusLifeEvery = 40000;
 
         private int _score;
         private int _lives;
@@ -46,7 +48,7 @@ namespace ChaosTower.Player
         private void Awake()
         {
             _score = _carriedScore;
-            _lives = _carriedLives >= 0 ? _carriedLives : startLives;
+            _lives = _carriedLives >= 0 ? _carriedLives : StartLivesForDifficulty();
         }
 
         /// <summary>À appeler juste avant de charger le niveau suivant : score et vies sont repris là-bas.</summary>
@@ -55,6 +57,17 @@ namespace ChaosTower.Player
             _carriedScore = _score;
             _carriedLives = _lives;
             _carriedTime = RunTime;
+        }
+
+        /// <summary>Vies de départ selon la difficulté du menu (MGDD : 5 / 3 / 1).</summary>
+        private int StartLivesForDifficulty()
+        {
+            switch (PlayerPrefs.GetString("Difficulty", "Medium"))
+            {
+                case "Easy": return 5;
+                case "Hard": return 1;
+                default: return startLives;
+            }
         }
 
         /// <summary>Chaque Play repart d'une nouvelle partie, même sans rechargement du domaine.</summary>
@@ -79,8 +92,10 @@ namespace ChaosTower.Player
         public void AddScore(int points)
         {
             if (points <= 0) return;
+            int before = _score / bonusLifeEvery;
             _score += points;
             ScoreChanged?.Invoke(_score);
+            for (int i = before; i < _score / bonusLifeEvery; i++) AddLife();   // vie bonus tous les 40 000 points (max 9)
         }
 
         /// <summary>Ajoute une vie. Renvoie false si le maximum est atteint.</summary>
