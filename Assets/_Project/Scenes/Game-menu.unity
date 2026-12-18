@@ -1190,7 +1190,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.6039216, b: 0.52156866, a: 1}
+  m_Color: {r: 0.28627452, g: 0.34117648, b: 0.14901961, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -6964,7 +6964,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'dagger - wand
 
-    explosive potion
+    superior wand
 
 '
   m_isRightToLeft: 0
@@ -12234,7 +12234,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'none
+  m_text: 'explosive potion
 
 '
   m_isRightToLeft: 0
@@ -15285,7 +15285,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Rest default parameters
+  m_text: Reset default parameters
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92af61efdd41e224390e686450abad31, type: 2}
   m_sharedMaterial: {fileID: 2051139163593843977, guid: 92af61efdd41e224390e686450abad31, type: 2}
@@ -23049,7 +23049,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Keybord
+  m_text: 'Keyboard
 
 '
   m_isRightToLeft: 0
