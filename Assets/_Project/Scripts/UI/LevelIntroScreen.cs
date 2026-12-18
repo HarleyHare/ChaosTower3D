@@ -26,6 +26,12 @@ namespace ChaosTower.UI
         /// <summary>La page d'entrée est affichée (la pause est bloquée pendant ce temps).</summary>
         public static bool IsOpen { get; private set; }
 
+        /// <summary>Mis à true avant de recharger l'étage après une mort : la page d'entrée ne s'affiche pas.</summary>
+        public static bool SkipNext;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetOnPlay() => SkipNext = false;
+
         private GameObject _player;
 
         private void Awake()
@@ -37,6 +43,7 @@ namespace ChaosTower.UI
         private void Start()
         {
             if (panelRoot == null) return;
+            if (SkipNext) { SkipNext = false; panelRoot.SetActive(false); return; }   // réapparition : on rejoue directement
             _player = GameObject.FindWithTag("Player");
 
             IsOpen = true;
