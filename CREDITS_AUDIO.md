@@ -71,10 +71,11 @@ Source : Star Wars: Dark Forces (PC, LucasArts, 1995) – via The Sounds Resourc
 
 | Fichier | Autre source |
 |---|---|
-| SFX_EP3_Lightsaber_Swing / Lightsaber_Hit / Vader_Attack | OpenGameArt – « Light Sabre Sounds » (CC0), extraits de light_sabre2 |
+| SFX_EP3_Lightsaber_Hit | OpenGameArt – « Light Sabre Sounds » (CC0), extrait de light_sabre2 |
+| SFX_EP3_Lightsaber_Swing / Vador_Attack | Remplacés par Emma (source à préciser) |
 | SFX_EP3_Lightsaber_On | Pixabay – freesound_community, « lightsaber ignition » (6816) |
-| SFX_EP3_Vader_Alert | Pixabay – freesound_community, « darth vader breathing » (26674) |
-| SFX_EP3_Vader_Death | Même source (26674), ralentie et assombrie jusqu'à l'arrêt |
+| SFX_EP3_Vador_Alert | Pixabay – freesound_community, « darth vader breathing » (26674) |
+| SFX_EP3_Vador_Death | Même source (26674), ralentie et assombrie jusqu'à l'arrêt |
 | AMB_EP3_Spaceship (ambiance en boucle) | Pixabay – audiopapkin, « spaceship hum low frequency » (296518) |
 
 ## Musiques (T60) – Assets/_Project/Audio/Music
