@@ -25873,7 +25873,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Player.PlayerController
   controls: {fileID: -944628639613478452, guid: 9954bbb56c7662244891956811f6a5d3, type: 3}
   playerCamera: {fileID: 889866348}
-  walkSpeed: 14.93
+  walkSpeed: 6
   sprintSpeed: 9
   gravity: -20
   mouseSensitivity: 0.15
