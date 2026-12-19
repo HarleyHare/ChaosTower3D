@@ -15257,6 +15257,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 790752133075385345, guid: 31f891ccb99938546955427d22b3e702, type: 3}
+      propertyPath: walkSpeed
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2972615658205284785, guid: 31f891ccb99938546955427d22b3e702, type: 3}
       propertyPath: m_Name
       value: Player
@@ -21252,7 +21256,7 @@ MonoBehaviour:
   weaponIcons:
   - {fileID: 21300000, guid: 6f20444ccdfb4064a85e17457daa0805, type: 3}
   - {fileID: 21300000, guid: ea2d2b31cb6486f478ad5bf811c901c3, type: 3}
-  - {fileID: 21300000, guid: 211c42d73b2de724283090108c403f88, type: 3}
+  - {fileID: 21300000, guid: ea2d2b31cb6486f478ad5bf811c901c3, type: 3}
   powerBar: {fileID: 0}
   powerSegments:
   - {fileID: 363518160}
