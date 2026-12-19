@@ -391,7 +391,7 @@ MonoBehaviour:
     kind: 11
     prefab: {fileID: 0}
     materials: []
-    sprite: {fileID: 895776092, guid: 3fd0420f2dbce9444a23749c478d914a, type: 3}
+    sprite: {fileID: -502637860, guid: 7d8c5548e1a4b5f4da787fde63f0f1df, type: 3}
     spriteHeight: 0
     keyColor: 1
   - label: Chargeur
