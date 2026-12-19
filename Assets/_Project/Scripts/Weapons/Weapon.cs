@@ -5,6 +5,7 @@
 //        bruit qui alerte les ennemis. Seule Fire() change.
 // Modifs : 16/11/2026 SD — MakeNoise() public, utilisé par la potion
 //          18/11/2026 SD — son d'arme vide, sons d'impact
+//          11/12/2026 SD — prend l'AudioSource du joueur si le champ est vide
 // ------------------------------------------------------------
 using System;
 using ChaosTower.Player;
@@ -52,6 +53,7 @@ namespace ChaosTower.Weapons
         protected virtual void Awake()
         {
             _inventory = GetComponentInParent<PlayerInventory>();
+            if (audioSource == null) audioSource = GetComponentInParent<AudioSource>(); // champ vide : haut-parleur du joueur
             if (muzzleFlash != null) muzzleFlash.enabled = false;
         }
 
