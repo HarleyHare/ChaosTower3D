@@ -23,13 +23,14 @@ MonoBehaviour:
   noiseRadius: 0
   fireSound: {fileID: 8300000, guid: daaf48e6acf04a7db78778aa5969e6ad, type: 3}
   emptySound: {fileID: 0}
+  equipSound: {fileID: 0}
   impactSounds:
   - {fileID: 8300000, guid: 27eb55bfa1ef429c8d730c00f5cfd42f, type: 3}
   - {fileID: 8300000, guid: 3b55692f6a90466b819e692ae0ac0b7c, type: 3}
   - {fileID: 8300000, guid: 3d6d4f7ca6aa41528aadd12d3f15c619, type: 3}
   viewSprites:
-  - {fileID: 23795006, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
-  - {fileID: -1010694424, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
-  - {fileID: -1820462472, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
-  - {fileID: 885834337, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
+  - {fileID: -72542137, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
+  - {fileID: -1873941150, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
+  - {fileID: 1719629887, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
+  - {fileID: -565041578, guid: f21c33188d7731c44a802f64e09aaed4, type: 3}
   hudIcon: {fileID: 0}
