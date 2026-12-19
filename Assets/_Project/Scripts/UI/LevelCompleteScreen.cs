@@ -16,6 +16,9 @@
 // 11/12/2026 SS : MENU termine la partie : pseudo demandé si c'est un
 //           highscore (HighscoreNameEntry) ; l'étage suivant est débloqué.
 // 11/12/2026 SS : dernier étage : NEXT LEVEL ouvre l'écran ESCAPED (Escaped Screen).
+// 19/12/2026 SS : NEXT LEVEL garde aussi les munitions (PlayerInventory).
+// 19/12/2026 SS : trésors et secrets comptés une image après le départ
+//           (après la création de la carte par DifficultyMapLoader).
 // À mettre sur le Canvas. Le panneau de l'écran (Panel Root) est
 // caché au lancement et montré à la fin du niveau.
 // ------------------------------------------------------------
@@ -102,8 +105,12 @@ namespace ChaosTower.Level
         private void OnEnable() => LevelExit.LevelCompleted += OnLevelCompleted;
         private void OnDisable() => LevelExit.LevelCompleted -= OnLevelCompleted;
 
-        private void Start()
+        private IEnumerator Start()
         {
+            // attend une image : la carte de la difficulté est créée par DifficultyMapLoader
+            // dans son Start, et il faut qu'elle existe avant de compter trésors et secrets
+            yield return null;
+
             GameObject player = GameObject.FindWithTag("Player");
             _score = player != null ? player.GetComponent<PlayerScore>() : null;
             if (_score == null) _score = FindAnyObjectByType<PlayerScore>();
@@ -246,6 +253,8 @@ namespace ChaosTower.Level
                 return;
             }
             if (_score != null) _score.CarryToNextLevel();
+            var inventory = FindAnyObjectByType<PlayerInventory>();
+            if (inventory != null) inventory.CarryAmmoToNextLevel();   // munitions gardées
             if (!string.IsNullOrEmpty(nextScene))
             {
                 Load(nextScene);
