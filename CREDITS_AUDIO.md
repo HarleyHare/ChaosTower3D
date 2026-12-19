@@ -44,6 +44,7 @@ Source : Harry Potter and the Chamber of Secrets (PC, EA / KnowWonder, 2002) –
 
 | Fichier | Son d'origine |
 |---|---|
+| SFX_EP2_Wand_Empty (baguette et SMG à court) | spell_dud |
 | SFX_EP2_Wand_Shot / Wand_Burst / Spell_Impact | cast_Flipendo / Spells1_e / spell_hit |
 | SFX_EP2_Basilisk_Swing / Basilisk_Hit_1 à 3 | Dueling_EXP_swoosh / Adv11a_slicer01-03_hit |
 | SFX_EP2_Potion_Throw / Potion_Explosion | Dueling_EXP_swoosh / vase_breaking + ExplG02 (mixés) |
@@ -65,6 +66,7 @@ Source : Star Wars: Dark Forces (PC, LucasArts, 1995) – via The Sounds Resourc
 | SFX_EP3_Alarm | PROBALM |
 | SFX_EP3_Stormtrooper_Alert / Shot / Death_1 à 3 | INTALERT / RIFLE-1 / EEEK-1 à 3 |
 | SFX_EP3_Droid_Alert / Shot / Death | PROBALM1 / PROBFIR1 / EX-SMALL |
+| SFX_EP3_Blaster_Empty / BlasterRifle_Empty | PISTOUT1 / REP-EMP |
 | SFX_EP3_Door_Open / Door_Close / SecretWall | DOOR / DOOR2-3 / DOOR3-2 |
 
 | Fichier | Autre source |
