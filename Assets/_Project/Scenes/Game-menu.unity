@@ -14073,7 +14073,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'knife - pistol
+  m_text: 'knife -  gun
 
     riffle
 
@@ -20496,7 +20496,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 3
+  m_text: 5
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 505e5995ee630ee428438bb03eb342f5, type: 2}
   m_sharedMaterial: {fileID: -6208289619360927261, guid: 505e5995ee630ee428438bb03eb342f5, type: 2}
@@ -25125,7 +25125,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "y/\u25B3"
+  m_text: y/tri
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92af61efdd41e224390e686450abad31, type: 2}
   m_sharedMaterial: {fileID: 2051139163593843977, guid: 92af61efdd41e224390e686450abad31, type: 2}

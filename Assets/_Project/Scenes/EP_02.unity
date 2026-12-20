@@ -1845,9 +1845,9 @@ MonoBehaviour:
   resultPanel: {fileID: 0}
   resultText: {fileID: 0}
   parTimes:
-  - 240
-  - 240
-  - 240
+  - 90
+  - 105
+  - 120
 --- !u!4 &113003701
 Transform:
   m_ObjectHideFlags: 0
@@ -2268,7 +2268,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "y/\u25B3"
+  m_text: y/tri
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92af61efdd41e224390e686450abad31, type: 2}
   m_sharedMaterial: {fileID: 2051139163593843977, guid: 92af61efdd41e224390e686450abad31, type: 2}
@@ -21424,7 +21424,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: KNIFE - WAND - SMG
+  m_text: DAGGER - WAND - SUPERIOR WAND
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b48e61e43bf41ce419dffcf5b09d3c46, type: 2}
   m_sharedMaterial: {fileID: 8423259318829908175, guid: b48e61e43bf41ce419dffcf5b09d3c46, type: 2}
@@ -21990,9 +21990,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 24
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 24
+  m_fontSizeMax: 28
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 256

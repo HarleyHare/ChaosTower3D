@@ -11896,7 +11896,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: KNIFE - GUN - SMG
+  m_text: KNIFE - GUN - RIFFLE
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b48e61e43bf41ce419dffcf5b09d3c46, type: 2}
   m_sharedMaterial: {fileID: 8423259318829908175, guid: b48e61e43bf41ce419dffcf5b09d3c46, type: 2}
@@ -22105,7 +22105,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "y/\u25B3"
+  m_text: y/tri
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92af61efdd41e224390e686450abad31, type: 2}
   m_sharedMaterial: {fileID: 2051139163593843977, guid: 92af61efdd41e224390e686450abad31, type: 2}
