@@ -1,7 +1,6 @@
-using UnityEngine;
 // ------------------------------------------------------------
 // Fichier : BossMusic.cs
-// Autrice : EL — créé le 19/12/2026
+// Autrice : EL — créé le 19/12/2026 (20/12 : suit le volume musique des Options)
 // Rôle    : musique du boss. Quand le boss repère le joueur,
 //           la musique du niveau baisse et la musique du boss démarre.
 //           Quand le boss meurt, la musique du boss s'éteint en fondu
@@ -9,6 +8,7 @@ using UnityEngine;
 // À mettre sur le prefab du boss (Officier, Voldemort, Vador).
 // ------------------------------------------------------------
 using System.Collections;
+using ChaosTower.Audio;
 using UnityEngine;
 
 namespace ChaosTower.Enemies
@@ -61,11 +61,12 @@ namespace ChaosTower.Enemies
             _boss.clip = bossMusic;
             _boss.loop = true;
             _boss.spatialBlend = 0f;
+            _boss.ignoreListenerVolume = true;   // suit le curseur « music », pas « sound effects »
             _boss.volume = 0f;
             if (_levelMusic != null) _boss.outputAudioMixerGroup = _levelMusic.outputAudioMixerGroup;
             _boss.Play();
 
-            StartCoroutine(Fade(_boss, volume, null));
+            StartCoroutine(Fade(_boss, volume * VolumeOptions.MusicVolume, null));
             if (_levelMusic != null) StartCoroutine(Fade(_levelMusic, 0f, null));
         }
 
