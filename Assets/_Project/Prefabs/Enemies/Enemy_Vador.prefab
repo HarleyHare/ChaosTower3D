@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 7847477245268991876}
   - component: {fileID: 7839442231490338923}
   - component: {fileID: 8588120613170235244}
+  - component: {fileID: 611040261769275774}
   m_Layer: 0
   m_Name: Enemy_Vador
   m_TagString: Untagged
@@ -327,3 +328,19 @@ MonoBehaviour:
   patrol: {fileID: 0}
   doorCheckDistance: 1.2
   debugLog: 0
+--- !u!114 &611040261769275774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5057017570668184132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65d06d24518a72c46bd99d4396d80be6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Enemies.BossMusic
+  bossMusic: {fileID: 8300000, guid: 99b744ebd930fa344b9ad7e60cad3707, type: 3}
+  volume: 0.5
+  levelMusicObject: Musique
+  fadeTime: 1.5
