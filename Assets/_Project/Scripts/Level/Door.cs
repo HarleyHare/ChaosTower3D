@@ -2,6 +2,7 @@
 // Fichier : Door.cs
 // Autrice : SS — créé le 11/11/2026
 // Modifs  : 28/11/2026 SS — son de fermeture séparé (SFX_EP1_Door_Close)
+//           20/12/2026 SD — son par défaut de porte verrouillée (DefaultSounds)
 // Rôle    : porte façon Wolfenstein. Le joueur appuie sur E, la porte
 //           glisse sur le côté dans le mur, reste ouverte quelques
 //           secondes, puis se referme si personne n'est dans le passage.
@@ -73,7 +74,7 @@ namespace ChaosTower.Level
                 var inventory = player.GetComponentInParent<PlayerInventory>();
                 if (inventory == null || !inventory.HasKey(requiredKey))
                 {
-                    Play(lockedSound);
+                    Play(lockedSound != null ? lockedSound : Audio.DefaultSounds.LockedDoor); // vide : son par défaut
                     return;
                 }
                 locked = false;
