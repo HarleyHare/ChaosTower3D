@@ -1,6 +1,7 @@
 // ------------------------------------------------------------
 // Fichier : EnemyAI.cs
 // Autrice : EL — créé le 12/12/2026
+// Modifs  : 20/12/2026 SD — bruits de pas pendant la patrouille et la poursuite
 // Rôle    : IA commune à tous les ennemis (MGDD) :
 //           garde ou patrouille → alerte (vue, tir entendu, blessure)
 //           → poursuite → attaque → mort.
@@ -48,6 +49,8 @@ namespace ChaosTower.Enemies
         private float _nextThink;
         private float _nextAttack;
         private float _frozenUntil;
+        private AudioSource _audio;
+        private float _nextStep;
 
         private void Awake()
         {
@@ -55,6 +58,7 @@ namespace ChaosTower.Enemies
             _health = GetComponent<EnemyHealth>();
             _data = _health.Data;
             _view = GetComponentInChildren<EnemyView>();
+            _audio = GetComponent<AudioSource>();
         }
 
         private void OnEnable()
@@ -114,6 +118,22 @@ namespace ChaosTower.Enemies
 
             _agent.isStopped = IsFrozen || playerDead || !_wantMove || _doorBlocked;
             if (_view != null) _view.SetMoving(!_agent.isStopped && _agent.velocity.sqrMagnitude > 0.05f);
+            UpdateFootsteps();
+        }
+
+        // Bruits de pas (MGDD « Pas et patrouille ») : en 3D, plus rapprochés quand il court.
+        // Rien quand il est arrêté, figé ou mort.
+        private void UpdateFootsteps()
+        {
+            AudioClip clip = Audio.DefaultSounds.EnemyFootstep;
+            if (clip == null || _audio == null) return;
+
+            float speed = _agent.velocity.magnitude;
+            if (_agent.isStopped || speed < 0.5f) { _nextStep = 0f; return; }
+            if (Time.time < _nextStep) return;
+
+            _nextStep = Time.time + Mathf.Clamp(1.8f / speed, 0.25f, 0.6f);
+            _audio.PlayOneShot(clip, Audio.DefaultSounds.EnemyFootstepVolume);
         }
 
         private void Think()
