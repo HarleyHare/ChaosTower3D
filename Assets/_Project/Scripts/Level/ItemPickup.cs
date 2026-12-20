@@ -7,6 +7,7 @@
 //           ou des munitions inutiles restent au sol.
 // Posé et réglé automatiquement par le LevelBuilder sur les cases
 // « Pickup », d'après leur couleur (légende).
+// Modifs : 19/12/2026 SD — son par défaut selon le type si Pickup Sound est vide
 // ------------------------------------------------------------
 using ChaosTower.Player;
 using ChaosTower.Weapons;
@@ -33,7 +34,8 @@ namespace ChaosTower.Level
             if (player == null) return;                         // pas le joueur
             if (!Apply(player.gameObject)) return;              // inutile pour l'instant : reste au sol
 
-            if (pickupSound != null) AudioSource.PlayClipAtPoint(pickupSound, transform.position);
+            AudioClip clip = pickupSound != null ? pickupSound : Audio.PickupSounds.For(type, amount); // vide : son par défaut
+            if (clip != null) AudioSource.PlayClipAtPoint(clip, transform.position);
             Destroy(gameObject);
         }
 
