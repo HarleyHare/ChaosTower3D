@@ -5121,7 +5121,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c1a8c74a8ead9c43b7296c94c620d5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Level.LevelBuilder
-  map: {fileID: 2800000, guid: 7dd8627cb63392d4a965a46cfad02061, type: 3}
+  map: {fileID: 2800000, guid: 4dd2aa34c26d2104f8f335fc47a645bd, type: 3}
   palette: {fileID: 11400000, guid: a2355778f02ac654884a5e95330c06fc, type: 2}
   cellSize: 3
   wallHeight: 3
@@ -25628,9 +25628,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d65de00ee0c53414eb53c0f3576de9eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyMapLoader
-  easyMap: {fileID: 5032088821600222588, guid: 241fcaf5688837c4e9e277c448c25196, type: 3}
-  mediumMap: {fileID: 5761061002167859299, guid: 9a985fd0c39ecaa4683f3d3f4b4021f5, type: 3}
-  hardMap: {fileID: 6569416419911818257, guid: 0e2b00a0e6c76bd49a67e14fa7b91d02, type: 3}
+  easyMap: {fileID: 5779962606738102084, guid: de6769e6bd85aa24fa450696e50a10a3, type: 3}
+  mediumMap: {fileID: 1632129447023942769, guid: 3bd31f3891d5a9644b26df4b6fc4c19d, type: 3}
+  hardMap: {fileID: 2642703656585521347, guid: 3a2c7ae8d3eb5af4e98b7a87e4faf93f, type: 3}
 --- !u!4 &1844708827
 Transform:
   m_ObjectHideFlags: 0
