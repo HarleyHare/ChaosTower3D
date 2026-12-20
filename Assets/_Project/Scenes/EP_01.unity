@@ -9496,9 +9496,9 @@ MonoBehaviour:
   resultPanel: {fileID: 0}
   resultText: {fileID: 0}
   parTimes:
-  - 360
-  - 420
-  - 480
+  - 120
+  - 150
+  - 180
 --- !u!4 &654081215
 Transform:
   m_ObjectHideFlags: 0
