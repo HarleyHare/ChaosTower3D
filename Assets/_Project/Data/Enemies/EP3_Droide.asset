@@ -18,7 +18,7 @@ MonoBehaviour:
   chaseSpeed: 6
   sightRange: 20
   fieldOfView: 150
-  attackRange: 2
+  attackRange: 1.2
   damage: 6
   attackCooldown: 0.7
   accuracyNear: 0.9

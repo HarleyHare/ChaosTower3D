@@ -15,14 +15,14 @@ MonoBehaviour:
   maxHealth: 80
   scorePoints: 5000
   patrolSpeed: 1.2
-  chaseSpeed: 2.5
+  chaseSpeed: 5
   sightRange: 30
   fieldOfView: 120
-  attackRange: 18
+  attackRange: 1.5
   damage: 20
   attackCooldown: 1
-  accuracyNear: 0.95
-  accuracyFar: 0.6
+  accuracyNear: 0.9
+  accuracyFar: 0.9
   shotNoiseRadius: 15
   ammoDropPrefab: {fileID: 0}
   dropChance: 0
