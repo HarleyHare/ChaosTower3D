@@ -6162,7 +6162,7 @@ MonoBehaviour:
   mouseSensitivity: 0.15
   gamepadTurnSpeed: 180
   horizontalFov: 80
-  footstepSound: {fileID: 0}
+  footstepSound: {fileID: 8300000, guid: 61963b822a624921a4fc06cd95a35842, type: 3}
   footstepVolume: 0.35
   walkStepInterval: 0.45
   sprintStepInterval: 0.3
