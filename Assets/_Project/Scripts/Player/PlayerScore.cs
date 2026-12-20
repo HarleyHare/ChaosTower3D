@@ -14,6 +14,7 @@
 // ------------------------------------------------------------
 using System;
 using ChaosTower.Level;
+using ChaosTower.Enemies;
 using UnityEngine;
 
 namespace ChaosTower.Player
@@ -92,6 +93,7 @@ namespace ChaosTower.Player
         public void AddScore(int points)
         {
             if (points <= 0) return;
+            points = Difficulty.ScaleScore(points);   // MGDD : ×0,5 / ×1 / ×2 selon la difficulté
             int before = _score / bonusLifeEvery;
             _score += points;
             ScoreChanged?.Invoke(_score);

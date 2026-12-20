@@ -64,16 +64,24 @@ Source : Star Wars: Dark Forces (PC, LucasArts, 1995) – via The Sounds Resourc
 | SFX_EP3_Blaster_Shot / BlasterRifle_Shot | PISTOL-1 / REPEAT-1 |
 | SFX_EP3_Freeze (pouvoir de gel) | INTSTUN |
 | SFX_EP3_Alarm | PROBALM |
-| SFX_EP3_Stormtrooper_Alert / Shot / Death_1 à 3 | INTALERT / RIFLE-1 / EEEK-1 à 3 |
-| SFX_EP3_Droid_Alert / Shot / Death | PROBALM1 / PROBFIR1 / EX-SMALL |
+| SFX_EP3_Stormtrooper_Shot | RIFLE-1 |
+| SFX_EP3_Droid_Shot / Death | PROBFIR1 / EX-SMALL, mixés avec « robot noises » (voir plus bas) |
 | SFX_EP3_Blaster_Empty / BlasterRifle_Empty | PISTOUT1 / REP-EMP |
 | SFX_EP3_Door_Open / Door_Close / SecretWall | DOOR / DOOR2-3 / DOOR3-2 |
 
 | Fichier | Autre source |
 |---|---|
 | SFX_EP3_Lightsaber_Hit | OpenGameArt – « Light Sabre Sounds » (CC0), extrait de light_sabre2 |
-| SFX_EP3_Lightsaber_Swing / Vador_Attack | Remplacés par Emma (source à préciser) |
 | SFX_EP3_Lightsaber_On | Pixabay – freesound_community, « lightsaber ignition » (6816) |
+| SFX_EP3_Lightsaber_Swing | Pixabay – freesound_community, « lightsaber 3 » (87667), découpé avec mp3cut.net |
+| SFX_EP3_Stormtrooper_Alert | Pixabay, « radio soldier announcer pack » (197724), extrait retravaillé (effet radio de casque) avec l'IA Claude (Anthropic) |
+| SFX_EP3_Stormtrooper_Hurt | Pixabay – freesound_community, « umph » (47201) |
+| SFX_EP3_Stormtrooper_Death | Pixabay – u_r7cny11q7r, « man death scream » (186763) |
+| SFX_EP3_Stormtrooper_Death_2 | Pixabay – universfield, « male exertion grunts » (352689) |
+| SFX_EP3_Stormtrooper_Death_3 | Pixabay – universfield, « male death scream horror » (352706) |
+| SFX_EP3_Droid_Alert | Pixabay – musicnation782, « critical alert sound » (618931), mixé avec « robot noises » |
+| SFX_EP3_Droid_Hurt (et ajouts sur Alert / Shot / Death) | Pixabay – freesound_community, « robot noises » (70217) |
+| SFX_EP3_Vador_Attack | Pixabay – freesound_community, « swing 3 » (94210) |
 | SFX_EP3_Vador_Alert | Pixabay – freesound_community, « darth vader breathing » (26674) |
 | SFX_EP3_Vador_Death | Même source (26674), ralentie et assombrie jusqu'à l'arrêt |
 | AMB_EP3_Spaceship (ambiance en boucle) | Pixabay – audiopapkin, « spaceship hum low frequency » (296518) |
@@ -85,5 +93,11 @@ Source : Star Wars: Dark Forces (PC, LucasArts, 1995) – via The Sounds Resourc
 | MUS_EP3_Galactic | Pixabay Music – prettyjohn1, « synthwave futuristic » (646014) |
 | MUS_Victory | Pixabay Music – u_ss015dykrt, « brass fanfare reverberated » (146263) |
 | MUS_GameOver | Pixabay Music – alphix, « game over » (417465) |
-
+| MUS_MENU_Retro | Pixabay Music – mondamusic, « 8-bit retro » (589114) |
+| MUS_EP2_Dungeon | Pixabay Music – kaden_cook, « 8-bit dungeon » (251388) |
+| MUS_EP1_Boss | Pixabay Music – montogoronto, « techno vampire boss fight loop » (318677) |
+| MUS_EP3_Boss | Pixabay Music – psychronic, « dark matter canon » (429876) |
+| MUS_EP2_Boss | Musique originale générée pour le projet avec l'IA Claude (Anthropic), par synthèse |
+| MUS_EP1_Military | Pixabay Music – Abydos_Music, « Rise of the Machines » (532811) |
+| AMB_EP1_Military (ambiance en boucle) | Pixabay, « weapon ambience – World War II battlefield 01 » (153373) |
 Musiques : OGG 44,1 kHz stéréo, volume normalisé (−16 LUFS).

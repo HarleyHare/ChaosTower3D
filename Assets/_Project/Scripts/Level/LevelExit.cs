@@ -2,7 +2,7 @@
 // Fichier : LevelExit.cs
 // Autrice : SS — créé le 04/12/2026
 // Rôle    : sortie du niveau. Le joueur regarde la sortie (ou entre dans
-//           sa case) : « [E] Sortir » s'affiche ; il appuie sur Interact
+//           sa case) : « [E] Exit » s'affiche ; il appuie sur Interact
 //           et le niveau est gagné : LevelCompleted est levé
 //           (le chrono s'arrête, l'écran de fin s'affiche).
 //           Complete() peut aussi être appelé directement (God Mode).
@@ -34,7 +34,7 @@ namespace ChaosTower.Level
         public static LevelExit PlayerInside { get; private set; }
 
         /// <summary>Texte affiché quand on regarde la sortie (ou qu'on se tient dessus).</summary>
-        public string Prompt => IsCompleted ? "" : "[E] Sortir";
+        public string Prompt => IsCompleted ? "" : "[E] Exit";
         /// <summary>Appuyer sur E devant la sortie termine le niveau.</summary>
         public void Interact(GameObject player) => Complete(optional);
 

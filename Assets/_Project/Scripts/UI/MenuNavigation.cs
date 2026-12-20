@@ -1,3 +1,16 @@
+// ------------------------------------------------------------
+// Fichier : MenuNavigation.cs
+// Autrice : MA — créé le 11/12/2026
+// Modifs  : 12/12/2026 MA — étages débloqués selon la progression
+//           sauvegardée ; 14/12/2026 MA — couleurs des étages
+// Rôle    : navigation du menu principal : PLAY, OPTIONS,
+//           HIGHSCORES, CREDITS ; choix de l'étage (terminé,
+//           disponible ou verrouillé) puis de la difficulté
+//           (EASY / MEDIUM / HARD, à la couleur de l'étage) ;
+//           enregistre les choix (PlayerPrefs) et lance la scène
+//           de l'étage.
+// ------------------------------------------------------------
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;

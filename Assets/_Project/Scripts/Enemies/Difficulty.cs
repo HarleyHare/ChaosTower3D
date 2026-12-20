@@ -23,5 +23,22 @@ namespace ChaosTower.Enemies
                 }
             }
         }
+        
+        /// <summary>Multiplicateur de score selon la difficulté (MGDD : ×0,5 / ×1 / ×2).</summary>
+        public static float ScoreMultiplier
+        {
+            get
+            {
+                switch (PlayerPrefs.GetString("Difficulty", "Medium"))
+                {
+                    case "Easy": return 0.5f;
+                    case "Hard": return 2f;
+                    default: return 1f;
+                }
+            }
+        }
+
+        /// <summary>Points après multiplicateur (arrondis).</summary>
+        public static int ScaleScore(int points) => Mathf.RoundToInt(points * ScoreMultiplier);
     }
 }

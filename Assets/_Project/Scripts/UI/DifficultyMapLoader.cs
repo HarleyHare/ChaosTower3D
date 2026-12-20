@@ -1,3 +1,12 @@
+// ------------------------------------------------------------
+// Fichier : DifficultyMapLoader.cs
+// Autrice : MA — créé le 11/12/2026
+// Rôle    : charge la carte de l'étage selon la difficulté choisie
+//           dans le menu (PlayerPrefs « Difficulty ») : un prefab
+//           par difficulté (Easy / Medium / Hard), généré par le
+//           LevelBuilder à partir des 3 cartes de l'étage.
+// ------------------------------------------------------------
+
 using UnityEngine;
 
 public class DifficultyMapLoader : MonoBehaviour

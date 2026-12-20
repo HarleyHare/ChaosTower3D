@@ -27,6 +27,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Text.RegularExpressions;
 using ChaosTower.Player;
+using ChaosTower.Enemies;
 using ChaosTower.Powers;
 using ChaosTower.Save;
 using ChaosTower.UI;
@@ -157,7 +158,7 @@ namespace ChaosTower.Level
             SetText(timeValue, LevelTimer.Format(elapsed));
             SetText(parValue, par > 0f ? "PAR " + LevelTimer.Format(par) : "");
             SetText(timeBonusValue, god ? "0S" : par > 0f ? $"{Mathf.Max(0, Mathf.FloorToInt(par - elapsed))}S" : "-");
-            SetText(timeBonusPoints, timeBonus > 0 ? "+" + Number(timeBonus) : "");
+            SetText(timeBonusPoints, timeBonus > 0 ? "+" + Number(Difficulty.ScaleScore(timeBonus)) : "");
             bonusTotal += timeBonus;
 
             // --- score : les bonus sont ajoutés au vrai score du joueur
@@ -220,7 +221,7 @@ namespace ChaosTower.Level
             int percent = Mathf.FloorToInt(100f * Mathf.Min(found, total) / total);   // 100 % seulement si tout est trouvé
             SetText(value, percent + "%");
             bool perfect = found >= total;
-            SetText(bonus, perfect ? "+" + Number(perfectBonus) : "");
+            SetText(bonus, perfect ? "+" + Number(Difficulty.ScaleScore(perfectBonus)) : "");
             if (perfect) bonusTotal += perfectBonus;
         }
 

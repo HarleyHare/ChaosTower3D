@@ -46,8 +46,8 @@ namespace ChaosTower.Level
             get
             {
                 if (_state != DoorState.Closed) return "";
-                if (locked) return requiredKey == KeyColor.Gold ? "Clé or requise" : "Clé argent requise";
-                return "[E] Ouvrir";
+                if (locked) return requiredKey == KeyColor.Gold ? "Gold key required" : "Silver key required";
+                return "[E] Open";
             }
         }
 
