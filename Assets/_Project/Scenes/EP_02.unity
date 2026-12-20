@@ -1041,6 +1041,7 @@ GameObject:
   m_Component:
   - component: {fileID: 81344581}
   - component: {fileID: 81344580}
+  - component: {fileID: 81344582}
   m_Layer: 0
   m_Name: Ambiance
   m_TagString: Untagged
@@ -1160,6 +1161,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &81344582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 81344579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c0d3b63d135e348828bec108d8ea76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Audio.MusicVolume
 --- !u!1 &84450533
 GameObject:
   m_ObjectHideFlags: 0
@@ -9548,6 +9561,7 @@ GameObject:
   - component: {fileID: 645506376}
   - component: {fileID: 645506375}
   - component: {fileID: 645506374}
+  - component: {fileID: 645506377}
   m_Layer: 5
   m_Name: EcranOptions
   m_TagString: Untagged
@@ -9645,6 +9659,20 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 85
   m_TargetDisplay: 0
+--- !u!114 &645506377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 645506372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89beb5f53440441ea7ab78cbe30ba6f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Audio.VolumeOptions
+  musicSlider: {fileID: 0}
+  sfxSlider: {fileID: 0}
 --- !u!1 &686096687
 GameObject:
   m_ObjectHideFlags: 0
@@ -13846,7 +13874,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1009143166}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 645506377}
+        m_TargetAssemblyTypeName: ChaosTower.Audio.VolumeOptions, Assembly-CSharp
+        m_MethodName: ResetToDefault
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1009143166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15667,6 +15707,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1114127211}
   - component: {fileID: 1114127210}
+  - component: {fileID: 1114127212}
   m_Layer: 0
   m_Name: Musique
   m_TagString: Untagged
@@ -15786,6 +15827,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1114127212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114127209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c0d3b63d135e348828bec108d8ea76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChaosTower.Audio.MusicVolume
 --- !u!1 &1128594380
 GameObject:
   m_ObjectHideFlags: 0
