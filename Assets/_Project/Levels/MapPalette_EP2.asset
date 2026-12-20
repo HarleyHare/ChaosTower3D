@@ -718,7 +718,7 @@ MonoBehaviour:
     color:
       serializedVersion: 2
       rgba: 4293960139
-    kind: 11
+    kind: 13
     prefab: {fileID: 0}
     materials: []
     sprite: {fileID: -2011492819, guid: 10b4ca786e813db4d81668a0689c7cf0, type: 3}

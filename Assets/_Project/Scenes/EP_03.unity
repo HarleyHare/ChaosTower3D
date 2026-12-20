@@ -4281,7 +4281,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "y/\u25B3"
+  m_text: y/tri
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 92af61efdd41e224390e686450abad31, type: 2}
   m_sharedMaterial: {fileID: 2051139163593843977, guid: 92af61efdd41e224390e686450abad31, type: 2}
@@ -10257,7 +10257,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: '<color=#5CE1FF>1.</color><indent=50>Reach the escape pod and press E to escape.</indent>
 
-    <color=#5CE1FF>2.</color><indent=50>Right click freezes an enemy for 3 seconds.</indent>
+    <color=#5CE1FF>2.</color><indent=50>Right click freezes an enemy for 4 seconds.</indent>
 
     <color=#5CE1FF>3.</color><indent=50>The freeze recharges in 60 seconds: use it wisely.</indent>
 
@@ -26769,8 +26769,8 @@ MonoBehaviour:
   resultText: {fileID: 0}
   parTimes:
   - 240
-  - 240
-  - 240
+  - 270
+  - 300
 --- !u!4 &1865818880
 Transform:
   m_ObjectHideFlags: 0
